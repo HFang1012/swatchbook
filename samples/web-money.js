@@ -55,7 +55,7 @@ web({
   html: `
 <nav class="top"><b>Metric</b><a>Product</a><a>Docs</a><a>Pricing</a></nav>
 <p class="q">If you send<br><b>32,000 messages</b><br>you pay</p><p class="n"><sup>$</sup>24</p>
-<div class="r">${svg(600, 112, `<path d="${rep(101, i => `M${i * 6 + .75} 0V${i % 10 ? (i % 5 ? 14 : 26) : 44}`)}" stroke="var(--mut)" stroke-width="1.500"/>${rep(9, i => `<text x="${(i + 1) * 60}" y="66" text-anchor="middle">${(i + 1) * 5}k</text>`)}<text x="30" y="96" style="fill:var(--ink)">First 5k free</text><text x="420" y="96">After 50k, ask us</text>`)}</div><div class="h"><i></i></div>
+<div class="r">${svg(600, 112, `<path d="${rep(101, i => `M${i * 6 + .75} 0V${i % 10 ? (i % 5 ? 14 : 26) : 44}`)}" stroke="var(--mut)" stroke-width="1.5"/>${rep(9, i => `<text x="${(i + 1) * 60}" y="66" text-anchor="middle">${(i + 1) * 5}k</text>`)}<text x="30" y="96" style="fill:var(--ink)">First 5k free</text><text x="420" y="96">After 50k, ask us</text>`)}</div><div class="h"><i></i></div>
 <footer class="b">Unused messages roll over for a year.<button>Start sending</button></footer>`,
   do: ['The slider is a ruler that spans the page edge to edge with three heights of tick.', 'The handle is a 3px line under a cut plate. Spent range is a 6px accent strip on top.', 'The page reads as one sentence that ends in the price.'],
   no: 'No plan cards, no rounded slider thumb.',
@@ -72,9 +72,9 @@ web({
 .sw{position:absolute;left:366px;top:102px;width:48px;height:48px;border-radius:var(--rb);background:var(--ac);color:var(--on);display:grid;place-items:center;transition:rotate .3s;z-index:1}.sw:hover{rotate:180deg}
 .t{position:absolute;left:0;right:0;top:252px;bottom:0;display:grid;grid-template-columns:repeat(4,1fr)}.t div{padding:14px 0 0 28px;font-size:16px;font-weight:500;position:relative}.t div+div{border-left:1px solid var(--ln);padding-left:16px}.t span{display:block;color:var(--mut);font-weight:400}.t svg{position:absolute;left:0;bottom:16px;color:var(--mut)}.t div:hover svg{color:var(--ac)}`,
   html: (() => { const r = rnd(3), L = () => { let y = 26; return `M0 26${rep(18, i => `L${(i + 1) * 8} ${(y = Math.max(4, Math.min(44, y + (r() - .52) * 15))).toFixed(1)}`)}`; }; return `
-<section class="x a"><p><b>Pounds</b>You send</p><h1>1,250.00<i></i></h1></section><button class="sw">${ic('M5 2v11M2 10l3 3.500L8 10M11 14V3M8 6l3-3.500L14 6', 22, 1.4)}</button>
+<section class="x a"><p><b>Pounds</b>You send</p><h1>1,250.00<i></i></h1></section><button class="sw">${ic('M5 2v11M2 10l3 3.5L8 10M11 14V3M8 6l3-3.5L14 6', 22, 1.4)}</button>
 <section class="x b"><p><b>Yen</b>They get, by tomorrow</p><h2>259,875</h2></section>
-<section class="t">${each([['Euro', '1.142'], ['Dollar', '1.336'], ['Yen', '207.9'], ['Krona', '12.61']], ([a, b]) => `<div>${a}<span>${b}</span>${svg(144, 50, `<path d="${L()}" fill="none" stroke="currentColor" stroke-width="1.500"/>`)}</div>`)}</section>`; })(),
+<section class="t">${each([['Euro', '1.142'], ['Dollar', '1.336'], ['Yen', '207.9'], ['Krona', '12.61']], ([a, b]) => `<div>${a}<span>${b}</span>${svg(144, 50, `<path d="${L()}" fill="none" stroke="currentColor" stroke-width="1.5"/>`)}</div>`)}</section>`; })(),
   do: ['Two 126px bands hold two 88px numbers. The numbers are the form.', 'The swap button is a circle sitting exactly on the line between the bands, and turns over on hover.', 'Trends below are single 1.5px lines, muted until you point at them.'],
   no: 'No flags, no green up arrows, no input boxes.',
 });

@@ -30,7 +30,7 @@ web({
   css: `
 .box{position:absolute;left:50%;top:26px;translate:-50%;width:420px;background:var(--sf);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden}
 .in{height:52px;display:flex;align-items:center;padding:0 18px;font-size:17px;border-bottom:1px solid var(--ln)}.in i{width:2px;height:21px;background:var(--ac);margin-left:2px}
-.r{height:39px;margin:0 6px;padding:0 12px;border-radius:8px;display:flex;align-items:center;gap:11px;font-size:13.5px}.r span{color:var(--mut)}.r svg{color:var(--mut)}.r.on{background:var(--ln)}.r.on svg{color:var(--at)}
+.r{height:39px;margin:0 6px;padding:0 12px;border-radius:8px;display:flex;align-items:center;gap:11px;font-size:13.5px}.r span{color:var(--mut)}.r svg{color:var(--mut)}.r.on{background:var(--ln)}.r.on span{color:color-mix(in srgb,var(--ink) 78%,var(--ln))}.r.on svg{color:var(--at)}
 .r div{margin-left:auto;display:flex;gap:4px}
 kbd{min-width:23px;height:23px;padding:0 6px;border-radius:var(--rb);background:var(--sf);border:1px solid var(--ln);box-shadow:inset 0 -2px var(--ln);font:500 11.5px/21px var(--fd);text-align:center;color:var(--ink)}.on kbd{background:var(--bg)}
 .l{padding:6px 0}
@@ -40,8 +40,8 @@ h1{font:700 32px/1.02 var(--fd);letter-spacing:-.045em}
 .keys .a{background:var(--ac);color:var(--on);border-color:var(--ac);box-shadow:inset 0 -5px rgb(0 0 0/.22)}`,
   html: `
 <section class="box"><p class="in">send inv<i></i></p><div class="l">
-<div class="r on">${ic('M3 2.500h10v11l-2-1.500-1.500 1.500L8 12l-1.500 1.500L5 12l-2 1.500zM5.500 6h5M5.500 8.500h3')}Send an invoice<span>to Northgate</span><div><kbd>Enter</kbd></div></div>
-<div class="r">${ic('M2 4h12v8.500H2zM2 4.500l6 4.500 6-4.500')}Send invite<span>by email</span><div><kbd>Ctrl</kbd><kbd>I</kbd></div></div>
+<div class="r on">${ic('M3 2.5h10v11l-2-1.5-1.5 1.5L8 12l-1.5 1.5L5 12l-2 1.5zM5.5 6h5M5.5 8.5h3')}Send an invoice<span>to Northgate</span><div><kbd>Enter</kbd></div></div>
+<div class="r">${ic('M2 4h12v8.5H2zM2 4.5l6 4.5 6-4.5')}Send invite<span>by email</span><div><kbd>Ctrl</kbd><kbd>I</kbd></div></div>
 <div class="r">${ic('M3 13V3h6l4 4v6zM9 3v4h4')}Open “Invoices 2026”<div><kbd>Ctrl</kbd><kbd>O</kbd></div></div></div></section>
 <footer class="b"><h1>Two keys away<br>from anything</h1><div class="keys"><button>Ctrl</button><button class="a">Space to download</button></div></footer>`,
   do: ['Keys are drawn as caps: a border, a 5px lower lip and a press that shortens the lip.', 'The launcher floats at the top, headline at the bottom left, large keys at the bottom right.', 'One highlighted row. The accent is only on its icon, the caret and the main key.'],
@@ -70,8 +70,8 @@ h1{font:600 54px/.95 var(--fd);letter-spacing:-.055em}
 <div class="sel"><h1>Drag it until<br>it’s right</h1><i style="left:-5px;top:-5px"></i><i style="right:-5px;top:-5px"></i><i style="left:-5px;bottom:-5px"></i><i style="right:-5px;bottom:-5px"></i><span class="dim">297 by 133</span></div>
 <p class="sub">Draw, share and hand over from one canvas. Up to three people free.</p>
 <div class="sh">${svg(120, 96, '<rect x="1" y="26" width="69" height="69" fill="var(--sf)"/><circle cx="83" cy="37" r="36" fill="var(--ac2)"/>')}</div>
-<div class="cur" style="left:432px;top:158px"><svg width="16" height="18" viewBox="0 0 16 18"><path d="M1 1l14 6-6 2.500L6 16z" fill="currentColor"/></svg><b>Mina</b></div>
-<nav class="tb"><a class="on"><svg width="14" height="16" viewBox="0 0 16 18"><path d="M1 1l14 6-6 2.500L6 16z" fill="currentColor"/></svg></a><a>${ic('M3 3h10v10H3z')}</a><a>${ic('M8 2.500a5.500 5.500 0 1 0 .1 0')}</a><a>${ic('M3 13L13 3')}</a><a>${ic('M3 4V3h10v1M8 3v10M6 13h4')}</a><button>Open the canvas</button></nav>`,
+<div class="cur" style="left:432px;top:158px"><svg width="16" height="18" viewBox="0 0 16 18"><path d="M1 1l14 6-6 2.5L6 16z" fill="currentColor"/></svg><b>Mina</b></div>
+<nav class="tb"><a class="on"><svg width="14" height="16" viewBox="0 0 16 18"><path d="M1 1l14 6-6 2.5L6 16z" fill="currentColor"/></svg></a><a>${ic('M3 3h10v10H3z')}</a><a>${ic('M8 2.5a5.5 5.5 0 1 0 .1 0')}</a><a>${ic('M3 13L13 3')}</a><a>${ic('M3 4V3h10v1M8 3v10M6 13h4')}</a><button>Open the canvas</button></nav>`,
   do: ['The headline wears a 1.5px selection box with four square handles and a size label.', 'A ruler replaces the header. Navigation is the floating tool bar.', 'The second accent belongs to the other person: cursor, name and guide line.'],
   no: 'No confetti of cursors, no sticky notes.',
 });
@@ -83,7 +83,7 @@ web({
   css: `
 .p{position:absolute;inset:12px;background:var(--sf);border-radius:var(--r);overflow:hidden}
 .n{position:absolute;top:0;left:50%;translate:-50%;height:42px;background:var(--bg);border-radius:0 0 var(--r) var(--r);display:flex;align-items:center;gap:20px;padding:0 22px 8px;font-size:13px;color:var(--mut)}
-.n::before,.n::after,.c::before,.c::after{content:"";position:absolute;width:20px;height:20px;background:radial-gradient(circle at var(--x) var(--y),transparent 19.500px,var(--bg) 20px)}
+.n::before,.n::after,.c::before,.c::after{content:"";position:absolute;width:20px;height:20px;background:radial-gradient(circle at var(--x) var(--y),transparent 19.5px,var(--bg) 20px)}
 .n::before{left:-20px;top:0;--x:0;--y:100%}.n::after{right:-20px;top:0;--x:100%;--y:100%}
 .n a:hover{color:var(--ink)}
 .lg{position:absolute;left:24px;top:16px;font-weight:600;font-size:17px;letter-spacing:-.03em}.si{position:absolute;right:24px;top:17px}
@@ -172,7 +172,7 @@ web({
   fd: 'Golos Text|400;500;600', fm: 'Azeret Mono|400;500|monospace', v: { r: '0px', rb: '0px', bw: '1px', sh: 'none', sp: '30px' },
   css: `
 .f{height:36px;display:flex;align-items:center;font:400 12.5px/36px var(--fm);border-bottom:1px solid var(--ln)}.f b{width:64px;text-align:center;border-right:1px solid var(--ln);font-weight:500}.f span{padding-left:14px;color:var(--mut)}.f em{font-style:normal;color:var(--at)}
-.g{display:grid;grid-template-columns:34px 142px repeat(4,106px);grid-auto-rows:29.500px}
+.g{display:grid;grid-template-columns:34px 142px repeat(4,106px);grid-auto-rows:29.5px}
 .g>*{border:solid var(--ln);border-width:0 1px 1px 0;padding:0 9px;line-height:29px;white-space:nowrap;font-size:13px}
 .g .h{background:var(--sf);color:var(--mut);text-align:center;font-size:11.5px;padding:0}.g .h.on{color:var(--on);background:var(--ac)}
 .g .n{text-align:right;font:400 12px/29px var(--fm)}
@@ -211,7 +211,7 @@ h1{font:500 37px/1.08 var(--fd);letter-spacing:-.025em;margin-bottom:11px}
 mark{background:color-mix(in srgb,var(--ac) 34%,transparent);color:inherit;border-radius:2px}
 .k{display:flex;align-items:center;gap:10px;font:400 14px/27px var(--fb)}.k i{width:15px;height:15px;border:1.5px solid var(--mut);border-radius:4px}.k.y i{background:var(--ac);border-color:var(--ac)}.k.y{color:var(--mut);text-decoration:line-through}
 .m{position:absolute;left:140px;top:266px;width:216px;background:var(--sf);border:1px solid var(--ln);border-radius:9px;box-shadow:var(--sh);padding:5px}
-.m p{height:32px;display:flex;align-items:center;gap:10px;padding:0 9px;border-radius:5px;font-weight:500}.m p span{margin-left:auto;color:var(--mut);font-weight:400}.m p:first-child{background:var(--ln)}.m p:hover{background:var(--ln)}
+.m p{height:32px;display:flex;align-items:center;gap:10px;padding:0 9px;border-radius:5px;font-weight:500}.m p span{margin-left:auto;color:var(--mut);font-weight:400}.m p:first-child{background:var(--ln)}.m p:first-child span{color:color-mix(in srgb,var(--ink) 78%,var(--ln))}.m p:hover{background:var(--ln)}
 .sl{position:absolute;left:112px;top:238px;font:400 16px/1.5 var(--fd)}.sl i{display:inline-block;width:1.5px;height:18px;background:var(--ac);vertical-align:-3px}`,
   html: `
 <header class="top">Handbook<span>/</span><b>How we write</b><button>Share</button></header>

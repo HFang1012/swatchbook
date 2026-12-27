@@ -11,7 +11,7 @@ web({
 .top b{font:800 22px/1 var(--fd);margin-right:auto;letter-spacing:.01em}
 .top a:last-child{color:var(--at);font-weight:600}
 h1{font:600 43px/.95 var(--fd);padding:22px 22px 18px;width:370px}
-.board{margin:0 14px;padding:9px 8px 10px;background:color-mix(in srgb,var(--bg) 55%,#000);border-radius:4px}
+.board{margin:0 14px;padding:9px 8px 10px;background:color-mix(in srgb,var(--bg) 30%,#000);border-radius:4px}
 .row{display:flex;gap:11px;padding:3px 0;cursor:pointer}
 .head{font:600 12px/1 var(--fb);color:#cfcfca;padding:1px 0 6px}
 .head span{width:var(--w)}
@@ -103,7 +103,7 @@ p{position:relative;padding-left:24px;width:330px;color:color-mix(in srgb,var(--
 .slot em{position:absolute;right:3px;bottom:0;font:400 15px/15px var(--fd);color:#fff;text-shadow:1px 1px 0 #000}
 .plan p{padding:10px 0 0;width:auto;font-size:12px;line-height:1.35}
 .bar{position:absolute;left:50%;bottom:17px;transform:translateX(-50%);display:flex;padding:4px;gap:0}
-.bar a{width:84px;height:66px;display:grid;place-items:center;align-content:center;gap:5px;font:400 16px/1 var(--fd);background:rgb(0 0 0/.3);box-shadow:inset 2px 2px 0 rgb(0 0 0/.35),inset -2px -2px 0 rgb(255 255 255/.16);color:#fff}
+.bar a{width:84px;height:66px;display:grid;place-items:center;align-content:center;gap:5px;font:400 16px/1 var(--fd);background:color-mix(in srgb,var(--sf) 46%,#000);box-shadow:inset 2px 2px 0 rgb(0 0 0/.35),inset -2px -2px 0 rgb(255 255 255/.16);color:#fff}
 .bar a.on{outline:4px solid var(--ink);z-index:1}
 .bar a:hover svg{transform:translateY(-3px)}.bar svg{transition:transform .12s}`,
   html: `
@@ -253,7 +253,7 @@ h1{font:800 42px/1 var(--fd);letter-spacing:-.03em}
 .dir:hover{background:var(--panel);color:var(--pt)}
 .dir:hover svg{transform:translateX(4px)}
 .dir small{font:600 14px/1 var(--fb)}`,
-  html: (() => { const ar = r => `<svg width="30" height="30" viewBox="0 0 30 30" style="rotate:${r}deg"><path d="M2 12.500h16L10.500 5H17l10 10-10 10h-6.500L18 17.500H2z" fill="currentColor"/></svg>`; return `
+  html: (() => { const ar = r => `<svg width="30" height="30" viewBox="0 0 30 30" style="rotate:${r}deg"><path d="M2 12.5h16L10.5 5H17l10 10-10 10h-6.5L18 17.5H2z" fill="currentColor"/></svg>`; return `
 <nav class="strip"><b>Help desk</b><a>Guides</a><a>Billing</a><a>Status</a><a>Contact</a></nav>
 <section class="big"><div class="gate">?</div><div><h1>Tell us where you got stuck</h1><p>Most answers are one page away.</p></div></section>
 <div class="rows"><a class="dir">${ar(-45)}Set up your account<small>6 guides</small></a><a class="dir">${ar(0)}Invite your team<small>4 guides</small></a><a class="dir">${ar(90)}Get a refund<small>1 form</small></a></div>`; })(),
@@ -290,8 +290,8 @@ background:conic-gradient(var(--ink) 25%,var(--bg) 0 50%,var(--ink) 0 75%,var(--
   html: `
 <nav class="menu"><b>One Bit Club</b><a>Files</a><a>Authors</a><a>Send yours</a><span>9:41</span></nav>
 <section class="win main"><div class="bar"><i></i><b>Welcome</b></div><h1>Small software, kept alive</h1><p>4,118 programs from 1984 to 1996. Each one still runs, right here in the page.</p><button class="btn">Open the archive</button>
-<div class="scroll"><i style="top:-1px">${svg(9, 9, '<path d="M4.500 0L9 5H6v4H3V5H0z" fill="currentColor"/>')}</i><i style="top:52px"></i><i style="bottom:-1px">${svg(9, 9, '<path d="M4.500 9L9 4H6V0H3v4H0z" fill="currentColor"/>')}</i></div></section>
-<section class="win files"><div class="bar"><i></i><b>New this week</b></div><div class="n"><span>6 items</span><span>212K used</span></div><ul>${each([['Star Miner', '48K'], ['Paint Can', '31K'], ['Tide Table', '12K'], ['Mah Tiles', '66K'], ['Label Maker', '22K'], ['Moon Phase', '33K']], ([a, b], i) => `<li class="${i === 1 ? 'on' : ''}">${svg(12, 14, '<path d="M.5.5h7l4 4v9H.5zM7.500.5v4h4" fill="none" stroke="currentColor"/>')}${a}<span>${b}</span></li>`)}</ul></section>
+<div class="scroll"><i style="top:-1px">${svg(9, 9, '<path d="M4.5 0L9 5H6v4H3V5H0z" fill="currentColor"/>')}</i><i style="top:52px"></i><i style="bottom:-1px">${svg(9, 9, '<path d="M4.5 9L9 4H6V0H3v4H0z" fill="currentColor"/>')}</i></div></section>
+<section class="win files"><div class="bar"><i></i><b>New this week</b></div><div class="n"><span>6 items</span><span>212K used</span></div><ul>${each([['Star Miner', '48K'], ['Paint Can', '31K'], ['Tide Table', '12K'], ['Mah Tiles', '66K'], ['Label Maker', '22K'], ['Moon Phase', '33K']], ([a, b], i) => `<li class="${i === 1 ? 'on' : ''}">${svg(12, 14, '<path d="M.5.5h7l4 4v9H.5zM7.5.5v4h4" fill="none" stroke="currentColor"/>')}${a}<span>${b}</span></li>`)}</ul></section>
 <div class="win note">Drop a disk image here</div>`,
   do: ['Two values exist. Every grey is a checker or line pattern made of whole pixels.', 'Title bars are filled with horizontal pinstripes that break around a centred title and one square close box.', 'Windows overlap freely with a 2px solid shadow down and right.', 'The default button has a second, thicker outline around it. Selection inverts the row.'],
   no: 'No greys, no opacity, no anti-aliased curves, no accent colour.',
@@ -363,7 +363,7 @@ ${each([['Forms', 77], ['Email', 125], ['Sheets', 168], ['Chat', 221], ['Billing
   no: 'No glowing lines, no animated current, no hexagons.',
 });
 
-const knob = (x, y, r, a, l) => `<g transform="translate(${x} ${y})"><path d="${ticks(0, 0, r + 5, r + 10, -140, 140, 10)}" stroke="var(--mut)" stroke-width="1.500"/><circle r="${r}" fill="var(--ink)"/><circle r="${r * .74}" fill="color-mix(in srgb,var(--ink) 84%,var(--sf))"/><path d="M0 ${-r * .3}V${-r + 1}" transform="rotate(${a})" stroke="var(--ac)" stroke-width="3.500"/><text y="${r + 23}" text-anchor="middle" font-size="11" fill="var(--ink)">${l}</text></g>`;
+const knob = (x, y, r, a, l) => `<g transform="translate(${x} ${y})"><path d="${ticks(0, 0, r + 5, r + 10, -140, 140, 10)}" stroke="var(--mut)" stroke-width="1.5"/><circle r="${r}" fill="var(--ink)"/><circle r="${r * .74}" fill="color-mix(in srgb,var(--ink) 84%,var(--sf))"/><path d="M0 ${-r * .3}V${-r + 1}" transform="rotate(${a})" stroke="var(--ac)" stroke-width="3.5"/><text y="${r + 23}" text-anchor="middle" font-size="11" fill="var(--ink)">${l}</text></g>`;
 web({
   id: 'knobs', n: 'Front panel', fam: 'Themed', is: 'Knobs, keycaps and screws, for settings and configurators',
   p: ['Graphite: 1f2021 2e3031 eeede8 dd7d4f', 'Slate: 1c2025 2a3037 eaeef1 88b4d8', 'Moss: 1e201c 2d302a eef0e8 a9bd68', 'Putty: c9cbc4 dcded7 1b1d1c c43d17'],
@@ -443,13 +443,13 @@ h1{position:absolute;left:26px;top:74px;width:180px;font:700 41px/.95 var(--fd);
 .d{position:relative;text-align:center;font-size:12.5px;font-weight:600;color:var(--ib)}
 .d svg{border-radius:50%;background:var(--sf);box-shadow:var(--sh);margin:0 auto 5px;color:var(--ink)}
 .d:hover .n{transform:rotate(var(--h,20deg))}.n{transform-origin:55px 55px;transition:transform .6s cubic-bezier(.3,1.3,.5,1)}`,
-  html: (() => { const face = (inner, l, h = 20) => `<div class="d" style="--h:${h}deg">${svg(110, 110, inner)}${l}</div>`, T = (n = 12, a = -150, b = 150) => `<path d="${ticks(55, 55, 41, 49, a, b, n)}" stroke="currentColor" stroke-width="2"/>`, N = a => `<g class="n"><path d="M53 66L54.500 12h1L57 66z" fill="var(--ac)" transform="rotate(${a} 55 55)"/></g><circle cx="55" cy="55" r="6" fill="currentColor"/>`, L = (t, y = 82, s = 15) => `<text x="55" y="${y}" text-anchor="middle" font-size="${s}" font-weight="700" font-family="Barlow Semi Condensed" fill="currentColor">${t}</text>`; return `
+  html: (() => { const face = (inner, l, h = 20) => `<div class="d" style="--h:${h}deg">${svg(110, 110, inner)}${l}</div>`, T = (n = 12, a = -150, b = 150) => `<path d="${ticks(55, 55, 41, 49, a, b, n)}" stroke="currentColor" stroke-width="2"/>`, N = a => `<g class="n"><path d="M53 66L54.5 12h1L57 66z" fill="var(--ac)" transform="rotate(${a} 55 55)"/></g><circle cx="55" cy="55" r="6" fill="currentColor"/>`, L = (t, y = 82, s = 15) => `<text x="55" y="${y}" text-anchor="middle" font-size="${s}" font-weight="700" font-family="Barlow Semi Condensed" fill="currentColor">${t}</text>`; return `
 <nav class="top"><b>Steadyhand</b><a>Monitors</a><a>Alerts</a><a>Log</a></nav>
 <h1>Is everything running?</h1><p class="say">Six dials for the six things that break. Look once, get back to work.</p><button class="btn">Watch my site</button>
 <div class="six">${face(T(10) + N(-64) + L('38%'), 'Load')}
-${face(`<clipPath id="ah"><circle cx="55" cy="55" r="48"/></clipPath><g clip-path="url(${'#'}ah)"><g transform="rotate(-9 55 55)"><path d="M-10 58h130v70H-10z" fill="var(--ac)"/><path d="M-10 58h130M40 44h30M45 34h20M40 72h30" stroke="currentColor" stroke-width="2"/></g></g><path d="M20 56h22l6 6M90 56H68l-6 6" stroke="currentColor" stroke-width="3.500" fill="none"/>`, 'Balance')}
+${face(`<clipPath id="ah"><circle cx="55" cy="55" r="48"/></clipPath><g clip-path="url(${'#'}ah)"><g transform="rotate(-9 55 55)"><path d="M-10 58h130v70H-10z" fill="var(--ac)"/><path d="M-10 58h130M40 44h30M45 34h20M40 72h30" stroke="currentColor" stroke-width="2"/></g></g><path d="M20 56h22l6 6M90 56H68l-6 6" stroke="currentColor" stroke-width="3.5" fill="none"/>`, 'Balance')}
 ${face(T(9) + N(110) + L('410', 38), 'Visitors', -30)}
-${face(`<path d="${ticks(55, 55, 42, 49, 0, 350, 35)}" stroke="currentColor" stroke-width="1.500"/><path d="M55 16l9 30h-4v42H50V46h-4z" fill="var(--ac)" transform="rotate(38 55 55)"/>` + each([['N', 0], ['E', 90], ['S', 180], ['W', 270]], ([t, a]) => { const [x, y] = polar(55, 55, 33, a); return `<text x="${x}" y="${y + 4.5}" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">${t}</text>`; }), 'Traffic from', 12)}
+${face(`<path d="${ticks(55, 55, 42, 49, 0, 350, 35)}" stroke="currentColor" stroke-width="1.5"/><path d="M55 16l9 30h-4v42H50V46h-4z" fill="var(--ac)" transform="rotate(38 55 55)"/>` + each([['N', 0], ['E', 90], ['S', 180], ['W', 270]], ([t, a]) => { const [x, y] = polar(55, 55, 33, a); return `<text x="${x}" y="${y + 4.5}" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">${t}</text>`; }), 'Traffic from', 12)}
 ${face(T(8) + `<path d="${arc(55, 55, 45, 90, 150)}" stroke="var(--ac)" stroke-width="7" fill="none"/>` + N(-20) + L('0.2%'), 'Errors')}
 ${face(T(6, -90, 90) + N(52) + L('84 ms'), 'Response', -24)}</div>`; })(),
   do: ['Six equal round dials in a 3 by 2 grid. They are the only circles and the only dark objects.', 'Each dial has a recessed double rim, white ticks and one accent needle.', 'Values are printed on the dial face, names go underneath.', 'Hovering a dial makes its needle drift and settle.'],
@@ -540,7 +540,7 @@ h1{position:absolute;left:26px;top:46px;font:700 25px/32px var(--fd);letter-spac
 .c{position:absolute;left:26px;right:26px;background:var(--sf);color:var(--ink);border-radius:var(--r);box-shadow:inset 0 1px 0 color-mix(in srgb,var(--sf) 86%,#fff),var(--sh);transition:translate .22s}
 .c>span{position:absolute;top:-22px;height:24px;padding:3px 14px 0;background:var(--sf);border-radius:6px 6px 0 0;font-weight:700;font-size:12px;line-height:19px;box-shadow:inset 0 1px 0 color-mix(in srgb,var(--sf) 80%,#fff),0 -1px 2px rgb(0 0 0/.22);clip-path:inset(-4px -4px 2px -4px)}
 .c:hover:not(.front){translate:0 -8px}
-.front{top:182px;height:230px;padding:9px 20px;background:linear-gradient(var(--ac) 0 0) 0 34px/100% 1.500px no-repeat,repeating-linear-gradient(transparent 0 20px,color-mix(in srgb,var(--ink) 20%,var(--sf)) 20px 21px) 0 35px,var(--sf)}
+.front{top:182px;height:230px;padding:9px 20px;background:linear-gradient(var(--ac) 0 0) 0 34px/100% 1.5px no-repeat,repeating-linear-gradient(transparent 0 20px,color-mix(in srgb,var(--ink) 20%,var(--sf)) 20px 21px) 0 35px,var(--sf)}
 .front h2{font-weight:700;display:flex;justify-content:space-between;margin-bottom:7px}
 .front p{width:470px}
 .front a{text-decoration:underline;text-underline-offset:3px;font-weight:700}
@@ -560,7 +560,7 @@ web({
   css: `
 font:400 13.5px/20px var(--fd)
 ;.sheet{position:absolute;left:24px;right:24px;top:-4px;bottom:-4px;background:repeating-linear-gradient(transparent 0 40px,var(--ac2) 40px 80px) 34px 4px/calc(100% - 68px) 100% no-repeat,var(--sf);color:var(--ink);box-shadow:var(--sh);padding:4px 48px}
-.sheet::before,.sheet::after{content:"";position:absolute;top:0;bottom:0;width:34px;background:radial-gradient(circle,var(--bg) 4.500px,transparent 5px) 0 0/34px 20px;border:dashed color-mix(in srgb,var(--ink) 35%,transparent)}
+.sheet::before,.sheet::after{content:"";position:absolute;top:0;bottom:0;width:34px;background:radial-gradient(circle,var(--bg) 4.5px,transparent 5px) 0 0/34px 20px;border:dashed color-mix(in srgb,var(--ink) 35%,transparent)}
 .sheet::before{left:0;border-width:0 1px 0 0}.sheet::after{right:0;border-width:0 0 0 1px}
 .r{display:grid;grid-template-columns:1fr 74px 92px 84px;height:20px;white-space:pre}
 .r>:not(:first-child){text-align:right}

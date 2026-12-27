@@ -83,15 +83,15 @@
     thin: [50, 'M1 11h8M20 11V3h8M39 3l8 8M47 3l-8 8'],
     bars: [30, 'M3 12V8M11 12V5M19 12V2', 4],
     chev: [56, 'M2 5l5 5 5-5M22 6l4-4 4 4M22 9l4 4 4-4M42 3l9 9M51 3l-9 9'],
-    plus: [56, 'M1 7.5h10M22 7.5h10M27 2.500v10M43 3l9 9M52 3l-9 9'],
-    corner: [54, 'M1 12h9M21 6V2.500h3.500M30 9v3.500h-3.500M41 3l9 9M50 3l-9 9'],
+    plus: [56, 'M1 7.5h10M22 7.5h10M27 2.5v10M43 3l9 9M52 3l-9 9'],
+    corner: [54, 'M1 12h9M21 6V2.5h3.5M30 9v3.5h-3.5M41 3l9 9M50 3l-9 9'],
     x: [16, 'M3 3l9 9M12 3l-9 9'],
-    sq: [48, '<path d="M1.500 9.500h9v3h-9z"/><path d="M18.500 3.500h9v9h-9z"/><path d="M35.500 3.500h9v9h-9z" fill="currentColor"/>'],
-    ring: [50, '<circle cx="6" cy="7.500" r="2.500"/><circle cx="23" cy="7.500" r="4"/><circle cx="41" cy="7.500" r="5.500" fill="currentColor"/>'],
-    pills: [62, '<g fill="currentColor" stroke="none"><rect y="4" width="22" height="7" rx="3.500" opacity=".4"/><rect x="26" y="4" width="14" height="7" rx="3.500" opacity=".65"/><rect x="44" y="4" width="14" height="7" rx="3.500"/></g>'],
+    sq: [48, '<path d="M1.5 9.5h9v3h-9z"/><path d="M18.5 3.5h9v9h-9z"/><path d="M35.5 3.5h9v9h-9z" fill="currentColor"/>'],
+    ring: [50, '<circle cx="6" cy="7.5" r="2.5"/><circle cx="23" cy="7.5" r="4"/><circle cx="41" cy="7.5" r="5.5" fill="currentColor"/>'],
+    pills: [62, '<g fill="currentColor" stroke="none"><rect y="4" width="22" height="7" rx="3.5" opacity=".4"/><rect x="26" y="4" width="14" height="7" rx="3.5" opacity=".65"/><rect x="44" y="4" width="14" height="7" rx="3.5"/></g>'],
     tri: [50, '<g fill="currentColor" stroke="none"><path d="M1 5h10l-5 6zM19 11h10l-5-6zM37 3h9v9h-9z"/></g>'],
-    dia: [50, '<path d="M6 3l4.500 4.500L6 12 1.500 7.500zM23 3l4.500 4.500L23 12l-4.500-4.500z"/><path d="M40 3l4.500 4.500L40 12l-4.500-4.500z" fill="currentColor"/>'],
-    half: [50, '<path d="M1 7.500h10"/><circle cx="23" cy="7.500" r="4.500"/><path d="M23 3a4.500 4.500 0 0 1 0 9z" fill="currentColor"/><path d="M36 3l9 9M45 3l-9 9"/>'],
+    dia: [50, '<path d="M6 3l4.5 4.5L6 12 1.5 7.5zM23 3l4.5 4.5L23 12l-4.5-4.5z"/><path d="M40 3l4.5 4.5L40 12l-4.5-4.5z" fill="currentColor"/>'],
+    half: [50, '<path d="M1 7.5h10"/><circle cx="23" cy="7.5" r="4.5"/><path d="M23 3a4.5 4.5 0 0 1 0 9z" fill="currentColor"/><path d="M36 3l9 9M45 3l-9 9"/>'],
   };
   window.wc = (kind = 'line', w = 1.5) => {
     const [W, d, own] = WC[kind];
@@ -131,6 +131,12 @@
   SB.paint = (el, inks) => {
     for (const [k, v] of Object.entries(derive(inks))) el.style.setProperty('--' + k, v);
   };
+  /* Keyframes are ignored inside a nested rule, so split them from the rest. */
+  SB.lift = css => {
+    let frames = '';
+    const rules = css.replace(/@keyframes\s+[\w-]+\s*\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}/g, m => ((frames += m + '\n'), ''));
+    return [rules, frames];
+  };
   SB.mount = (s, el, inks) => {
     const url = SB.fontUrl(s);
     if (!seenFont.has(url)) {
@@ -139,7 +145,8 @@
     }
     if (!seenCss.has(s.id)) {
       seenCss.add(s.id);
-      document.head.append(Object.assign(document.createElement('style'), { textContent: `.s-${s.id}{${s.css}}` }));
+      const [rules, frames] = SB.lift(s.css);
+      document.head.append(Object.assign(document.createElement('style'), { textContent: `.s-${s.id}{${rules}}${frames}` }));
     }
     el.className = `s s-${s.id}`;
     for (const [k, v] of Object.entries(SB.vars(s))) el.style.setProperty(k, v);

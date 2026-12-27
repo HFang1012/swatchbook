@@ -14,7 +14,7 @@ app({
   html: `
 <aside class="l">${wc('thin')}<a class="n">New chat</a><a>Projects</a><p>Recent</p><a class="on">Rota for March</a><a>Lease questions</a><a>Trip budget</a><a>Bread that failed</a><div class="u">Noor</div></aside>
 <main class="m"><p class="q">Can you split the March rota so nobody works two Sundays?</p><p class="a">Done. Four people cover five Sundays, so <b>one of them has to repeat</b>. I gave it to Tomas, who asked for extra hours.</p><p class="a">Everyone else has one Sunday and two free weekends.</p>
-<div class="d"><i></i><div><b>March rota</b><span>Sheet, 31 rows</span></div><button>Open</button></div><div class="c">Ask a follow-up<button>${ic('M8 13V3M3.500 7.500L8 3l4.500 4.500', 16, 1.7)}</button></div></main>`,
+<div class="d"><i></i><div><b>March rota</b><span>Sheet, 31 rows</span></div><button>Open</button></div><div class="c">Ask a follow-up<button>${ic('M8 13V3M3.5 7.5L8 3l4.5 4.5', 16, 1.7)}</button></div></main>`,
   do: ['The sidebar has no panel of its own. The conversation is the raised page, 8px in from the window edge.', 'Your words are in a sans on a dark block. Answers are in a serif with no bubble.', 'The accent is used for sending and for the one phrase that matters.'],
   no: 'No sparkle icon, no avatars for the assistant, no gradient.',
 });
@@ -38,7 +38,7 @@ display:grid;grid-template:34px 1fr 24px/1fr 196px;font-size:12.5px;
 <section class="e"><p data-n="1"><u>import</u> { round } <u>from</u> "./money"</p><p data-n="2"> </p><p data-n="3"><u>export function</u> total(cart) {</p><p data-n="4">  <u>let</u> sum = 0</p>
 <div class="x"><p class="o">  for (const i of cart) sum += i.price</p><p class="n">  <u>for</u> (<u>const</u> i <u>of</u> cart)</p><p class="n">    sum += i.price * i.qty</p><div>Counts quantity<button>Keep</button><button>Undo</button></div></div>
 <p data-n="7">  <u>return</u> round(sum)</p><p data-n="8">}</p><p data-n="9"> </p><p data-n="10"><s>// tax is added at checkout</s></p><p data-n="11"><u>export const</u> tax = 0.2</p></section>
-<aside class="a"><b>Totals ignore quantity. Fix it and add a test.</b><ul><li>${ic('M3 8.500l3.500 3.500L13 4.500', 14, 1.8)}Read three files</li><li>${ic('M3 8.500l3.500 3.500L13 4.500', 14, 1.8)}Found it in totals.ts</li><li class="on">${ic('M8 3v10M3 8h10', 14, 1.8)}Waiting for you to keep the change</li><li>${ic('M4 8h8', 14, 1.8)}Write the test</li></ul><div class="i">Tell it what to do next</div></aside>
+<aside class="a"><b>Totals ignore quantity. Fix it and add a test.</b><ul><li>${ic('M3 8.5l3.5 3.5L13 4.5', 14, 1.8)}Read three files</li><li>${ic('M3 8.5l3.5 3.5L13 4.5', 14, 1.8)}Found it in totals.ts</li><li class="on">${ic('M8 3v10M3 8h10', 14, 1.8)}Waiting for you to keep the change</li><li>${ic('M4 8h8', 14, 1.8)}Write the test</li></ul><div class="i">Tell it what to do next</div></aside>
 <footer class="f"><span>main</span><span>2 files changed</span><span>Line 6</span></footer>`,
   do: ['The change is a bordered block inside the code, with its own Keep and Undo.', 'The active tab joins the editor by hiding the line beneath it.', 'Steps use one 14px glyph each: done, now, later.'],
   no: 'No chat bubbles in the editor, no rainbow syntax. Two tints at most.',
@@ -145,7 +145,7 @@ app({
   css: `
 font-size:15px;
 .r{position:absolute;left:18px;top:18px;bottom:18px;width:324px;background:var(--sf);border-radius:var(--r);padding:0 16px;display:flex;flex-direction:column}
-.r::before,.r::after{content:"";position:absolute;top:0;bottom:0;width:6px;background:radial-gradient(circle at 3px 6px,var(--bg) 2px,transparent 2.500px) 0 0/6px 14px}.r::before{left:5px}.r::after{right:5px}
+.r::before,.r::after{content:"";position:absolute;top:0;bottom:0;width:6px;background:radial-gradient(circle at 3px 6px,var(--bg) 2px,transparent 2.5px) 0 0/6px 14px}.r::before{left:5px}.r::after{right:5px}
 .u{position:relative;height:calc(var(--g)*11px);margin-top:3px;background:var(--bg);border-radius:3px;padding:8px 12px;overflow:hidden;transition:height .3s}.u b{font-weight:600;font-size:16px;line-height:1.15;display:block}.u span{color:var(--mut)}.u em{position:absolute;right:12px;top:9px;font:500 13px/1 var(--fm);color:var(--mut)}
 .u.on{background:var(--ac);color:var(--on)}.u.on span,.u.on em{color:var(--on)}.u.b{background:var(--ac2);color:var(--on2)}.u.b span,.u.b em{color:var(--on2)}.u.f{flex:1;height:auto;background:none;border:1.5px dashed var(--ln);margin-bottom:3px}
 .s2{position:absolute;left:366px;right:18px;top:18px;bottom:18px;display:flex;flex-direction:column}.s2 .wc{margin-left:auto;color:var(--mut);margin-bottom:18px}.s2 h1{font:600 29px/1.02 var(--fd);letter-spacing:-.02em}.s2 h1+p{color:var(--mut);margin:7px 0 16px;line-height:1.35}
@@ -197,7 +197,7 @@ app({
   html: `
 <header class="h"><h1>Do four-day weeks change how much gets done?</h1>${wc('dia')}</header>
 <section class="a"><p style="--n:3">Most trials report the same output, measured by revenue or tickets closed.</p><p class="on" style="--n:2">The gain mostly comes from fewer meetings, not faster work.</p><p class="w" style="--n:1">Very small firms may struggle to cover the fifth day. This rests on one survey.</p></section>
-${svg(28, 120, '<path d="M0 49h7a7 7 0 0 0 7-7v-10a7 7 0 0 1 7-7h7M0 49h7a7 7 0 0 1 7 7v43a7 7 0 0 0 7 7h7" fill="none" stroke="var(--ac)" stroke-width="1.500"/>', 'class="g"')}
+${svg(28, 120, '<path d="M0 49h7a7 7 0 0 0 7-7v-10a7 7 0 0 1 7-7h7M0 49h7a7 7 0 0 1 7 7v43a7 7 0 0 0 7 7h7" fill="none" stroke="var(--ac)" stroke-width="1.5"/>', 'class="g"')}
 <aside class="s2"><h2>Two sources agree</h2><article><b>Trial of 61 firms, 2023</b><p>“<mark>Meeting time fell by a third</mark>, while output held.”</p></article><article><b>Office diary study, 2024</b><p>“Workers cut <mark>status calls first</mark>.”</p></article><article><b>Not used</b><p>4 blog posts with no data</p></article></aside>
 <footer class="f"><div>Ask something narrower</div><button>Export with sources</button></footer>`,
   do: ['A 3px bar beside each claim has one segment for every source behind it.', 'Claims with thin support use the second accent and say so in words.', 'Sources quote the exact line that was used, and list what was ignored.'],

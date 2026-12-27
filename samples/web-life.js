@@ -1,7 +1,7 @@
 /* Websites: health, learning and everyday pages */
 {
 web({
-  id: 'sleepsteps', n: 'Sleep steps', fam: 'Health and learning', is: 'A night drawn as one stepped line with weight',
+  id: 'sleepsteps', n: 'Sleep steps', fam: 'Everyday', is: 'A night drawn as one stepped line with weight',
   p: ['Dusk: 1a1b1f 27292f e9eaef 8fa0dc d6a26a', 'Ember: 1c1a1a 292626 eee9e7 d6826c 8fa8b3', 'Fog green: 1a1c1b 262a28 e8ebe9 86b0a0 cda363', 'Light: f1f1f4 ffffff 1a1b1f 4456a8 9a5512'],
   fd: 'Quicksand|400;500;600;700', v: { r: '7px', rb: '99px', bw: '14px', sh: 'none', sp: '12px' },
   css: `
@@ -19,7 +19,7 @@ ${svg(600, 200, `${each(['Awake', 'Dreaming', 'Light', 'Deep'], (n) => `<text x=
 });
 
 web({
-  id: 'zoneweeks', n: 'Training weeks', fam: 'Health and learning', is: 'Sixteen weeks of effort as stacked blocks',
+  id: 'zoneweeks', n: 'Training weeks', fam: 'Everyday', is: 'Sixteen weeks of effort as stacked blocks',
   p: ['River: 191c1e 262b2e e7ebee 6faccb c2a878', 'Rust: 1b1a19 292725 ece8e2 d57b4e 8a9ba3', 'Lime grey: 1b1c18 282a24 ebece3 aeb95b c37f58', 'Light: eeedea ffffff 1b1a19 b0421a 4c616b'],
   fd: 'Saira Semi Condensed|400;500;600;700', v: { r: '0px', rb: '0px', bw: '0px', sh: 'none', sp: '3px' },
   css: `
@@ -39,14 +39,14 @@ h1{position:absolute;left:28px;top:20px;font:600 42px/.95 var(--fd);letter-spaci
 });
 
 web({
-  id: 'yeardots', n: 'Year of dots', fam: 'Health and learning', is: 'A habit tracker with every day of the year in view',
+  id: 'yeardots', n: 'Year of dots', fam: 'Everyday', is: 'A habit tracker with every day of the year in view',
   p: ['Mint: 1a1d1b 262a28 e8ece9 7fbf98', 'Amber: 1c1b18 2a2824 edeae0 dcab52', 'Rose: 1d1b1c 2a2728 efe9ea dc8792', 'Light: f6f6f3 ffffff 1a1d1b 27754a'],
   fd: 'Varela Round|400', fb: 'Varela Round|400', v: { r: '50%', rb: '99px', bw: '0px', sh: 'none', sp: '5px' },
   css: `
 .l{position:absolute;left:28px;top:24px;bottom:24px;width:150px;display:flex;flex-direction:column}h1{font:400 33px/1.05 var(--fd);letter-spacing:-.055em}.l p{color:var(--mut);margin-top:auto;font-size:13.5px}.l p b{display:block;font:400 58px/.95 var(--fd);letter-spacing:-.07em;color:var(--at)}
 .l button{margin-top:16px;height:46px;border-radius:var(--rb);background:var(--ac);color:var(--on);font-size:15px;text-align:center}.l button:hover{filter:brightness(1.08)}
 .g{position:absolute;right:26px;top:24px;display:grid;grid-template-columns:repeat(12,26px);gap:0 5px;text-align:center;color:var(--mut);font-size:11.5px}.g div{display:grid;justify-items:center;gap:0;align-content:start}
-.g i{width:9px;height:10.300px;background:radial-gradient(circle,var(--c) var(--r1),transparent calc(var(--r1) + .5px));--c:var(--ln);--r1:1.500px;scale:1;transition:scale .15s}.g i.y{--c:var(--ac);--r1:4px}.g i.t{--c:var(--ink);--r1:4px}.g i:hover{scale:1.7}.g span{margin-bottom:5px}`,
+.g i{width:9px;height:10.3px;background:radial-gradient(circle,var(--c) var(--r1),transparent calc(var(--r1) + .5px));--c:var(--ln);--r1:1.5px;scale:1;transition:scale .15s}.g i.y{--c:var(--ac);--r1:4px}.g i.t{--c:var(--ink);--r1:4px}.g i:hover{scale:1.7}.g span{margin-bottom:5px}`,
   html: (() => { const r = rnd(12); const D = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]; return `
 <section class="l"><h1>Read before bed</h1><p><b>23</b>nights in a row</p><button>Done tonight</button></section>
 <section class="g">${['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'].map((m, k) => `<div><span>${m}</span>${rep(D[k], d => { const n = k < 9 || (k === 9 && d < 26), t = k === 9 && d === 26, s = k === 9 && d > 2; return `<i class="${t ? 't' : n && (s || r() < .35 + k * .055) ? 'y' : ''}"></i>`; })}</div>`).join('')}</section>`; })(),
@@ -55,7 +55,7 @@ web({
 });
 
 web({
-  id: 'cooktracks', n: 'Cooking tracks', fam: 'Health and learning', is: 'A recipe laid out as overlapping lanes of time',
+  id: 'cooktracks', n: 'Cooking tracks', fam: 'Everyday', is: 'A recipe laid out as overlapping lanes of time',
   p: ['Sea: 191c1d 262b2c e8ecec 6fb0b0 d3a35c', 'Paprika: 1c1a18 2a2724 eee8df d9794f a8a872', 'Fig: 1d1a1d 2a262a eee8ed b98aac a3a77a', 'Light: f5f2ec ffffff 1c1a18 b0401a 5f6321'],
   fd: 'Vollkorn|400;500;600|serif', fb: 'Commissioner|400;500;600', v: { r: '99px', rb: '99px', bw: '0px', sh: 'none', sp: '8px' },
   css: `
@@ -77,7 +77,7 @@ h1{position:absolute;left:28px;top:18px;font:500 36px/1.05 var(--fd);letter-spac
 });
 
 web({
-  id: 'lessonpath', n: 'Lesson path', fam: 'Health and learning', is: 'A course as one thick bending road with shaped stops',
+  id: 'lessonpath', n: 'Lesson path', fam: 'Everyday', is: 'A course as one thick bending road with shaped stops',
   p: ['Marigold: 1b1b1a 292927 edece6 dda14b 7fa3b8', 'Fern: 1a1d1a 262b26 e9ede7 8bbd79 d09566', 'Periwinkle: 1b1b1f 28282f ebebf0 939be0 d5a56a', 'Light: eeeee9 ffffff 1b1b1a 925805 2b5f7c'],
   fd: 'Fredoka|400;500;600', v: { r: '18px', rb: '14px', bw: '26px', sh: 'none', sp: '10px' },
   css: `
@@ -99,7 +99,7 @@ ${svg(600, 390, `<path d="M640 46H330a48 48 0 0 0 0 96h170a50 50 0 0 1 0 100H350
 });
 
 web({
-  id: 'recallfan', n: 'Recall fan', fam: 'Health and learning', is: 'Flash cards fanned behind one big question',
+  id: 'recallfan', n: 'Recall fan', fam: 'Everyday', is: 'Flash cards fanned behind one big question',
   p: ['Lilac: 1c1b1f 2a282f eceaf1 a698d6', 'Clay: 1c1b1a 2b2927 efeae3 d88660', 'Teal: 191d1d 262c2c e7ecec 68aba8', 'Light: e5e3de ffffff 1c1b1a ad471d'],
   fd: 'Hedvig Letters Serif|400|serif', fb: 'Afacad|400;500;600', v: { r: '16px', rb: '12px', bw: '1px', sh: '0 2px 10px rgb(0 0 0/.22)', sp: '4px' },
   css: `
@@ -116,7 +116,7 @@ web({
 });
 
 web({
-  id: 'onequestion', n: 'One question', fam: 'Health and learning', is: 'A clinic form that asks one thing at a time',
+  id: 'onequestion', n: 'One question', fam: 'Everyday', is: 'A clinic form that asks one thing at a time',
   p: ['Sea glass: 1a1d1d 262b2a e8eceb 82bdb1', 'Dawn: 1e1b1a 2b2726 f0e9e6 e0927a', 'Cloud: 1b1d20 272a2f e9ebef 8fb0df', 'Light: f3f6f5 ffffff 1a1d1d 1f6a5c'],
   fd: 'Atkinson Hyperlegible Next|400;500;600;700', v: { r: '14px', rb: '14px', bw: '2px', sh: 'none', sp: '10px' },
   css: `
@@ -135,7 +135,7 @@ web({
 });
 
 web({
-  id: 'halfdoor', n: 'Half door', fam: 'Health and learning', is: 'A sign-in page with a woven pattern as the other half',
+  id: 'halfdoor', n: 'Half door', fam: 'Everyday', is: 'A sign-in page with a woven pattern as the other half',
   p: ['Reed: 1b1d1a 282b26 eaece5 98ae6e c98e5b', 'Weave: 1b1b1b 29292a ebe9e4 d28158 6f8fa3', 'Berry: 1c1b1d 29272b ece9ed b47d99 7b9a98', 'Light: f1f0ed ffffff 1b1b1b b2481c 2f5f7c'],
   fd: 'Readex Pro|300;400;500;600', v: { r: '0px', rb: '8px', bw: '1.5px', sh: 'none', sp: '12px' },
   css: `
@@ -153,7 +153,7 @@ h1{font:400 31px/1.05 var(--fd);letter-spacing:-.05em;margin-bottom:22px}
 });
 
 web({
-  id: 'iconfirst', n: 'Icon first', fam: 'Health and learning', is: 'An app page that opens with its icon at poster size',
+  id: 'iconfirst', n: 'Icon first', fam: 'Everyday', is: 'An app page that opens with its icon at poster size',
   p: ['Tangerine: 1b1b1c 29292b ecebe9 e08a55 86a0b3', 'Pool: 191c1e 262b2e e7ebed 62afc4 d9aa62', 'Moss: 1b1c19 282a25 ebece5 9fb266 c97f58', 'Light: ecebe7 ffffff 1b1b1c b9501a 2f5c78'],
   fd: 'Baloo 2|500;600;700', fb: 'Sofia Sans|400;500;600', v: { r: '58px', rb: '99px', bw: '0px', sh: '0 26px 50px rgb(0 0 0/.35)', sp: '14px' },
   css: `
@@ -172,7 +172,7 @@ web({
 });
 
 web({
-  id: 'lostpage', n: 'Lost page', fam: 'Health and learning', is: 'A not-found page where the zero is a search field',
+  id: 'lostpage', n: 'Lost page', fam: 'Everyday', is: 'A not-found page where the zero is a search field',
   p: ['Sky: 191b1e 26292e e8eaed 7eaedd', 'Rust: 1a1a1a 282827 ebeae7 d67d53', 'Moss: 1a1c1a 262a26 e9ebe7 8fb580', 'Light: ededea ffffff 1a1a1a b4471b'],
   fd: 'Hind|400;500;600', v: { r: '99px', rb: '99px', bw: '34px', sh: 'none', sp: '10px' },
   css: `
@@ -183,7 +183,7 @@ svg.x{position:absolute;left:0;top:52px}
   html: `
 <header class="t"><b>Fernhill Library</b><a>Home</a></header>
 ${svg(600, 222, '<g fill="var(--sf)"><path d="M108 0h42v128h26v40h-26v42h-42v-42H16v-40zM108 62L66 128h42zM518 0h42v128h26v40h-26v42h-42v-42h-92v-40zM518 62l-42 66h42z"/></g><rect x="166" y="0" width="268" height="222" rx="111" fill="var(--ac)"/>', 'class="x"')}
-<div class="z">opening ho<i></i><button>${ic('M7 2.500a4.500 4.500 0 1 0 .1 0M10.500 10.500L14 14', 18, 1.8)}</button></div>
+<div class="z">opening ho<i></i><button>${ic('M7 2.5a4.5 4.5 0 1 0 .1 0M10.5 10.5L14 14', 18, 1.8)}</button></div>
 <footer class="b"><h1>That page has moved, or never was</h1><p>Try <a>opening hours</a>, <a>renew a book</a> or <a>ask a person</a>.</p></footer>`,
   do: ['The digits fill the width. The zero is a solid pill with a working search field inside.', 'The fours are quiet surface colour, so the eye goes to the field.', 'Three likely pages are written as a sentence.'],
   no: 'No joke illustration, no “oops”, no single “go home” button.',

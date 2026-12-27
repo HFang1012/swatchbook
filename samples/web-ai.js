@@ -1,6 +1,6 @@
 /* Websites: AI */
 {
-const up = ic('M8 13V3M3.500 7.500L8 3l4.500 4.500', 15, 1.8);
+const up = ic('M8 13V3M3.5 7.5L8 3l4.5 4.5', 15, 1.8);
 web({
   id: 'composer', n: 'Composer', fam: 'AI', is: 'A calm greeting over one large message box',
   p: ['Clay and sky: 262624 30302e f5f3ec d97c5a 7fabd0', 'Moss: 20231f 2b2f29 eff1ea a3b86c 86a8b8', 'Slate: 1f2327 2a2f34 ebeff2 82b1d6 d99a6c', 'Paper: f4f3ef ffffff 23221f b9532f 2f6690'],
@@ -25,7 +25,7 @@ h1 svg{color:var(--ac)}
 .tips{display:flex;gap:8px;margin-top:15px;font-size:13px}
 .tips a{padding:7px 13px;border:1px solid var(--ln);border-radius:var(--rb);color:var(--mut)}.tips a:hover{color:var(--ink);background:var(--sf)}`,
   html: `
-<nav class="rail"><a>${ic('M8 3v10M3 8h10')}</a><a>${ic('M2.500 4h11M2.500 8h11M2.500 12h7')}</a><a>${ic('M3 3h4v4H3zM9 3h4v4H9zM3 9h4v4H3zM9 9h4v4H9z')}</a><a>N</a></nav>
+<nav class="rail"><a>${ic('M8 3v10M3 8h10')}</a><a>${ic('M2.5 4h11M2.5 8h11M2.5 12h7')}</a><a>${ic('M3 3h4v4H3zM9 3h4v4H9zM3 9h4v4H3zM9 9h4v4H9z')}</a><a>N</a></nav>
 <main class="mid"><h1>${svg(30, 30, `<path d="${ticks(15, 15, 4, 14, 0, 324, 9)}" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>`)}Evening, Noor</h1>
 <div class="box"><p>What are we working on?</p><div class="row"><a>${ic('M8 3v10M3 8h10')}</a><a class="on">${ic('M8 2a6 6 0 1 0 .1 0M2 8h12M8 2c-3 4-3 8 0 12M8 2c3 4 3 8 0 12', 15, 1.2)}Search</a><span>Large, thinking</span><button class="send">${up}</button></div></div>
 <div class="tips"><a>Draft a reply</a><a>Explain a file</a><a>Plan my week</a></div></main>`,
@@ -186,8 +186,8 @@ web({
 .bar{position:absolute;left:50%;top:50%;translate:-50% -50%;width:446px;height:56px;background:var(--bg);border-radius:16px;box-shadow:var(--sh);display:flex;align-items:center;padding:0 8px 0 18px;font-size:14px}
 .bar button{margin-left:auto;background:var(--ink);color:var(--bg);font-weight:700;padding:0 16px;height:40px;border-radius:var(--rb)}.bar button:hover{background:var(--ac);color:var(--on)}
 .name{position:absolute;left:20px;top:16px;font:700 17px/1 var(--fd);color:var(--ink)}
-.t{position:absolute;right:20px;top:15px;display:flex;gap:16px;font-weight:600}
-.k{position:absolute;left:20px;bottom:16px;font-size:12.5px}`,
+.t{position:absolute;right:0;top:0;height:44px;padding:0 20px;display:flex;align-items:center;gap:16px;font-weight:600;background:var(--bg);border-radius:0 0 0 14px}
+.k{position:absolute;left:0;bottom:0;padding:10px 18px 11px 20px;font-size:12.5px;background:var(--bg);border-radius:0 14px 0 0}`,
   html: `
 <div class="g"><div>${svg(320, 192, '<rect width="320" height="192" fill="var(--sf)"/><circle cx="214" cy="150" r="96" fill="var(--ac)"/><path d="M0 150h320v42H0z" fill="var(--ac2)"/><path d="M118 150a96 96 0 0 1 192 0z" fill="var(--ac)"/>', 'preserveAspectRatio="xMidYMid slice"')}</div>
 <div>${svg(280, 192, `<rect width="280" height="192" fill="var(--ac2)"/>${rep(7, i => `<path d="M${i * 44 - 10} 192V${120 - (i * 37) % 80}a22 22 0 0 1 44 0V192z" fill="${i % 2 ? 'var(--bg)' : 'var(--sf)'}"/>`)}`, 'preserveAspectRatio="xMidYMid slice"')}</div>
@@ -195,7 +195,7 @@ web({
 <div>${svg(280, 192, '<rect width="280" height="192" fill="var(--sf)"/><path d="M60 192L140 40l80 152z" fill="var(--ac)"/><path d="M140 40l80 152h-46L140 40z" fill="var(--bg)"/><path d="M0 192L70 96l52 96z" fill="var(--ac2)"/>', 'preserveAspectRatio="xMidYMid slice"')}</div></div>
 <span class="name">Paintbox</span><nav class="t"><a>Gallery</a><a>Pricing</a></nav>
 <div class="bar">hills at dusk, cut paper, two colours<button>Make four</button></div><p class="k">One prompt, four takes</p>`,
-  do: ['The page is four images with 6px gaps, no margins and square corners.', 'The prompt bar sits exactly on the point where all four meet.', 'Navigation is plain text laid over the top images.'],
+  do: ['The page is four images with 6px gaps, no margins and square corners.', 'The prompt bar sits exactly on the point where all four meet.', 'Navigation and caption sit in notches cut from the corners, in the page colour.'],
   no: 'No rounded image corners, no captions on tiles, no hero headline.',
 });
 
@@ -241,7 +241,7 @@ h1{position:absolute;left:26px;top:56px;width:216px;font:600 30px/1.05 var(--fd)
 .bar{position:absolute;left:26px;bottom:24px;display:flex;background:var(--sf);border-radius:10px;padding:4px}
 .bar a{padding:8px 14px;border-radius:7px;font-weight:500;color:var(--mut);font-size:12.5px}.bar a:hover{color:var(--ink)}.bar a.on{background:var(--ac);color:var(--on)}`,
   html: (() => { const N = { a: [402, 196, 62, 'ac'], b: [292, 270, 34, 'sf'], c: [504, 108, 40, 'sf'], d: [530, 258, 46, 'sf'], e: [320, 92, 30, 'sf'], f: [420, 340, 30, 'ac2'], g: [430, 52, 20, 'sf'], h: [248, 206, 15, 'sf'] }, L = { a: 'Kitchen', b: 'Tiles', c: 'Budget', d: 'Builders', e: 'Colours', f: 'Snags', g: '', h: '' }, E = ['ab', 'ac', 'ad', 'ae', 'af', 'cg', 'eg', 'bh', 'df', 'cd']; return `
-<svg class="m" width="600" height="390" viewBox="0 0 600 390"><g stroke="var(--ln)" stroke-width="1.500">${each(E, ([p, q]) => `<path d="M${N[p][0]} ${N[p][1]}L${N[q][0]} ${N[q][1]}"/>`)}</g>
+<svg class="m" width="600" height="390" viewBox="0 0 600 390"><g stroke="var(--ln)" stroke-width="1.5">${each(E, ([p, q]) => `<path d="M${N[p][0]} ${N[p][1]}L${N[q][0]} ${N[q][1]}"/>`)}</g>
 ${each(Object.entries(N), ([k, [x, y, r, c]]) => `<g><circle cx="${x}" cy="${y}" r="${r}" fill="var(--${c})" stroke="var(--bg)" stroke-width="5"/><text x="${x}" y="${y + 4}" style="${c === 'ac' ? 'fill:var(--on);font-size:15px;font-weight:600' : c === 'ac2' ? 'fill:var(--on2)' : ''}">${L[k]}</text></g>`)}</svg>
 <b class="top">Recall</b><h1>Your notes already know each other</h1><p class="p">Write anywhere. Recall links what belongs together.</p>
 <nav class="bar"><a class="on">Map</a><a>List</a><a>Timeline</a></nav>`; })(),

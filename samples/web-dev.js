@@ -6,9 +6,9 @@ web({
   fd: 'Host Grotesk|400;500;600', fm: 'JetBrains Mono|400|monospace', v: { r: '0px', rb: '7px', bw: '1px', sh: 'none', sp: '8px' },
   css: `
 .top{display:flex;align-items:center;gap:20px;height:50px;padding:0 24px;font-size:13px;color:var(--mut)}.top b{font-weight:600;color:var(--ink);font-size:15px;margin-right:auto}.top button{color:var(--ink);font-weight:500}
-h1{padding:16px 24px 0;font:500 34px/1.05 var(--fd);letter-spacing:-.045em}
+h1{padding:16px 24px 0;font:500 32px/1.1 var(--fd);letter-spacing:-.045em}
 .sub{padding:9px 24px 0;color:var(--mut);font-size:14px;display:flex;justify-content:space-between;align-items:center}
-.sub button{background:var(--ink);color:var(--bg);font-weight:600;font-size:13px;padding:9px 15px;border-radius:var(--rb);margin-top:-16px}.sub button:hover{background:var(--ac2);color:var(--on2)}
+.sub button{background:var(--ink);color:var(--bg);font-weight:600;font-size:13px;padding:9px 15px;border-radius:var(--rb);margin-top:-4px}.sub button:hover{background:var(--ac2);color:var(--on2)}
 .d{position:absolute;left:0;right:0;bottom:0;height:224px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:var(--sf);font:400 11.5px/22px var(--fm)}
 .d>div{padding-top:11px;border-top:1px solid var(--ln)}.d>div+div{border-left:1px solid var(--ln)}
 .d p{white-space:pre;overflow:hidden;height:22px}
@@ -74,11 +74,11 @@ h3{font-weight:700;font-size:15px;margin-bottom:3px}
 .out{position:absolute;right:22px;top:72px;width:94px;font-size:12px;line-height:26px;color:var(--mut);border-left:2px solid var(--ln);padding-left:12px}
 .out::before{content:"";position:absolute;left:-2px;top:30px;width:2px;height:48px;background:var(--ac)}.out a{display:block}.out a:nth-child(2),.out a:nth-child(3){color:var(--ink)}`,
   html: `
-<header class="top"><b>Ferry</b><a>Guides</a><a>Reference</a><div class="find">${ic('M7 2.500a4.500 4.500 0 1 0 .1 0M10.500 10.500L14 14', 13)}Search<kbd>/</kbd></div></header>
+<header class="top"><b>Ferry</b><a>Guides</a><a>Reference</a><div class="find">${ic('M7 2.5a4.5 4.5 0 1 0 .1 0M10.5 10.5L14 14', 13)}Search<kbd>/</kbd></div></header>
 <nav class="nav"><h2>Start</h2><a>Install</a><a class="on">First queue</a><a>Concepts</a><h2>Running it</h2><a>Retries</a><a>Schedules</a><a>Rate limits</a><a>Dashboard</a></nav>
 <article><h1>Your first queue</h1><p>A queue holds work until a worker is free. Name it, give it a function, and push to it from anywhere.</p>
 <pre><em>const</em> emails = queue(<em>'emails'</em>, send)
-<em>await</em> emails.push({ to: user.id })<button>${ic('M5.500 5.500h8v8h-8zM10.500 5.500v-3h-8v8h3', 14, 1.3)}</button></pre>
+<em>await</em> emails.push({ to: user.id })<button>${ic('M5.5 5.5h8v8h-8zM10.5 5.5v-3h-8v8h3', 14, 1.3)}</button></pre>
 <h3>When something fails</h3><p>Ferry tries again after 10 seconds, then backs off. Change that with <code>retry</code>.</p></article>
 <nav class="out"><a>Overview</a><a>Make one</a><a>When it fails</a><a>Limits</a><a>Next</a></nav>`,
   do: ['Three plain columns: 118px nav, 300px text, 94px outline. Only code has a background.', 'A 2px track runs beside the outline. The accent segment is as long as the sections in view.', 'Headings are heavier, not larger, below the page title.'],
@@ -201,7 +201,7 @@ svg.w{position:absolute;inset:0;color:var(--mut)}
 .t p:hover{background:var(--ln)}.t p:last-child{border-radius:0 0 7px 7px}`,
   html: (() => { const T = (x, y, n, r) => `<div class="t" style="left:${x}px;top:${y}px"><h2>${n}</h2>${each(r, ([a, b, c]) => `<p class="${c || ''}">${a}<span>${b}</span></p>`)}</div>`; return `
 <nav class="top"><b>Rowhouse</b><a>Docs</a><a>Pricing</a><a>Sign in</a></nav>
-<svg class="w" width="600" height="390" viewBox="0 0 600 390" fill="none" stroke="currentColor" stroke-width="1.500"><path d="M174 104H212V160H250M398 135H500V212M398 185H412V278H374"/><g fill="var(--bg)"><circle cx="177" cy="104" r="4"/><circle cx="247" cy="160" r="4"/><circle cx="401" cy="135" r="4"/><circle cx="500" cy="209" r="4"/><circle cx="401" cy="185" r="4"/><circle cx="377" cy="278" r="4"/></g></svg>
+<svg class="w" width="600" height="390" viewBox="0 0 600 390" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M174 104H212V160H250M398 135H500V212M398 185H412V278H374"/><g fill="var(--bg)"><circle cx="177" cy="104" r="4"/><circle cx="247" cy="160" r="4"/><circle cx="401" cy="135" r="4"/><circle cx="500" cy="209" r="4"/><circle cx="401" cy="185" r="4"/><circle cx="377" cy="278" r="4"/></g></svg>
 ${T(26, 62, 'users', [['id', 'uuid', 'k'], ['email', 'text'], ['joined', 'date'], ['plan', 'enum']])}${T(250, 92, 'orders', [['id', 'uuid', 'k'], ['user_id', 'uuid', 'f'], ['item_id', 'uuid', 'f'], ['paid', 'bool']])}${T(426, 212, 'refunds', [['order_id', 'uuid', 'f'], ['amount', 'int'], ['reason', 'text']])}${T(226, 252, 'items', [['id', 'uuid', 'k'], ['name', 'text'], ['stock', 'int']])}
 <h1>Draw the tables. Get the database.</h1><button class="go">Start with a blank one</button>`; })(),
   do: ['Lines are 1.5px, turn only at right angles and end in small hollow circles.', 'Keys use the first accent and foreign keys the second. Everything else is text or muted.', 'The page itself is the canvas. The headline takes a free corner.'],
