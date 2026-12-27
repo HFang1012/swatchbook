@@ -3,7 +3,7 @@
 const flap = (t, n, c = '') => `<span class="w ${c}">${each([...t.padEnd(n)], c => `<i>${c === ' ' ? '' : c}</i>`)}</span>`;
 web({
   id: 'splitflap', n: 'Split-flap', fam: 'Themed', is: 'Live list on a mechanical flap board, for launches, queues or schedules',
-  p: ['Charcoal: 1d1e1f 2c2d2f f0eee7 e0a94a', 'Clay: 262624 343431 f5f3ec d97f5c', 'Daylight: d9dad6 fbfbf8 1a1c1b b23a22', 'Slate: 1f2429 2d343b eaeef0 86b3d4'],
+  p: ['Charcoal: 2d2e2f 3d3e40 f0eee7 e0a94a', 'Clay: 353533 171715 f5f3ec d97f5c', 'Daylight: d9dad6 fbfbf8 1a1c1b b23a22', 'Slate: 3b3f43 4b4f53 eaeef0 77b5e0'],
   fd: 'Sofia Sans Extra Condensed|600;800', fb: 'Sofia Sans|400;600',
   v: { r: '2px', bw: '1px', sh: 'inset 0 -1px 0 rgb(0 0 0/.35), 0 1px 0 rgb(0 0 0/.25)', sp: '6px' },
   css: `
@@ -40,7 +40,7 @@ h1{font:600 43px/.95 var(--fd);padding:22px 22px 18px;width:370px}
 
 web({
   id: 'nightline', n: 'Phosphor', fam: 'Themed', is: 'Dial-up style message board on one phosphor colour',
-  p: ['Warm grey: 1b1b19 272724 dcd8cc e0a45c', 'Cool grey: 181b1e 23272b cfd8dd 8bb8d8', 'Pine: 111915 1b2620 b5d6c0 d8f0de', 'Paper: e9ebe6 ffffff 20241f 20241f'],
+  p: ['Warm grey: 070705 1c1c1a dcd8cc e8a044', 'Cool grey: 090b0e 363a3d cfd8dd 7cbae4', 'Pine: 2a2f2d 3b403d b5d6c0 b6dcc0', 'Paper: e9ebe6 ffffff 20241f 20241f'],
   fd: 'VT323|400|monospace', v: { r: '0px', bw: '3px', sh: 'none', sp: '18px' },
   css: `
 font:400 18px/18px var(--fd);padding:22px 20px
@@ -83,7 +83,7 @@ const ART = {
 };
 web({
   id: 'cobble', n: 'Voxel', fam: 'Themed', is: 'Bevelled block slabs with a hotbar for navigation',
-  p: ['Stone: 252627 404243 f1f1ed 7fae55 a9744a', 'Deep slate: 1e2024 34373d eceef2 5fb7a8 8d7a66', 'Copper: 242220 3f3b37 f3efe8 d6804f 6f9a8c', 'Sandstone: d8cda8 f1e9cd 2f2a1c a8521f 7d8a4a'],
+  p: ['Stone: 252627 404243 f1f1ed 7fae55 a9744a', 'Deep slate: 050609 1a1c20 eceef2 a3dfd3 8d7a66', 'Copper: 373533 191715 f3efe8 d6804f 6f9a8c', 'Sandstone: d8cda8 f1e9cd 2f2a1c a8521f 7d8a4a'],
   fd: 'Jersey 15|400', fb: 'Golos Text|400;600',
   v: { r: '0px', bw: '3px', sh: 'inset 3px 3px 0 rgb(255 255 255/.22), inset -3px -3px 0 rgb(0 0 0/.35)', sp: '4px' },
   css: `
@@ -120,7 +120,7 @@ p{position:relative;padding-left:24px;width:330px;color:color-mix(in srgb,var(--
 
 web({
   id: 'tearoff', n: 'Tear-off', fam: 'Themed', is: 'Ticket with a perforated stub, for bookings, events or orders',
-  p: ['Ink: 191d22 272d34 e9eef1 7fb0d6', 'Graphite: 1c1d1f 2b2d30 f0eee8 db8059', 'Moss: 1c1f1b 2b302a edefe7 a9bd6c', 'Paper: d5d9d6 fbfbf9 16211d c23a26'],
+  p: ['Ink: 242e3f 353f51 e9eef1 b2d6f3', 'Graphite: 060608 1b1c1e f0eee8 db8059', 'Moss: 0a0c09 373a36 edefe7 a7bf5a', 'Paper: d5d9d6 fbfbf9 16211d c23a26'],
   fd: 'B612|400;700', fm: 'B612 Mono|400|monospace',
   v: { r: '14px', bw: '1px', sh: '0 10px 0 -4px rgb(0 0 0/.12)', sp: '8px' },
   css: `
@@ -164,7 +164,7 @@ h1{padding:8px 24px 16px;font:700 27px/1.1 var(--fd);letter-spacing:-.02em}
 
 web({
   id: 'receipt', n: 'Receipt', fam: 'Themed', is: 'Thermal paper roll that itemises a plan, bill or summary',
-  p: ['Dark roll: 1a1b1c 292b2c eceae3 87add0', 'Clay: 232220 32312e f2eee5 dd8b66', 'White roll: 26292b f3f3ee 1c1f20 1c1f20', 'Counter: 2f5d50 fdfdfa 1e2220 2f5d50'],
+  p: ['Dark roll: 1e2123 e6eaed 1b1d20 87add0', 'Clay: 22201d ebe9e5 1e1d1a e9875a', 'White roll: 26292b f3f3ee 1c1f20 1c1f20', 'Counter: 2f5d50 fdfdfa 1e2220 2f5d50'],
   fd: 'Sometype Mono|400;700|monospace', fb: 'Sometype Mono|400;700|monospace',
   v: { r: '0px', bw: '1px', sh: '0 3px 14px rgb(0 0 0/.22)', sp: '7px' },
   css: `
@@ -202,7 +202,7 @@ ${each([['Contractors', '412.60'], ['Software', '238.15'], ['Office', '190.00'],
 
 web({
   id: 'linemap', n: 'Line map', fam: 'Themed', is: 'Thick route lines carry the navigation and the steps',
-  p: ['Rose line: 211e20 2f2b2e f1ecee d98196 8fa3b5', 'Two lines: 1d1f21 2a2d30 eeede8 dc7f55 77a5cc', 'Moss line: 1b1e1b 292d28 ecefe6 a5bf68 8b9490', 'Daylight: f0f1ef ffffff 16181a d6322c 16181a'],
+  p: ['Rose line: 413d3f 514d4f f1ecee d98196 8fa3b5', 'Two lines: 333638 151719 eeede8 ffc1a6 77a5cc', 'Moss line: 050705 1a1d1a ecefe6 a5bf68 8b9490', 'Daylight: f0f1ef ffffff 16181a d6322c 16181a'],
   fd: 'Red Hat Display|500;800', fb: 'Red Hat Text|400;600',
   v: { r: '99px', bw: '9px', sh: 'none', sp: '9px' },
   css: `
@@ -237,7 +237,7 @@ ${each([[250, 34], [342, 34], [436, 34], [530, 34], [46, 96], [46, 168], [230, 3
 
 web({
   id: 'wayfinding', n: 'Wayfinding', fam: 'Themed', is: 'Flat sign panels and heavy arrows, good for help pages and menus',
-  p: ['Signal: 1b1c1d 2a2b2d f3f1e9 e3b23f', 'Clay: 242321 34332f f4f1e8 dd835d', 'Sky: 1a1e22 283037 ebeff2 82b4da', 'Yellow panel: f4c51c e5b70f 1a1a18 1a1a18'],
+  p: ['Signal: 060707 1b1c1d f3f1e9 e5b136', 'Clay: 3f3e3c 4f4e4c f4f1e8 dd835d', 'Sky: 323639 14181b ebeff2 73b5e6', 'Yellow panel: f4c51c e5b70f 1a1a18 1a1a18'],
   fd: 'Overpass|600;800', v: { r: '0px', bw: '6px', sh: 'none', sp: '12px' },
   css: `
 --panel:var(--ac);--pt:var(--on);font-weight:600
@@ -263,7 +263,7 @@ h1{font:800 42px/1 var(--fd);letter-spacing:-.03em}
 
 web({
   id: 'onebit', n: 'One bit', fam: 'Themed', is: 'Overlapping windows drawn in two tones and dither',
-  p: ['Night: 1a1a1a 1a1a1a e4e2da e4e2da', 'Slate: 171c22 171c22 cfdbe4 cfdbe4', 'Clay: 211d1b 211d1b eec3a8 eec3a8', 'Ink: ffffff ffffff 000000 000000'],
+  p: ['Night: 060606 1c1c1c e4e2da e4e2da', 'Slate: 2b2e32 3b3f43 cfdbe4 c2ddf1', 'Clay: 0e0a09 3d3836 eec3a8 efc8b0', 'Ink: ffffff ffffff 000000 000000'],
   fd: 'Pixelify Sans|400;600', v: { r: '0px', bw: '1px', sh: '2px 2px 0 var(--ink)', sp: '4px' },
   css: `
 background:conic-gradient(var(--ink) 25%,var(--bg) 0 50%,var(--ink) 0 75%,var(--bg) 0) 0 0/2px 2px;font:400 14px/1.35 var(--fd)
@@ -299,7 +299,7 @@ background:conic-gradient(var(--ink) 25%,var(--bg) 0 50%,var(--ink) 0 75%,var(--
 
 web({
   id: 'teletext', n: 'Teletext', fam: 'Themed', is: 'News and listings on a coarse block grid',
-  p: ['Studio: 161718 26282a ecebe5 dcb455 74a8c2', 'Clay: 1f1e1c 302e2b f0ece3 db8159 8fa889', 'Moss: 171a17 272c27 e9ede4 b3c46d 7f9fb0', 'Test card: f1f1ee ffffff 141414 c22a1f 1c5c8a'],
+  p: ['Studio: 060707 1b1c1d ecebe5 e2b237 74a8c2', 'Clay: 363533 181715 f0ece3 fdc1a8 8fa889', 'Moss: 3c3f3c 4c504c e9ede4 b3c46d 7f9fb0', 'Test card: f1f1ee ffffff 141414 c22a1f 1c5c8a'],
   fd: 'DotGothic16|400', v: { r: '0px', bw: '0px', sh: 'none', sp: '15px' },
   css: `
 font:400 15px/20px var(--fd);padding:10px 15px
@@ -331,7 +331,7 @@ ul{padding-top:10px}
 
 web({
   id: 'circuit', n: 'Circuit board', fam: 'Themed', is: 'Copper traces join a chip to everything it connects',
-  p: ['Matte black: 1b1d1c 262a28 eef0ea d2a052', 'Slate: 1a1e23 262c33 e9edf0 86b2d6', 'Clay: 232120 312f2c f2eee7 dd8660', 'White mask: eceeec ffffff 1c211e 8f6212'],
+  p: ['Matte black: 010905 0d2017 eef0ea d2a052', 'Slate: 090b0f 36393d e9edf0 86b2d6', 'Clay: 2f2d2c 403e3d f2eee7 ec8556', 'White mask: eceeec ffffff 1c211e 8f6212'],
   fd: 'Sono|400;700|monospace', v: { r: '4px', bw: '1.5px', sh: 'none', sp: '8px' },
   css: `
 svg.tr{position:absolute;inset:0;color:var(--ac)}
@@ -366,7 +366,7 @@ ${each([['Forms', 77], ['Email', 125], ['Sheets', 168], ['Chat', 221], ['Billing
 const knob = (x, y, r, a, l) => `<g transform="translate(${x} ${y})"><path d="${ticks(0, 0, r + 5, r + 10, -140, 140, 10)}" stroke="var(--mut)" stroke-width="1.5"/><circle r="${r}" fill="var(--ink)"/><circle r="${r * .74}" fill="color-mix(in srgb,var(--ink) 84%,var(--sf))"/><path d="M0 ${-r * .3}V${-r + 1}" transform="rotate(${a})" stroke="var(--ac)" stroke-width="3.5"/><text y="${r + 23}" text-anchor="middle" font-size="11" fill="var(--ink)">${l}</text></g>`;
 web({
   id: 'knobs', n: 'Front panel', fam: 'Themed', is: 'Knobs, keycaps and screws, for settings and configurators',
-  p: ['Graphite: 1f2021 2e3031 eeede8 dd7d4f', 'Slate: 1c2025 2a3037 eaeef1 88b4d8', 'Moss: 1e201c 2d302a eef0e8 a9bd68', 'Putty: c9cbc4 dcded7 1b1d1c c43d17'],
+  p: ['Graphite: 3d3e40 4d4e50 eeede8 ee8451', 'Slate: 090b0f 36393d eaeef1 7ab5e5', 'Moss: 2d2f2a 3d3f3b eef0e8 cad99d', 'Putty: c9cbc4 dcded7 1b1d1c c43d17'],
   fd: 'Aldrich|400', fb: 'Hanken Grotesk|400;600', v: { r: '5px', bw: '1px', sh: 'inset 0 1px 0 rgb(255 255 255/.35), 0 2px 0 rgb(0 0 0/.25)', sp: '10px' },
   css: `
 .top{display:flex;gap:20px;padding:14px 26px;font-size:12.5px;font-weight:600}
@@ -398,7 +398,7 @@ svg.k{position:absolute;left:0;top:0}
 
 web({
   id: 'redline', n: 'Rev counter', fam: 'Themed', is: 'One huge dial, for speed, usage or any single number',
-  p: ['Slate: 181c20 22282d eaeef0 7fb2da', 'Cluster: 1a1b1c 242627 f2f1ed e0683f', 'Amber: 1c1b18 282722 f2efe6 e0aa45', 'White dial: eeeeea ffffff 161616 c9271a'],
+  p: ['Slate: 050709 191c1f eaeef0 70b3e6', 'Cluster: 2d2e2f 3d3e40 f2f1ed fdc1ad', 'Amber: 0c0b08 3a3936 f2efe6 e0aa45', 'White dial: eeeeea ffffff 161616 c9271a'],
   fd: 'Saira Extra Condensed|500;800', fb: 'Saira|400;600', v: { r: '3px', bw: '2px', sh: 'none', sp: '8px' },
   css: `
 svg.g{position:absolute;left:-62px;top:18px}
@@ -430,7 +430,7 @@ ${rep(10, i => { const [x, y] = polar(210, 210, 134, -120 + i * 26.67); return `
 
 web({
   id: 'sixdials', n: 'Six dials', fam: 'Themed', is: 'A grid of round cockpit gauges, for status and dashboards',
-  p: ['Graphite: 232527 131415 edece7 dd8d50', 'Slate: 20262b 11151a e8edf0 85b5dc', 'Moss: 232621 131512 ebeee6 adc06a', 'Hangar: d3d6d4 1e2222 f4f5f2 e6b429'],
+  p: ['Graphite: 333638 151719 edece7 e88a3e', 'Slate: 2a2e32 3b3f42 e8edf0 85b5dc', 'Moss: 3d3f3b 4d4f4b ebeee6 acc257', 'Hangar: d3d6d4 1e2222 f4f5f2 e6b429'],
   fd: 'Barlow Semi Condensed|400;600;700', v: { r: '50%', bw: '3px', sh: 'inset 0 0 0 3px rgb(0 0 0/.55), inset 0 6px 10px rgb(0 0 0/.5)', sp: '10px' },
   css: `
 .top{display:flex;gap:20px;padding:15px 26px;font-size:13.5px;font-weight:600}
@@ -458,7 +458,7 @@ ${face(T(6, -90, 90) + N(52) + L('84 ms'), 'Response', -24)}</div>`; })(),
 
 web({
   id: 'gridposter', n: 'Grid poster', fam: 'Themed', is: 'International-style layout with cropped, turned type',
-  p: ['Graphite: 1c1d1e 1c1d1e ecebe5 db7852', 'Slate: 1a1f24 1a1f24 e8edf0 82b0d6', 'Moss: 1d1f1b 1d1f1b eceee5 b2c46c', 'Vermilion: ee4a2f ee4a2f 120d0b ffffff'],
+  p: ['Graphite: 060707 1b1c1d ecebe5 ef8259', 'Slate: 090b0e 363a3d e8edf0 74b1e3', 'Moss: 2d2f2a 3d3f3b eceee5 cbd99b', 'Vermilion: ee4a2f ee4a2f 120d0b ffffff'],
   fd: 'Schibsted Grotesk|400;700;900', v: { r: '0px', bw: '1px', sh: 'none', sp: '20px' },
   css: `
 display:grid;grid-template-columns:repeat(6,1fr);column-gap:16px;padding:18px 22px;font-size:12px;line-height:1.35
@@ -485,7 +485,7 @@ hr{position:absolute;border:0;height:1px;background:currentColor;left:300px;widt
 const Q = (x, y, k, c) => { const s = 58, X = x * s, Y = y * s, d = { q1: `M${X} ${Y}h${s}a${s} ${s} 0 0 1-${s} ${s}z`, q2: `M${X + s} ${Y}v${s}a${s} ${s} 0 0 1-${s}-${s}z`, q3: `M${X + s} ${Y + s}h-${s}a${s} ${s} 0 0 1 ${s}-${s}z`, q4: `M${X} ${Y + s}v-${s}a${s} ${s} 0 0 1 ${s} ${s}z`, o: `M${X + s / 2} ${Y}a${s / 2} ${s / 2} 0 1 1-.1 0z`, t: `M${X} ${Y + s}L${X + s / 2} ${Y}L${X + s} ${Y + s}z`, h: `M${X} ${Y + s / 2}a${s / 2} ${s / 2} 0 0 1 ${s} 0z`, s: `M${X} ${Y}h${s}v${s}h-${s}z` }[k]; return `<path d="${d}" fill="var(--${c})"/>`; };
 web({
   id: 'primary', n: 'Primary shapes', fam: 'Themed', is: 'Circle, square and triangle tiles beside lowercase type',
-  p: ['Clay and sky: 1d1d1e 29292b ebe8df d47c55 7ea6c8', 'Ochre and moss: 1e1e1b 2a2a26 ece9dd d6a54a 8a9d6c', 'Two greys: 1b1c1d 27292a e6e6e2 a5a8a8 6e7273', 'Workshop: e4e3de d4d3cd 191919 c03526 e2ae2c'],
+  p: ['Clay and sky: 1d1d1e 29292b ebe8df d47c55 7ea6c8', 'Ochre and moss: 363632 171714 ece9dd efcb8e 8a9d6c', 'Two greys: 3d3e40 4d4e50 e6e6e2 a5a8a8 6e7273', 'Workshop: e4e3de d4d3cd 191919 c03526 e2ae2c'],
   fd: 'Jost|400;500;600', v: { r: '0px', bw: '4px', sh: 'none', sp: '14px' },
   css: `
 .art{position:absolute;right:0;top:0;width:290px;height:390px;background:var(--sf)}
@@ -508,7 +508,7 @@ button:hover{padding-right:36px}button{transition:padding .2s}`,
 
 web({
   id: 'diagonal', n: 'Diagonal', fam: 'Themed', is: 'Everything tilts to one angle and a wedge drives in',
-  p: ['Clay: 1d1d1c 2a2a28 ece8de d9734c', 'Slate: 1a1e22 262c31 e8edf0 7dafd8', 'Moss: 1c1e1a 292c26 ebeee3 a9bd63', 'Red wedge: e8e2d4 f3efe4 181614 c0271b'],
+  p: ['Clay: 0e0404 291516 ece8de ef8259', 'Slate: 2b2e32 3b3f43 e8edf0 7dafd8', 'Moss: 0a0c08 383a36 ebeee3 a8bf4f', 'Red wedge: e8e2d4 f3efe4 181614 c0271b'],
   fd: 'Oswald|500;700', fb: 'Archivo Narrow|400;700', v: { r: '0px', bw: '10px', sh: 'none', sp: '12px' },
   css: `
 .rot{position:absolute;left:-60px;top:-70px;width:740px;height:540px;rotate:-14deg}
@@ -530,7 +530,7 @@ h1{position:absolute;left:98px;top:186px;font:700 70px/.92 var(--fd);letter-spac
 
 web({
   id: 'indexcards', n: 'Index cards', fam: 'Themed', is: 'Tabbed ruled cards for docs, FAQs and reference',
-  p: ['Slate: 14181c 242a30 e7ecef 82b2d9', 'Graphite: 161718 27292b ebe9e2 dc8560', 'Moss: 151714 262a24 eaede3 a9bd6a', 'Oak drawer: 5a4a3a fbfaf4 22201c b0382a'],
+  p: ['Slate: 242e3f 353f51 e7ecef b3d6f3', 'Graphite: 343537 161718 ebe9e2 ec8558', 'Moss: 3d3f3c 4d4f4c eaede3 cad99e', 'Oak drawer: 5a4a3a fbfaf4 22201c b0382a'],
   fd: 'Cousine|400;700|monospace', v: { r: '5px', bw: '1px', sh: '0 -1px 3px rgb(0 0 0/.3)', sp: '21px' },
   css: `
 font:400 13px/21px var(--fd)
@@ -555,7 +555,7 @@ h1{position:absolute;left:26px;top:46px;font:700 25px/32px var(--fd);letter-spac
 
 web({
   id: 'greenbar', n: 'Green bar', fam: 'Themed', is: 'Continuous computer paper for tables, reports and prices',
-  p: ['Night run: 1a1b1c 252728 e6e7e2 9dc3a4 303634', 'Slate run: 171b1f 22282d e4eaee 8db8da 2c353d', 'Clay run: 1e1c1b 292725 efeae2 dd9068 38322e', 'Green bar: c9cbc7 fbfcf8 1b231d 1b231d b9dcc0'],
+  p: ['Night run: 010905 0d2017 e6e7e2 b8dcbe 303634', 'Slate run: 090b0e 363a3d e4eaee b2d6f3 2c353d', 'Clay run: 2f2d2c 403e3d efeae2 dd9068 38322e', 'Green bar: c9cbc7 fbfcf8 1b231d 1b231d b9dcc0'],
   fd: 'Nanum Gothic Coding|400;700|monospace', v: { r: '0px', bw: '1px', sh: '0 2px 6px rgb(0 0 0/.2)', sp: '20px' },
   css: `
 font:400 13.5px/20px var(--fd)
@@ -583,7 +583,7 @@ ${each([['North', '1,204', '48,160.00', '+4.1%'], ['Coast', '988', '41,496.50', 
 
 web({
   id: 'frontpage', n: 'Front page', fam: 'Themed', is: 'Five-column newspaper with a blackletter masthead',
-  p: ['Night edition: 1b1c1d 28292a e9e7e0 d98560', 'Slate edition: 191d21 262c31 e6ebee 88b3d6', 'Newsprint: e6e6e1 dcdcd6 161616 161616', 'Salmon edition: f3d9c6 ecccb5 231a16 8d1f1a'],
+  p: ['Night edition: 2d2e2f 3d3e40 e9e7e0 d98560', 'Slate edition: 3b3f43 4b4f53 e6ebee 88b3d6', 'Newsprint: e6e6e1 dcdcd6 161616 161616', 'Salmon edition: f3d9c6 ecccb5 231a16 8d1f1a'],
   fd: 'UnifrakturMaguntia|400|serif', fb: 'Old Standard TT|400;700|serif', v: { r: '0px', bw: '1px', sh: 'none', sp: '10px' },
   css: `
 font:400 11.5px/1.34 var(--fb);padding:12px 22px

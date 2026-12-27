@@ -2,7 +2,7 @@
 {
 web({
   id: 'cardpocket', n: 'Card pockets', fam: 'Money', is: 'Bank cards tucked into stitched wallet slots',
-  p: ['Fern and sand: 1a1d1a 272b27 e9ede8 82ab7d d0ab70', 'Clay and slate: 1c1b1a 2a2826 efeae3 d48560 7b93a6', 'Blue and grey: 1a1c20 262a30 e8ebef 7ba4d4 9da3ab', 'Light: e8e6e1 ffffff 1c1b1a b14c22 3c5a70'],
+  p: ['Fern and sand: 010905 0d2017 e9ede8 bcdbb9 d0ab70', 'Clay and slate: 3f3e3d 4f4e4d efeae3 d48560 7b93a6', 'Blue and grey: 33353a 15171b e8ebef 74a8e5 9da3ab', 'Light: c9cdce f3f5f5 1c1b1a b14c22 3c5a70'],
   fd: 'Urbanist|400;500;600;700', v: { r: '14px', rb: '99px', bw: '1.5px', sh: '0 -4px 14px rgb(0 0 0/.25)', sp: '12px' },
   css: `
 .w{position:absolute;right:30px;top:34px;width:264px;height:322px;background:var(--sf);border-radius:20px;overflow:hidden}
@@ -23,7 +23,7 @@ web({
 
 web({
   id: 'stairplans', n: 'Stair plans', fam: 'Money', is: 'Pricing as steps, each taller and wider than the last',
-  p: ['Ochre: 1c1b18 2a2824 eeebe2 d5a04a', 'Steel: 1b1d20 282b30 e9ebee 82a7d0', 'Mulberry: 1f1b1e 2c272b efe9ee c58aa9', 'Light: f2f1ec ffffff 1c1b17 875708'],
+  p: ['Ochre: 3f3e3b 4f4e4b eeebe2 d5a04a', 'Steel: 050709 1a1c1f e9ebee 78a9de', 'Mulberry: 383437 1a1619 efe9ee efc2d9', 'Light: ffffff ebecec 1c1b17 875708'],
   fd: 'Kumbh Sans|400;500;600;700', v: { r: '0px', rb: '6px', bw: '1px', sh: 'none', sp: '16px' },
   css: `
 .s1{position:absolute;bottom:0;padding:16px 18px;background:var(--c);color:var(--t)}
@@ -42,7 +42,7 @@ h1{position:absolute;left:30px;top:26px;font:600 33px/1.03 var(--fd);letter-spac
 
 web({
   id: 'usageruler', n: 'Usage ruler', fam: 'Money', is: 'A giant ruler you drag to see the price',
-  p: ['Teal: 191d1d 262b2b e8edec 6cb3ab', 'Coral: 1c1b1b 2a2828 eeebe9 dd7f66', 'Straw: 1c1c18 2a2a25 edecdf ccb35c', 'Light: f4f4f1 ffffff 1b1b1b b2402a'],
+  p: ['Teal: 183238 284349 e8edec 54b8ae', 'Coral: 363535 181717 eeebe9 fec0af', 'Straw: 3f3f3a 4f4f4a edecdf ccb35c', 'Light: f4f4f2 dcdedc 1b1b1b b2402a'],
   fd: 'Readex Pro|300;400;500', v: { r: '2px', rb: '2px', bw: '1.5px', sh: 'none', sp: '8px' },
   css: `
 .top{position:absolute;left:30px;right:30px;top:22px;display:flex;gap:18px;color:var(--mut)}.top b{font-weight:500;color:var(--ink);font-size:15px;margin-right:auto}
@@ -51,7 +51,7 @@ web({
 .r{position:absolute;left:0;right:0;top:196px;height:118px;overflow:hidden;background:linear-gradient(90deg,var(--ac) 384px,transparent 0) 0 0/100% 6px no-repeat,var(--sf)}
 .r svg{position:absolute;left:0;top:6px}.r text{font:400 12.5px/1 var(--fd);fill:var(--mut)}
 .h{position:absolute;left:375px;top:180px;width:20px;height:134px;cursor:ew-resize}.h::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:3px;background:var(--ink)}.h i{position:absolute;left:0;top:0;width:19px;height:30px;background:var(--ink);clip-path:polygon(0 0,100% 0,100% 60%,50% 100%,0 60%)}.h:hover i{background:var(--ac)}
-.b{position:absolute;left:30px;right:30px;bottom:22px;display:flex;justify-content:space-between;align-items:center;color:var(--mut)}.b button{color:var(--ink);font-weight:500;border:1.5px solid var(--ink);padding:8px 16px;border-radius:var(--rb)}.b button:hover{background:var(--ac);color:var(--on);border-color:var(--ac)}`,
+.b{position:absolute;left:30px;right:30px;bottom:22px;display:flex;justify-content:space-between;align-items:center;color:var(--mut)}.b button{color:var(--ink);font-weight:500;border-top:2px solid var(--ib);padding:9px 14px 16px;background:repeating-linear-gradient(90deg,var(--ib) 0 1.5px,transparent 1.5px 10px) 0 100%/100% 7px no-repeat}.b button:hover{color:var(--at);border-color:var(--ac)}`,
   html: `
 <nav class="top"><b>Metric</b><a>Product</a><a>Docs</a><a>Pricing</a></nav>
 <p class="q">If you send<br><b>32,000 messages</b><br>you pay</p><p class="n"><sup>$</sup>24</p>
@@ -63,7 +63,7 @@ web({
 
 web({
   id: 'ratesboard', n: 'Type converter', fam: 'Money', is: 'Currency exchange as two huge editable numbers',
-  p: ['Mint: 191c1b 252a28 e8ecea 85bda3', 'Sand: 1d1b18 2a2723 eee9df cfa873', 'Sky: 1a1c1f 262a2f e9ebee 86aede', 'Light: f0f1ee ffffff 191c1a 24664a'],
+  p: ['Mint: 050706 191c1b e8ecea 74c19f', 'Sand: 0d0b08 3b3935 eee9df cfa873', 'Sky: 2c2e31 3c3f42 e9ebee 7baeeb', 'Light: d8ece1 ffffff 191c1a 24664a'],
   fd: 'Sofia Sans Semi Condensed|300;400;500;600', v: { r: '0px', rb: '50%', bw: '1px', sh: 'none', sp: '10px' },
   css: `
 .x{position:absolute;left:0;right:0;height:126px;padding:14px 28px}.x.a{top:0}.x.b{top:126px;background:var(--sf)}
@@ -81,7 +81,7 @@ web({
 
 web({
   id: 'spendribbon', n: 'Spend ribbon', fam: 'Money', is: 'A month of money splitting like a river',
-  p: ['Rose and teal: 1e1b1c 2b2729 efe9ea cf8390 71a5a2', 'Clay and blue: 1b1b1c 28292b ebeae7 d6875f 7c9cba', 'Sage and gold: 1b1d1a 282b26 ebede7 91ab82 d1a65a', 'Light: f3f2ef ffffff 1b1b1c b0481f 2d5d86'],
+  p: ['Rose and teal: 413d3e 514d4e efe9ea cf8390 71a5a2', 'Clay and blue: 0b0b0c 39393a ebeae7 e88857 7c9cba', 'Sage and gold: 2c2f2b 3d3f3c ebede7 c2dab5 d1a65a', 'Light: dfe1e0 ffffff 1b1b1c b0481f 2d5d86'],
   fd: 'Be Vietnam Pro|400;500;600', v: { r: '0px', rb: '7px', bw: '0px', sh: 'none', sp: '6px' },
   css: `
 .top{position:absolute;left:28px;right:28px;top:20px;display:flex;align-items:baseline;gap:14px}h1{font:600 27px/1 var(--fd);letter-spacing:-.055em;white-space:nowrap}.top span{color:var(--mut)}.top button{margin-left:auto;font-weight:600;background:var(--sf);padding:7px 13px;border-radius:var(--rb)}.top button:hover{background:var(--ac);color:var(--on)}
@@ -96,7 +96,7 @@ ${svg(600, 312, `<rect x="106" y="58" width="10" height="216" fill="var(--ink)"/
 
 web({
   id: 'fillline', n: 'Fill line', fam: 'Money', is: 'A fundraiser that fills the page, flipping text colour at the line',
-  p: ['Sage: 1a1d1a 262b27 e8ede6 95b887', 'Clay: 1e1b1a 2b2725 f0e9e4 d98360', 'Sea: 191c1f 252b2f e7ecef 78aec9', 'Light: f1f1ec ffffff 1a1d19 3f7434'],
+  p: ['Sage: 050705 1a1d1a e8ede6 8ebb7c', 'Clay: 302d2c 413e3c f0e9e4 fdc1aa', 'Sea: 090b0e 363a3d e7ecef 78aec9', 'Light: c9cdce f3f5f5 1a1d19 3f7434'],
   fd: 'Archivo|400;500;600;700;800', v: { r: '0px', rb: '0px', bw: '2px', sh: 'none', sp: '10px' },
   css: `
 .k{position:absolute;inset:0;padding:22px 28px}.k.o{background:var(--ac);color:var(--on);clip-path:inset(148px 0 0 0)}
@@ -115,7 +115,7 @@ web({
 
 web({
   id: 'wedges', n: 'Pulled wedges', fam: 'Money', is: 'A bill as a circle, with your share pulled out',
-  p: ['Lavender: 1c1b1f 2a282e eceaf0 a99bd0 cfa76c', 'Tangerine and sky: 1c1c1d 2a2a2c ececea dc8850 7fa5c4', 'Lichen and rose: 1b1d1b 282b28 ebedea a4b97a cb8a95', 'Light: eeeeeb ffffff 1c1c1d a84a12 2d5f88'],
+  p: ['Lavender: 363539 17161a eceaf0 d4caf2 cfa76c', 'Tangerine and sky: 2e2e2f 3e3e3f ececea dc8850 7fa5c4', 'Lichen and rose: 3d3f3d 4d4f4d ebedea a1bb6a cb8a95', 'Light: ffffff ebecec 1c1c1d a84a12 2d5f88'],
   fd: 'Afacad|400;500;600;700', v: { r: '10px', rb: '10px', bw: '1px', sh: 'none', sp: '10px' },
   css: `
 svg{position:absolute;left:8px;top:32px}svg g{transition:translate .3s}svg text{font:600 17px/1 var(--fd);text-anchor:middle}

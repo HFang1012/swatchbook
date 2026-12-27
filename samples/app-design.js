@@ -2,7 +2,7 @@
 {
 app({
   id: 'sheetstack', n: 'Sheet stack', fam: 'Design', is: 'A design canvas with its layers drawn as tilted sheets',
-  p: ['Iris: 1b1b1f 26262c e9e9ed 9199e2 d9a05c', 'Clay: 1c1a19 272422 ebe7e4 dc815e 86a9b2', 'Pine: 1a1d1b 242826 e6eae7 74b795 cf9468', 'Light: ebebef ffffff 1b1b1f 474fb5 94570f'],
+  p: ['Iris: 0b0b0e 39393d e9e9ed c6cdff d9a05c', 'Clay: 080606 1d1b1a ebe7e4 fdc1aa 86a9b2', 'Pine: 333634 151816 e6eae7 74b795 cf9468', 'Light: dfe1e0 ffffff 1b1b1f 474fb5 94570f'],
   fd: 'Mona Sans|400;500;600', v: { r: '12px', rb: '7px', bw: '1.5px', sh: '0 14px 34px rgb(0 0 0/.3)', sp: '12px' },
   css: `
 .l{position:absolute;left:0;top:0;bottom:0;width:216px;background:var(--sf)}.l .wc{position:absolute;left:18px;top:17px;color:var(--mut)}.l svg.x{position:absolute;left:10px;top:42px}.l text{font:500 13px/1 var(--fd);fill:var(--mut)}.l text.on{fill:var(--ink);font-weight:600}.l g{transition:translate .2s}.l g.k:hover{translate:0 -5px}
@@ -20,7 +20,7 @@ app({
 
 app({
   id: 'penpoints', n: 'Pen points', fam: 'Design', is: 'A vector tool with one shape, its points and three kinds of corner',
-  p: ['Pear: 1b1c19 262823 e9eae4 a8b45f d98a63', 'Plum: 1c1a1d 28252a ebe8ec b48cc4 9db06d', 'Slate: 1a1c1f 25282c e7e9ec 7ea3cf d6a35e', 'Light: f3f3ee ffffff 1b1c19 677217 a44b1f'],
+  p: ['Pear: 353633 171815 e9eae4 a8b45f d98a63', 'Plum: 2f2d30 403d41 ebe8ec b48cc4 9db06d', 'Slate: 3c3f42 4c4f52 e7e9ec 78a8e1 d6a35e', 'Light: c9cdce f3f5f5 1b1c19 677217 a44b1f'],
   fd: 'Radio Canada Big|400;500;600', v: { r: '99px', rb: '9px', bw: '1.5px', sh: '0 8px 24px rgb(0 0 0/.28)', sp: '6px' },
   css: `
 svg.c{position:absolute;inset:0}
@@ -59,7 +59,7 @@ ${svg(600, 390, `<path d="M0 60h600M0 336h600" stroke="var(--ln)" stroke-dasharr
   const spr = (u, sh = 0) => svg(16 * u, 16 * u, PX.map((r, y) => [...r].map((c, x) => c === '.' ? '' : `<rect x="${(x + (y < 8 ? sh : 0)) * u}" y="${y * u}" width="${u + (u < 3 ? .1 : 0)}" height="${u + (u < 3 ? .1 : 0)}" fill="var(--${K[c]})"/>`).join('')).join(''), 'shape-rendering="crispEdges"');
   app({
     id: 'pixeldesk', n: 'Pixel desk', fam: 'Design', is: 'A pixel editor with the drawing shown at every size',
-    p: ['Houseplant: 1b1d1b 272a27 e8ebe7 86b26a cf7d55', 'Berry: 1c1a1d 29262b ece8ec c47f9f 7f97c9', 'Pool: 191d1f 25292c e6eaeb 5fb0bb d9a65b', 'Light: e8eae6 ffffff 1b1d1b 4d7a30 b0522a'],
+    p: ['Houseplant: 3d3f3d 4d4f4d e8ebe7 86b26a cf7d55', 'Berry: 373438 181619 ece8ec db85ae 7f97c9', 'Pool: 040708 181c1e e6eaeb a4dce4 d9a65b', 'Light: ffffff ebecec 1b1d1b 4d7a30 b0522a'],
     fd: 'Pixelify Sans|400;500;600', fb: 'Chivo Mono|400;500|monospace', v: { r: '0px', rb: '0px', bw: '2px', sh: 'none', sp: '4px' },
     css: `
 font-size:12.5px;
@@ -79,7 +79,7 @@ font-size:12.5px;
 
 app({
   id: 'typeproof', n: 'Type proof', fam: 'Design', is: 'A font tester with metric lines and one paragraph of sliders',
-  p: ['Violet: 1c1b1f 27262b ebeaee a694d9 c8a45f', 'Proof: 1b1b1a 262625 eae9e6 d5825c 85a4b8', 'Bottle: 1a1d1b 242926 e7ebe8 79b38e d29c5c', 'Light: fcfcfa f0f0ec 1b1b1a b04a1f 315f7a'],
+  p: ['Violet: 0a040c 221725 ebeaee d4c8fc c8a45f', 'Proof: 3e3e3d 4e4e4d eae9e6 fec1a6 85a4b8', 'Bottle: 333634 151816 e7ebe8 79b38e d29c5c', 'Light: f4f4f2 dcdedc 1b1b1a b04a1f 315f7a'],
   fd: 'Brygada 1918|400;500;700|serif', fb: 'Chivo|400;500', v: { r: '0px', rb: '99px', bw: '1px', sh: 'none', sp: '10px' },
   css: `
 .w{position:absolute;left:0;right:0;top:0;height:216px}.w svg{position:absolute;inset:0}.w h1{position:absolute;left:18px;top:8px;font:400 176px/190px var(--fd);letter-spacing:-.045em;white-space:nowrap}.w text{font:400 12px/1 var(--fb);fill:var(--mb)}.w .wc{position:absolute;inset:10px 18px auto auto;color:var(--mb)}
@@ -96,7 +96,7 @@ app({
 
 app({
   id: 'pourbands', n: 'Pour bands', fam: 'Design', is: 'A palette builder that shows how much of each colour you use',
-  p: ['Orchard: 1a1c19 282b26 e8eae4 98ab5d c98a96', 'House: 1a1a1a 292928 e9e8e5 d07850 6f97a8', 'Harbour: 191c1f 262a2e e6e9ec 6c9ed2 d5a65d', 'Light: f6f5f2 e2e0da 1a1a1a b14e22 2f6377'],
+  p: ['Orchard: 1a1c19 282b26 e8eae4 98ab5d c98a96', 'House: 3e3e3e 4e4e4e e9e8e5 d07850 6f97a8', 'Harbour: 2b2e31 3b3f42 e6e9ec 6aa9eb d5a65d', 'Light: d5eaf4 ffffff 1a1a1a b14e22 2f6377'],
   fd: 'Familjen Grotesk|400;500;600;700', v: { r: '0px', rb: '99px', bw: '0px', sh: 'none', sp: '0px' },
   css: `
 .b{position:absolute;left:0;top:0;bottom:0;width:372px;display:flex}.b i{flex:var(--n);background:var(--k);color:var(--t);font-style:normal;padding:0 0 16px 12px;display:flex;flex-direction:column;justify-content:flex-end;font-weight:600;line-height:1.25;transition:flex .35s;position:relative;cursor:ew-resize}.b i span{font-weight:400}.b i:hover{flex:calc(var(--n) + 6)}.b i b{font:600 34px/1 var(--fd);letter-spacing:-.05em;margin-bottom:6px}.b .v{padding:0;align-items:center}.b .v p{writing-mode:vertical-rl;rotate:180deg;margin-bottom:16px;white-space:nowrap}
@@ -113,7 +113,7 @@ app({
 
 app({
   id: 'gridmaker', n: 'Grid maker', fam: 'Design', is: 'A page grid tool you set up by editing a sentence',
-  p: ['Rose line: 1b1b1c 262628 e9e9ea dc8791 8aa8c4', 'Cyan line: 1a1d1f 24292c e6eaec 6cb5c8 d59d62', 'Gold line: 1c1b18 272520 ebe9e0 d2aa53 91a9a0', 'Light: ffffff f1f1f3 1b1b1c b5394a 2f5f8a'],
+  p: ['Rose line: 2e2e2f 3e3e3f e9e9ea dc8791 8aa8c4', 'Cyan line: 333638 15181a e6eaec 53b8d1 d59d62', 'Gold line: 3f3e3b 4f4e4b ebe9e0 eacd92 91a9a0', 'Light: dfe1e0 ffffff 1b1b1c b5394a 2f5f8a'],
   fd: 'Libre Franklin|400;500;600', v: { r: '0px', rb: '6px', bw: '1px', sh: 'none', sp: '10px' },
   css: `
 .q{position:absolute;left:26px;right:20px;top:18px;font-weight:400;font-size:20px;line-height:1.55;letter-spacing:-.025em;color:var(--mut);padding-right:90px}.q b{font-weight:500;color:var(--ink);border-bottom:2px solid var(--ac);cursor:ew-resize;padding:0 2px}.q .wc{position:absolute;right:0;top:6px}
@@ -134,7 +134,7 @@ ${each([[0, 7, 36, 116, 'Lead story', '7'], [7, 5, 36, 52, 'Side', '5'], [7, 5, 
   const box = (x, y, z, w, d, h, c) => `<path d="M${P(x, y, z + h)}L${P(x + w, y, z + h)}L${P(x + w, y + d, z + h)}L${P(x, y + d, z + h)}z" fill="color-mix(in srgb,var(--${c}) 84%,white)"/><path d="M${P(x, y + d, z + h)}L${P(x + w, y + d, z + h)}L${P(x + w, y + d, z)}L${P(x, y + d, z)}z" fill="var(--${c})"/><path d="M${P(x + w, y, z + h)}L${P(x + w, y + d, z + h)}L${P(x + w, y + d, z)}L${P(x + w, y, z)}z" fill="color-mix(in srgb,var(--${c}) 66%,black)"/>`;
   app({
     id: 'turntable', n: 'Turntable', fam: 'Design', is: 'A 3D scene in three flat tones with a tray of solids',
-    p: ['Plaster and jade: 191c1b 262a28 e6e9e7 63a98d cd9b63', 'Plaster and rust: 1a1a1b 272728 e8e7e5 cf7350 7d95a4', 'Plaster and blue: 1a1b1f 27292e e8e9ed 6f90d6 d2a052', 'Light: dcdcda f7f7f5 1a1a1b ab4c2a 5d7a8c'],
+    p: ['Plaster and jade: 333635 151817 e6e9e7 5bba96 cd9b63', 'Plaster and rust: 0b0b0c 39393a e8e7e5 ffc1a9 7d95a4', 'Plaster and blue: 060609 1b1c20 e8e9ed 6f90d6 d2a052', 'Light: c9cdce f3f5f5 1a1a1b ab4c2a 5d7a8c'],
     fd: 'Lexend Deca|400;500;600', v: { r: '16px', rb: '99px', bw: '2px', sh: '0 10px 28px rgb(0 0 0/.3)', sp: '8px' },
     css: `
 svg.v{position:absolute;inset:0}.n{position:absolute;left:22px;top:20px}.n b{font-weight:500;font-size:20px;letter-spacing:-.035em}.n p{color:var(--mb)}
@@ -152,7 +152,7 @@ ${svg(600, 390, `<g stroke="var(--ln)">${rep(11, i => `<path d="M${P(i - 4, -4, 
 
 app({
   id: 'easecurve', n: 'Ease curve', fam: 'Design', is: 'A motion editor that shows speed as spacing',
-  p: ['Lime grey: 1b1c18 272922 e9ebe2 b2be63 c98fa5', 'Rust: 1b1a1a 262424 eae7e6 dc7d5b 82a5b4', 'Sky: 1a1c1f 25282d e7eaed 7cb0dd d9a05b', 'Light: f8f7f6 ffffff 1b1a1a ae461f 2d6176'],
+  p: ['Lime grey: 060704 1b1c18 e9ebe2 b2bf4d c98fa5', 'Rust: 3f3e3e 4f4e4e eae7e6 dc7d5b 82a5b4', 'Sky: 333539 15171a e7eaed 6eb1ea d9a05b', 'Light: ffffff ebecec 1b1a1a ae461f 2d6176'],
   fd: 'Sen|400;500;600;700', v: { r: '12px', rb: '99px', bw: '4px', sh: 'none', sp: '14px' },
   css: `
 .e{position:absolute;left:22px;top:22px;width:258px;height:258px;background:var(--sf);border-radius:var(--r)}
@@ -170,14 +170,14 @@ app({
 
 app({
   id: 'screenflow', n: 'Screen flow', fam: 'Design', is: 'Screens joined by square-cornered lines with the reason written on them',
-  p: ['Sapphire: 1a1c20 262930 e7e9ee 6f97e2 d8955c', 'Fern: 1a1d1a 252a26 e6ebe7 77b481 cd8d9b', 'Copper: 1c1a18 292521 ece7e2 d08850 7fa7ad', 'Light: eceef2 ffffff 1a1c20 2952b3 a14f12'],
+  p: ['Sapphire: 3c3e43 4c4e53 e7e9ee 6f97e2 d8955c', 'Fern: 050705 1a1d1a e6ebe7 6cb97a cd8d9b', 'Copper: 373533 191715 ece7e2 fbc49c 7fa7ad', 'Light: f4f4f2 dcdedc 1a1c20 2952b3 a14f12'],
   fd: 'Wix Madefor Display|400;500;600;700', v: { r: '8px', rb: '99px', bw: '2px', sh: 'none', sp: '16px' },
   css: `
 background:radial-gradient(var(--ln) 1px,transparent 1.3px) 6px 6px/24px 24px,var(--bg);
 svg.f{position:absolute;inset:0}.k{position:absolute;width:var(--w,96px);height:var(--h,124px);background:var(--sf);border-radius:var(--r);overflow:hidden;transition:translate .2s}.k svg{position:absolute;inset:0;width:100%;height:100%}.k.on{outline:2.5px solid var(--ac);outline-offset:3px}.k:hover{translate:0 -3px}
 .n{position:absolute;font-weight:600;font-size:12.5px;white-space:nowrap}
 .r{position:absolute;background:var(--bg);color:var(--ib);font-size:12.5px;padding:2px 8px;white-space:nowrap;border:1.5px solid var(--mut);border-radius:var(--rb)}.r.a{background:var(--ac);border-color:var(--ac);color:var(--on);font-weight:600}.r.b{background:var(--ac2);border-color:var(--ac2);color:var(--on2);font-weight:600}
-.h{position:absolute;left:24px;right:20px;top:16px;display:flex;align-items:center;gap:10px}.h b{font-weight:600;font-size:16px;letter-spacing:-.02em}.h span{color:var(--mb)}.h .wc{margin-left:auto;color:var(--mb)}`,
+.h b{position:absolute;left:24px;bottom:62px;font-weight:600;font-size:27px;line-height:1;letter-spacing:-.04em}.h span{position:absolute;left:24px;bottom:20px;width:110px;line-height:1.35;color:var(--mb)}.h .wc{position:absolute;right:20px;top:18px;color:var(--mb)}`,
   html: `
 <header class="h"><b>Getting in</b><span>5 screens, one dead end</span>${wc('ring')}</header>
 ${svg(600, 390, '<g fill="none" stroke-width="2.5"><path d="M120 160H190" stroke="var(--ac)"/><path d="M286 130h50V118h64" stroke="var(--ac)"/><path d="M448 176v0M496 118h36v104h-22" stroke="var(--ac)"/><path d="M238 222v88h26" stroke="var(--ac2)"/><path d="M370 310h10" stroke="var(--ac2)"/></g><g fill="var(--ac)"><path d="M186 153l10 7-10 7zM396 111l10 7-10 7zM514 215l-10 7 10 7z"/></g><path d="M262 303l10 7-10 7z" fill="var(--ac2)"/><path d="M383 303l14 14M397 303l-14 14" stroke="var(--ac2)" stroke-width="3"/>', 'class="f"')}
@@ -190,7 +190,7 @@ ${each([[24, 98, 'Email', '<path d="M12 22h56v8H12zM12 36h40v4H12z" fill="var(--
 
 app({
   id: 'tokentable', n: 'Token table', fam: 'Design', is: 'Design tokens where each row previews itself',
-  p: ['Moss: 1b1c1a 262825 e9eae6 9db56a c98d6d', 'Clay: 1c1b1a 282523 ebe8e5 d97f5b 83a3ae', 'Sea: 1a1d1f 25292c e7eaec 69afc0 d3a061', 'Light: fafaf8 f0f1ed 1b1c1a 56701d 9c4d25'],
+  p: ['Moss: 353634 171816 e9eae6 9db56a c98d6d', 'Clay: 2f2e2c 3f3e3d ebe8e5 fdc1aa 83a3ae', 'Sea: 3c3f41 4b4f51 e7eaec 69afc0 d3a061', 'Light: f6e1d8 ffffff 1b1c1a 56701d 9c4d25'],
   fd: 'Commissioner|400;500;600', fm: 'Sono|400;500|monospace', v: { r: '9px', rb: '6px', bw: '1px', sh: '0 3px 9px rgb(0 0 0/.4)', sp: '16px' },
   css: `
 .h{position:absolute;left:24px;right:20px;top:0;height:54px;display:flex;align-items:center;gap:18px;color:var(--mut)}.h b{font-weight:600;font-size:18px;letter-spacing:-.03em;color:var(--ink);margin-right:8px}.h a.on{color:var(--at);font-weight:500}.h .wc{margin-left:auto}

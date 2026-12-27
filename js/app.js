@@ -19,8 +19,8 @@
 
   /* ---------- order: a strong first screen, then families in turn ---------- */
   const LEAD = {
-    web: ['raisedcol', 'nodeflow', 'uptime', 'notchnav', 'spine', 'voicering', 'linemap', 'cellgrid', 'usageruler', 'apisplit', 'knobs', 'lanes'],
-    app: ['deskchat', 'pairedit', 'issuerows', 'coverwall', 'sheetstack', 'patchcords', 'weekslab', 'gitrails', 'floorlights', 'cutline', 'loadmeters', 'penpoints'],
+    web: ['nodeflow', 'strata', 'typeladder', 'usageruler', 'struckrun', 'notchnav', 'seamdiff', 'voicering', 'raisedcol', 'linemap', 'openrow', 'knobs'],
+    app: ['deskchat', 'radialkeys', 'sidegroups', 'patchcords', 'sentenceinbox', 'foldslats', 'bigdates', 'coverwall', 'nestfolders', 'gitrails', 'loadmeters', 'sheetstack'],
   };
   const inOrder = kind => {
     const list = SB.list.filter(s => s.kind === kind), first = LEAD[kind].map(id => SB.byId[id]).filter(Boolean);

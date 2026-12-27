@@ -2,7 +2,7 @@
 {
 app({
   id: 'envelopes', n: 'Envelopes', fam: 'Everyday', is: 'A budget where money left sticks out of each envelope',
-  p: ['Kraft: 1c1b18 2a2722 ebe7de cfa066 79a08f', 'Airmail: 1a1c20 272a31 e8eaef 7f9fdc dc8068', 'Heather: 1c1b1f 29272d ebe9ee aa93cc 9db26f', 'Light: efeae0 ffffff 1c1b18 885a1c 2c614c'],
+  p: ['Kraft: 2e301b 3f402b ebe7de cfa066 79a08f', 'Airmail: 050609 1a1c20 e8eaef 7da4ef dc8068', 'Heather: 0b0a0e 39383d ebe9ee d9c8f3 9db26f', 'Light: ffffff ebecec 1c1b18 885a1c 2c614c'],
   fd: 'Parkinsans|400;500;600', v: { r: '3px', rb: '99px', bw: '1.5px', sh: 'none', sp: '18px' },
   css: `
 .l{position:absolute;left:24px;top:20px;bottom:22px;width:152px;display:flex;flex-direction:column}.l .wc{color:var(--mut)}.l b{font-weight:500;font-size:44px;line-height:1;letter-spacing:-.06em;margin-top:auto}.l p{color:var(--mut);margin:6px 0 16px;line-height:1.4}.l button{height:38px;border-radius:var(--rb);background:var(--ac);color:var(--on);font-weight:600;text-align:center}
@@ -16,7 +16,7 @@ app({
 
 app({
   id: 'pricewatch', n: 'Price watch', fam: 'Everyday', is: 'Prices you follow, shaded where they dip under your limit',
-  p: ['Mint: 1a1d1c 242827 e6eae9 6fbd9d d59a60', 'Sand: 1c1b18 272520 ebe8df d4aa63 82a5b9', 'Blue: 1a1c1f 25282d e7eaee 7aa8dd d38a72', 'Light: fbfcfb f0f4f2 1a1d1c 226b4c 96500f'],
+  p: ['Mint: 183238 284349 e6eae9 5ac19a d59a60', 'Sand: 363532 181714 ebe8df ebcc9a 82a5b9', 'Blue: 3c3f42 4c4f52 e7eaee 7aa8dd d38a72', 'Light: f4f4f2 dcdedc 1a1d1c 226b4c 96500f'],
   fd: 'Epilogue|400;500;600', v: { r: '0px', rb: '7px', bw: '1px', sh: 'none', sp: '14px' },
   css: `
 .h{position:absolute;left:26px;right:20px;top:0;height:62px;display:flex;align-items:center;gap:12px}.h b{font-weight:600;font-size:19px;letter-spacing:-.04em}.h span{color:var(--mut)}.h .wc{margin-left:auto;color:var(--mut)}
@@ -30,7 +30,7 @@ app({
 
 app({
   id: 'readpile', n: 'Read pile', fam: 'Everyday', is: 'A feed reader that stacks articles by how long they take',
-  p: ['Bookcloth: 1b1a19 282624 ebe8e3 c96f4f 7c96a0', 'Forest: 1a1c1a 262a26 e8ebe6 7ba06f cfa562', 'Dusk: 1b1b20 28282f e9e9ee 8b8fd0 cc8b86', 'Light: f1eee8 ffffff 1b1a19 a5451f 34596a'],
+  p: ['Bookcloth: 3a2a1c 4c3b2c ebe8e3 c96f4f 7c96a0', 'Forest: 0a0c0a 383a38 e8ebe6 7ba06f cfa562', 'Dusk: 060609 1b1b1f e9e9ee 979bed cc8b86', 'Light: d5eaf4 ffffff 1b1a19 a5451f 34596a'],
   fd: 'Spectral|400;500;600|serif', fb: 'Assistant|400;500;600;700', v: { r: '2px', rb: '99px', bw: '0px', sh: 'none', sp: '2px' },
   css: `
 font-size:14px;
@@ -47,7 +47,7 @@ font-size:14px;
 
 app({
   id: 'skybands', n: 'Sky bands', fam: 'Everyday', is: 'A weather day drawn as hour blocks with rain as slanted lines',
-  p: ['Overcast: 1a1c1e 26292c e7eaec 7fa9c9 dca857', 'Heat: 1c1a18 292521 ebe7e1 dc8f55 86a4ad', 'Pine: 1a1c1a 262a27 e7ebe7 82b093 d6a15f', 'Light: eff2f4 ffffff 1a1c1e 2b628c 8a5c0c'],
+  p: ['Overcast: 3c3f41 4c4f51 e7eaec 7fa9c9 dca857', 'Heat: 0d0b09 3b3936 ebe7e1 e68b42 86a4ad', 'Pine: 2c2e2c 3d3f3d e7ebe7 b4dcc3 d6a15f', 'Light: dfe1e0 ffffff 1a1c1e 2b628c 8a5c0c'],
   fd: 'Saira|300;400;500;600', v: { r: '3px', rb: '99px', bw: '2px', sh: 'none', sp: '3px' },
   css: `
 .h{position:absolute;left:26px;right:20px;top:18px}.h .wc{position:absolute;right:0;top:0;color:var(--mut)}.h h1{font-weight:300;font-size:37px;line-height:1.08;letter-spacing:-.045em}.h p{color:var(--mut);margin-top:7px;font-size:14px}
@@ -64,7 +64,7 @@ app({
 
 app({
   id: 'linediary', n: 'Line diary', fam: 'Everyday', is: 'A diary with the year beside it, one line for each day',
-  p: ['Oxblood: 1b1a1a 272525 ebe8e6 c5695f 8fa58e', 'Ink blue: 1a1c20 262930 e8eaee 7b98d3 cfa469', 'Olive: 1b1c18 282921 eaebe2 a4aa5e c5847a', 'Light: faf8f5 f0ede8 1b1a1a 973529 44633f'],
+  p: ['Oxblood: 363535 181717 ebe8e6 c5695f 8fa58e', 'Ink blue: 050609 1a1c20 e8eaee bbd1fe cfa469', 'Olive: 0b0c08 393a35 eaebe2 a4aa5e c5847a', 'Light: c9cdce f3f5f5 1b1a1a 973529 44633f'],
   fd: 'Vollkorn|400;500|serif', fb: 'Cabin|400;500;600', v: { r: '0px', rb: '0px', bw: '1px', sh: 'none', sp: '28px' },
   css: `
 .y{position:absolute;left:0;top:0;bottom:0;width:226px;background:var(--sf)}.y svg{position:absolute;left:20px;top:46px}.y text{font:500 12px/1 var(--fb);fill:var(--mut)}.y text.on{fill:var(--at);font-weight:600}.y .wc{position:absolute;left:20px;top:17px;color:var(--mut)}
@@ -79,7 +79,7 @@ app({
 
 app({
   id: 'floorlights', n: 'Floor lights', fam: 'Everyday', is: 'Home controls on a floor plan where lit rooms are bright',
-  p: ['Lamp: 1b1b1a 282826 eae9e5 dfb35f 7e9fb3', 'Hearth: 1c1a19 292624 ebe7e4 df8a5e 8ba795', 'Moon: 1a1b20 27282f e8e9ef 94a3dd c9a267', 'Light: e3e2de fbfbf9 1b1b1a d9a53f 335f79'],
+  p: ['Lamp: 3e3e3d 4e4e4d eae9e5 dfb35f 7e9fb3', 'Hearth: 2f2d2c 403e3d ebe7e4 df8a5e 8ba795', 'Moon: 0a0b0f 38393d e8e9ef 90a2ea c9a267', 'Light: ffffff ebecec 1b1b1a d9a53f 335f79'],
   fd: 'Encode Sans|400;500;600', v: { r: '2px', rb: '99px', bw: '6px', sh: 'none', sp: '0px' },
   css: `
 .p{position:absolute;left:20px;top:20px}.p text{font:600 13px/1 var(--fd);fill:var(--ink)}.p text.m{font-weight:400;font-size:12.5px;fill:var(--mut)}.p text.o{fill:var(--on)}.p g.r{cursor:pointer}.p g.r:hover rect{opacity:.85}
@@ -95,7 +95,7 @@ app({
 
 app({
   id: 'onestep', n: 'One step', fam: 'Everyday', is: 'A cooking view that shows one step big enough to read from the hob',
-  p: ['Paprika: 1c1a19 2a2623 ede8e3 d8693f a5ab6e', 'Basil: 1a1c19 272a25 e9ece5 8aa95c d7955a', 'Saffron: 1c1b17 2a2720 edeadf dba63f 88a0a8', 'Light: f8f5f0 ffffff 1c1a19 b1451a 5f681f'],
+  p: ['Paprika: 080606 1d1b1a ede8e3 ef825a a5ab6e', 'Basil: 0a0c09 383a37 e9ece5 8eb453 d7955a', 'Saffron: 2f2e2a 403e3a edeadf f1cb88 88a0a8', 'Light: f4f4f2 dcdedc 1c1a19 b1451a 5f681f'],
   fd: 'Zilla Slab|400;500;600|serif', fb: 'Overpass|400;600;700', v: { r: '6px', rb: '6px', bw: '0px', sh: 'none', sp: '20px' },
   css: `
 .w{position:absolute;right:20px;top:18px;color:var(--mut)}
@@ -115,7 +115,7 @@ h1{position:absolute;left:26px;top:52px;width:530px;font:500 41px/1.1 var(--fd);
 
 app({
   id: 'paperinvoice', n: 'Paper invoice', fam: 'Everyday', is: 'An invoice you fill in directly on the page',
-  p: ['Ledger: 1b1c1c 292a2a eceae5 6f9a8c c98b5a', 'Navy: 1a1c21 282b33 ecedf0 7894cf cda15d', 'Brick: 1c1a19 2a2725 eeeae6 c66f55 83a0a8', 'Light: d7d8d6 fefefc 1b1c1c 2c6353 934f17'],
+  p: ['Ledger: 1b1c1c 292a2a eceae5 6f9a8c c98b5a', 'Navy: 3d3e43 4c4e53 ecedf0 bbd1fe cda15d', 'Brick: 2f2d2c 403e3d eeeae6 c66f55 83a0a8', 'Light: f5e2d6 ffffff 1b1c1c 2c6353 934f17'],
   fd: 'Libre Caslon Text|400;700|serif', fb: 'Asap|400;500;600', v: { r: '1px', rb: '99px', bw: '1px', sh: '0 14px 36px rgb(0 0 0/.35)', sp: '14px' },
   css: `
 .p{position:absolute;left:24px;top:22px;width:378px;bottom:-4px;background:var(--ink);color:var(--bg);box-shadow:var(--sh);padding:26px 30px;border-radius:var(--r)}.p header{display:flex;justify-content:space-between;margin-bottom:20px}.p h1{font:400 25px/1 var(--fd);letter-spacing:-.03em}.p header p{text-align:right;line-height:1.45}.p .k{position:absolute;left:0;top:0;width:8px;height:70px;background:var(--ac)}
@@ -131,7 +131,7 @@ app({
 
 app({
   id: 'quietsquares', n: 'Quiet squares', fam: 'Everyday', is: 'A focus timer made of 25 squares that empty one by one',
-  p: ['Clay: 1b1a1a 2a2827 ebe8e6 d67a57', 'Slate: 1a1c1f 272a2f e8eaed 7fa1ce', 'Moss: 1a1c19 272a25 e8ebe5 93b26c', 'Light: f5f3f1 e4e0dc 1b1a1a b24d26'],
+  p: ['Clay: 0e0404 291516 ebe8e6 ef8259', 'Slate: 2c2e31 3c3f42 e8eaed 7fa1ce', 'Moss: 0a0c09 383a37 e8ebe5 8fb45d', 'Light: dfe1e0 ffffff 1b1a1a b24d26'],
   fd: 'Jost|300;400;500', v: { r: '5px', rb: '99px', bw: '0px', sh: 'none', sp: '6px' },
   css: `
 .g{position:absolute;left:32px;top:36px;display:grid;grid-template-columns:repeat(5,58px);gap:6px}.g i{height:58px;border-radius:var(--r);background:var(--sf);position:relative;overflow:hidden}.g i.f::before,.g i.h::before{content:"";position:absolute;inset:0;background:var(--ac)}.g i.h::before{top:38%}

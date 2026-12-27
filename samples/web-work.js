@@ -1,31 +1,26 @@
 /* Websites: work tools */
 {
 web({
-  id: 'issuecrop', n: 'Cropped list', fam: 'Work', is: 'A task list that runs off the right and bottom edges',
-  p: ['Graphite and gold: 1b1c1e 26272a e9e9eb d6a856 7f9fc4', 'Clay: 1f1d1b 2a2825 efebe4 dc8660 8fa694', 'Pine: 1a1d1c 252a28 e8edea 86bb9e d0a566', 'Light: f1f1f2 ffffff 1c1d20 8a5a08 36618f'],
-  fd: 'Manrope|400;500;600;700', v: { r: '10px', rb: '7px', bw: '1px', sh: '0 18px 50px rgb(0 0 0/.35)', sp: '8px' },
+  id: 'openrow', n: 'Open row', fam: 'Work', is: 'A landing page that is one long list with a row opened',
+  p: ['Honey: 232528 33363b eef0f2 e4b45e', 'Violet: 090a0c 1c1d23 ebebf2 a99fe6', 'Fern: 383c3a 474c49 eef2ef 98cfa8', 'Light: ffffff e9ecec 191c1e 7c5206'],
+  fd: 'Pontano Sans|400;500;600;700', v: { r: '0px', rb: '0px', bw: '1px', sh: 'none', sp: '8px' },
   css: `
-.top{display:flex;gap:18px;padding:18px 28px;font-size:13px;color:var(--mut)}.top b{color:var(--ink);font-weight:700;font-size:15px;margin-right:auto}.top button{color:var(--ink);font-weight:600}
-h1{padding:10px 28px 0;font:600 37px/1.03 var(--fd);letter-spacing:-.05em}
-.h{position:absolute;right:28px;top:66px;width:180px;color:var(--mut);font-size:13px}.h button{color:var(--ink);font-weight:600;margin-top:6px}.h button::after{content:"";display:block;height:2px;background:var(--ac);margin-top:2px}
-.w{position:absolute;left:28px;top:168px;width:640px;height:260px;background:var(--sf);border-radius:var(--r) 0 0 0;box-shadow:var(--sh);display:grid;grid-template-columns:132px 1fr}
-.sd{padding:14px 10px;font-size:12.5px;line-height:28px;color:var(--mut);border-right:1px solid var(--ln)}.sd a{display:block;padding:0 9px;border-radius:var(--rb)}.sd .on{background:var(--ln);color:var(--ink);font-weight:500}
-.li{padding-top:6px}.g{height:34px;display:flex;align-items:center;gap:8px;padding:0 16px;font-weight:600;font-size:12.5px}.g span{color:var(--mut);font-weight:400}
-.r{height:35px;display:grid;grid-template-columns:18px 54px 1fr;gap:9px;align-items:center;padding:0 16px;font-size:13px;white-space:nowrap}.r span{color:var(--mut)}.r:hover{background:var(--ln)}
-.r i{width:13px;height:13px;border-radius:50%;border:1.5px solid var(--mut);background:conic-gradient(var(--c) var(--k),transparent 0);background-clip:content-box;padding:1.5px}.r[data-a] i{border-color:var(--c)}`,
+.r{height:33px;display:grid;grid-template-columns:78px 1fr auto;align-items:center;padding:0 26px;border-bottom:1px solid var(--ln);font-size:14px;color:var(--mb);cursor:pointer}.r b{color:var(--ib);font-weight:600}.r:hover b{color:var(--at)}.r span{font-size:13px}.r del{text-decoration-color:var(--ac)}
+.h{height:192px;background:var(--sf);color:var(--ink);position:relative;padding:25px 26px}.h>span{color:var(--mut);font-size:14px}.h h1{position:absolute;left:104px;top:20px;font:500 41px/43px var(--fd);letter-spacing:-.04em}
+.h dl{position:absolute;left:104px;bottom:20px;display:flex;gap:28px;font-size:13.5px}.h dt{color:var(--mut)}.h dd{margin:0;font-weight:600}
+.h button{position:absolute;right:0;top:0;bottom:0;width:92px;background:var(--ac);color:var(--on);font-weight:700;font-size:16px;writing-mode:vertical-rl;text-align:center}.h button:hover{width:102px}`,
   html: `
-<nav class="top"><b>Handrail</b><a>Features</a><a>Customers</a><a>Pricing</a><button>Log in</button></nav>
-<h1>The shortest path<br>from idea to done</h1><div class="h">Plan, build and ship in one list that never needs tidying.<button>Start free</button></div>
-<section class="w" data-bleed><nav class="sd"><a>Inbox</a><a class="on">This week</a><a>Backlog</a><a>Bugs</a><a>Archive</a><a>Members</a></nav><div class="li">
-<p class="g">In progress<span>3</span></p>${each([['WEB-81', 'Keep the cart when someone signs in', 60, 'ac'], ['WEB-77', 'Search should ignore accents', 30, 'ac'], ['APP-12', 'Larger tap targets in settings', 80, 'ac']], ([a, b, k, c]) => `<div class="r" data-a style="--k:${k}%;--c:var(--${c})"><i></i><span>${a}</span>${b}</div>`)}
-<p class="g">In review<span>2</span></p>${each([['API-40', 'Return the total in the invoice list', 100, 'ac2'], ['WEB-79', 'New empty states', 100, 'ac2']], ([a, b, k, c]) => `<div class="r" data-a style="--k:${k}%;--c:var(--${c})"><i></i><span>${a}</span>${b}</div>`)}</div></section>`,
-  do: ['The product panel is wider than the page, so it leaves through the right and bottom edges with one rounded corner showing.', 'Progress is a 13px pie inside a ring.', 'Headline and explanation sit on one line, far apart.'],
-  no: 'No centred screenshot with a glow behind it.',
+<div class="r"><b>Handrail</b><span>Plan, build and ship from one list</span><span>Sign in</span></div>
+<div class="r"><span>HR-1</span><del>Stop using four tools for this</del><span>Done</span></div>
+<section class="h"><span>HR-2</span><h1>The shortest path<br>from idea to done</h1><dl><div><dt>Who</dt><dd>Your team</dd></div><div><dt>Due</dt><dd>This week</dd></div><div><dt>Size</dt><dd>Two minutes</dd></div></dl><button>Start free</button></section>
+${each([['HR-3', 'Features', 'Everything it does, one page'], ['HR-4', 'Customers', 'Ask any of these 40 teams'], ['HR-5', 'Prices', 'Free up to ten people'], ['HR-6', 'Changes', 'Last one on Thursday']], ([a, b, c]) => `<div class="r"><span>${a}</span><b>${b}</b><span>${c}</span></div>`)}`,
+  do: ['The page is a task list. The headline is the title of the row that happens to be open.', 'Menu links are ordinary rows, 33px tall, with ids and notes.', 'The button is the open row’s last cell: full height, text turned on its side.'],
+  no: 'No screenshot of the product, no hero centred above it, no top menu.',
 });
 
 web({
   id: 'launcherweb', n: 'Key caps', fam: 'Work', is: 'A search launcher with real key shapes',
-  p: ['Steel: 1c1f22 292d31 e8ecef 8ab4d3', 'Clay: 201f1d 2e2c29 efece6 dd8a64', 'Olive: 1d1f1a 2a2d25 ebeee4 b3bd70', 'Light: e7e7e4 ffffff 1c1c1a a9461f'],
+  p: ['Steel: 242e3f 353f51 e8ecef b1d6f2', 'Clay: 070605 1d1c1a efece6 dd8a64', 'Olive: 0a0c08 383a36 ebeee4 b3be5d', 'Light: c9cdce f3f5f5 1c1c1a a9461f'],
   fd: 'Onest|400;500;600;700', v: { r: '14px', rb: '6px', bw: '1px', sh: '0 22px 50px rgb(0 0 0/.38)', sp: '6px' },
   css: `
 .box{position:absolute;left:50%;top:26px;translate:-50%;width:420px;background:var(--sf);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden}
@@ -50,7 +45,7 @@ h1{font:700 32px/1.02 var(--fd);letter-spacing:-.045em}
 
 web({
   id: 'handles', n: 'Selection handles', fam: 'Work', is: 'The headline is a selected object on a design canvas',
-  p: ['Sky: 1d1e20 2a2b2e ebebec 72aee6 e08b60', 'Coral: 1f1d1d 2c2929 efebea e57f6c 86a7c4', 'Leaf: 1b1e1b 272b27 ebeeea 88c07e d1a45e', 'Light: ededed ffffff 1b1c1e 1767a8 b5491d'],
+  p: ['Sky: 3d3e41 4d4e51 ebebec 72aee6 e08b60', 'Coral: 2f2d2d 403e3e efebea f17f6a 86a7c4', 'Leaf: 090c09 373a37 ebeeea b6deae d1a45e', 'Light: ffffff ebecec 1b1c1e 1767a8 b5491d'],
   fd: 'Bricolage Grotesque|400;500;600', fb: 'Schibsted Grotesk|400;500;600', v: { r: '8px', rb: '6px', bw: '1.5px', sh: '0 4px 16px rgb(0 0 0/.28)', sp: '8px' },
   css: `
 .rl{position:absolute;left:0;right:0;top:0;height:18px;background:var(--sf);color:var(--mut);font-size:9.5px;line-height:12px}.rl span{position:absolute;padding-left:3px;border-left:1px solid var(--mut);height:18px}
@@ -78,7 +73,7 @@ h1{font:600 54px/.95 var(--fd);letter-spacing:-.055em}
 
 web({
   id: 'notchnav', n: 'Notched bar', fam: 'Work', is: 'Navigation cut into the panel with inverse rounded corners',
-  p: ['Terracotta: 1a1a1a 2b2b2a eeece7 d97f58', 'Sea: 16191b 262c2f e7ecee 77b3c7', 'Straw: 1a1a17 2b2b26 eeece1 d3bb6b', 'Light: dfe0dd ffffff 1a1a1a a6431b'],
+  p: ['Terracotta: 3e3e3e 4e4e4e eeece7 ee8354', 'Sea: 333638 15181a e7ecee aadaeb', 'Straw: 070705 1c1c19 eeece1 d3bb6b', 'Light: f4f4f2 dcdedc 1a1a1a a6431b'],
   fd: 'Outfit|300;400;500;600', v: { r: '22px', rb: '99px', bw: '0px', sh: 'none', sp: '12px' },
   css: `
 .p{position:absolute;inset:12px;background:var(--sf);border-radius:var(--r);overflow:hidden}
@@ -102,34 +97,31 @@ h1{position:absolute;left:24px;top:92px;font:400 52px/.98 var(--fd);letter-spaci
 });
 
 web({
-  id: 'weekstripes', n: 'Week stripes', fam: 'Work', is: 'Seven columns with solid blocks of time',
-  p: ['Plum and grey: 1f1c20 2b272c eee9ee b996c4 9aa3a8', 'Clay and sage: 1d1c1b 292826 eeeae3 d98a64 93ab8c', 'Blue and sand: 1b1d21 26292e e9ebee 7da7d9 cfae76', 'Light: f4f3ef ffffff 1d1c1a b14d22 3f6a46'],
-  fd: 'Figtree|400;500;600;700', v: { r: '6px', rb: '6px', bw: '1px', sh: 'none', sp: '3px' },
+  id: 'freespace', n: 'Free space', fam: 'Work', is: 'A calendar that draws the gaps instead of the meetings',
+  p: ['Lilac: 35353a ebeaf0 1d1c22 bba7e8', 'Moss: 0d0e0c e9ebe4 1a1c17 a8c07a', 'Peach: 26292b eceae8 1c1b1a eaa47e', 'Light: d9dcdc ffffff 1a1c1d 6a4bb4'],
+  fd: 'Kanit|300;400;500', v: { r: '3px', rb: '3px', bw: '0px', sh: 'none', sp: '4px' },
   css: `
-.top{display:flex;align-items:baseline;padding:22px 26px 0}.top h1{font:700 28px/1 var(--fd);letter-spacing:-.045em;white-space:nowrap}.top p{white-space:nowrap;margin-left:14px;color:var(--mut);font-size:14px}.top button{white-space:nowrap;margin-left:auto;font-weight:600;padding:9px 15px;border-radius:var(--rb);background:var(--ink);color:var(--bg);align-self:center}.top button:hover{background:var(--ac);color:var(--on)}
-.w{position:absolute;left:26px;right:0;top:76px;bottom:0;display:grid;grid-template-columns:34px repeat(5,1fr) 26px}
-.h{font-size:11px;color:var(--mut);position:relative}.h span{position:absolute;top:calc(28px + var(--t)*38px - 7px)}
-.d{position:relative;border-left:1px solid var(--ln);background:repeating-linear-gradient(transparent 0 37px,var(--ln) 37px 38px) 0 28px no-repeat}
-.d>p{height:28px;padding-left:8px;font-weight:600;font-size:13px}.d>p span{color:var(--mut);font-weight:400;margin-left:4px}.d.on>p{color:var(--at)}
-.b{position:absolute;left:2px;right:3px;top:calc(28px + var(--t)*38px + 1px);height:calc(var(--l)*38px - 3px);border-radius:var(--r);padding:5px 8px;font-size:12px;line-height:1.25;font-weight:600;overflow:hidden;background:var(--sf)}
-.b span{display:block;font-weight:400}.b.a{background:var(--ac);color:var(--on)}.b.c{background:var(--ac2);color:var(--on2)}.b.f{background:repeating-linear-gradient(-45deg,var(--sf) 0 6px,transparent 6px 10px);color:var(--mut)}
-.b:hover{filter:brightness(1.12)}
-.now{position:absolute;left:-1px;right:0;height:2px;background:var(--ink);top:192px}`,
+h1{position:absolute;left:24px;top:18px;font:300 30px/1.1 var(--fd);color:var(--ib)}.p{position:absolute;right:24px;top:27px;font-size:14px;color:var(--mb);font-weight:300}
+.c{position:absolute;top:70px;height:288px;width:108px;left:calc(24px + var(--d)*111px)}.c>*{position:absolute;left:0;right:0;top:calc(var(--a)*36px);height:calc(var(--n)*36px - 3px)}
+.c span{color:var(--mb);font-size:12px;font-weight:300;padding:3px 10px;border-top:1px solid color-mix(in srgb,var(--ib) 22%,transparent)}
+.c a{background:var(--sf);color:var(--ink);border-radius:var(--r);font-size:14.5px;padding:0 10px;display:flex;align-items:center;line-height:1}.c a.t{font-size:11.5px}.c a.w{align-items:flex-start;padding-top:9px;font-size:17px}.c a:hover{background:var(--ac);color:var(--on)}
+.c button{background:var(--ac);color:var(--on);border-radius:var(--r);padding:10px;font-weight:400;font-size:14px;line-height:1.25;white-space:normal;text-align:left;display:flex;flex-direction:column;justify-content:space-between}.c button b{font:300 44px/.9 var(--fd)}.c button:hover{box-shadow:0 0 0 3px var(--ib)}
+.f{position:absolute;left:24px;bottom:8px;display:flex;font-size:13px;color:var(--ib)}.f span{width:111px;padding-left:10px}`,
   html: `
-<header class="top"><h1>Your week, with room in it</h1><button>Try a week</button></header>
-<section class="w"><div class="h">${rep(8, i => `<span style="--t:${i}">${9 + i > 12 ? i - 3 : 9 + i}</span>`)}</div>
-${each([['Mon', 7, [[0, 1, 'Plan'], [1, 2, 'Deep work', 'a', '10 to 12'], [4, 1.5, 'Hiring', '', '1:00'], [6, 1, 'Email']]], ['Tue', 8, [[.5, 1.5, 'Design review', 'c', '9:30'], [3, 2, 'Deep work', 'a', '12 to 2'], [6, 2, 'Held', 'f']]], ['Wed', 9, [[1, 2, 'Deep work', 'a', '10 to 12'], [4.5, 1, 'Lunch, Tom'], [6, 1.5, 'Demo', 'c', '3:00']], 1], ['Thu', 10, [[0, .7, 'Stand-up'], [1, 1.5, 'Budget', '', '10:00'], [4, 2, 'Deep work', 'a', '1 to 3']]], ['Fri', 11, [[1, 2, 'Deep work', 'a', '10 to 12'], [4, 4, 'Held for rest', 'f']]]], ([d, n, e, on]) => `<div class="d ${on ? 'on' : ''}"><p>${d}<span>${n}</span></p>${each(e, ([t, l, x, c, s]) => `<div class="b ${c || ''}" style="--t:${t};--l:${l}">${x}${s ? `<span>${s}</span>` : ''}</div>`)}${on ? '<i class="now"></i>' : ''}</div>`)}<div class="d"></div></section>`,
-  do: ['Blocks are solid fills with a 3px gap, sized by the clock at 38px per hour.', 'Protected time is the accent. Held time is diagonal stripes with no fill.', 'The grid runs off the bottom so the day reads as longer than the page.'],
-  no: 'No tinted cards with coloured left edges.',
+<h1>Ten free hours this week</h1><p class="p">Only Friday has room to think.</p>
+${each([[[0, 1, '', '1 h'], [1, 2.5, 'Planning'], [3.5, .75, '', '45 min'], [4.25, 3.75, 'Interviews']], [[0, 2, 'Design review'], [2, 1.5, '', '1 h 30'], [3.5, 2.5, 'Budget'], [6, .5, '', '30 min'], [6.5, 1.5, 'Email']], [[0, 4, 'Workshop'], [4, 1, '', '1 h'], [5, 3, 'Support']], [[0, .5, '', '30 min'], [.5, 2.5, 'Hiring'], [3, 1, '', '1 h'], [4, 4, 'Site visit']], [[0, 2, 'Release'], [2, 3, 'go'], [5, 2, 'Demo'], [7, 1, '', '1 h']]], (c, d) => `<div class="c" style="--d:${d}">${each(c, ([a, n, b, t]) => b === 'go' ? `<button style="--a:${a};--n:${n}"><b>3 h</b>Hold it for yourself</button>` : b ? `<span style="--a:${a};--n:${n}">${b}</span>` : `<a class="${n > 1.2 ? 'w' : n < .7 ? 't' : ''}" style="--a:${a};--n:${n}">${t}</a>`)}</div>`)}
+<div class="f">${each(['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], d => `<span>${d}</span>`)}</div>`,
+  do: ['Free time is solid and light. Meetings are only a hairline and a quiet name.', 'Blocks state their length, not their start time, and are drawn to scale at 36px an hour.', 'The longest gap is the button.'],
+  no: 'No coloured event cards, no hour lines, no toolbar.',
 });
 
 web({
   id: 'lanes', n: 'Sliding lanes', fam: 'Work', is: 'A board whose lanes start at different heights',
-  p: ['Slate blue: 1b1d20 282b30 e9ebee 87abd6', 'Rust: 1f1c1a 2c2825 efeae4 d88359', 'Jade: 191d1b 262b29 e8edea 79b796', 'Light: e9eaeb ffffff 1b1d20 28609c'],
+  p: ['Slate blue: 333539 15171a e9ebee 87abd6', 'Rust: 413e3b 514e4b efeae4 d88359', 'Jade: 2b2f2d 3b403d e8edea 68bb91', 'Light: dae8f8 ffffff 1b1d20 28609c'],
   fd: 'Red Hat Display|500;600;700', fb: 'Red Hat Text|400;500', v: { r: '9px', rb: '9px', bw: '1px', sh: '0 1px 2px rgb(0 0 0/.25)', sp: '8px' },
   css: `
 .t{position:absolute;left:26px;top:22px;width:290px}.t b{font:700 15px/1 var(--fd)}h1{font:600 35px/1 var(--fd);letter-spacing:-.045em;margin:34px 0 12px}.t p{color:var(--mut);font-size:14px;width:200px}
-.go{position:absolute;left:26px;bottom:26px;background:var(--ac);color:var(--on);padding:11px 17px;border-radius:var(--rb);font:700 14px/1 var(--fd)}.go:hover{filter:brightness(1.1)}
+.go{position:absolute;left:26px;bottom:26px;border:1.5px dashed var(--ac);color:var(--at);padding:15px 22px;border-radius:var(--rb);font:700 14px/1 var(--fd)}.go:hover{background:var(--ac);color:var(--on);rotate:-3deg}
 .l{position:absolute;width:118px;bottom:0;border-left:1px solid var(--ln);padding:0 0 0 10px}.l h2{font:600 14px/1 var(--fd);display:flex;justify-content:space-between;padding-bottom:10px}.l h2 span{color:var(--mut);font-weight:500}
 .k{background:var(--sf);border-radius:var(--r);padding:10px 11px;margin-bottom:8px;font-size:12.5px;line-height:1.35;box-shadow:var(--sh);transition:translate .2s}.k:hover{translate:0 -3px}
 .k p{color:var(--mut);font-size:11.5px;margin-top:6px}.k.a{background:var(--ac);color:var(--on)}.k.a p{color:var(--on)}
@@ -146,7 +138,7 @@ web({
 
 web({
   id: 'nodeflow', n: 'Node flow', fam: 'Work', is: 'Automation steps joined by soft cables across the page',
-  p: ['Violet grey: 1d1c21 2a2930 ecebf0 a79bdb d9a368', 'Clay: 1f1d1c 2c2927 f0ebe6 dc8a65 87a9c0', 'Mint: 1a1e1d 262b2a e8eeec 7cc0aa d0a062', 'Light: ebebee ffffff 1c1b20 5747a3 9c5413'],
+  p: ['Violet grey: 352839 46394a ecebf0 a79bdb d9a368', 'Clay: 080606 1d1b1a f0ebe6 e9875a 87a9c0', 'Mint: 080c0b 363a39 e8eeec adddcd d0a062', 'Light: dfe1e0 ffffff 1c1b20 5747a3 9c5413'],
   fd: 'Plus Jakarta Sans|400;500;600;700', v: { r: '12px', rb: '10px', bw: '2px', sh: '0 6px 18px rgb(0 0 0/.22)', sp: '10px' },
   css: `
 svg.w{position:absolute;inset:0}.w path{fill:none;stroke:var(--mut);stroke-width:2}.w .l{stroke:var(--ac);stroke-dasharray:5 7;animation:fl 1s linear infinite}@keyframes fl{to{stroke-dashoffset:-12}}
@@ -154,7 +146,7 @@ svg.w{position:absolute;inset:0}.w path{fill:none;stroke:var(--mut);stroke-width
 .n::before,.n::after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--mut);top:50%;margin-top:-6px}.n::before{left:-6px}.n::after{right:-6px}
 .n.s1::before,.n.e::after{display:none}.n.a{background:var(--ac);color:var(--on)}.n.a span{color:var(--on)}.n.a::after,.n.a::before{border-color:var(--ac)}
 .d{position:absolute;width:62px;height:62px;rotate:45deg;background:var(--ac2);color:var(--on2);border-radius:10px;display:grid;place-items:center}.d span{rotate:-45deg;font-weight:700;font-size:12px}
-.t{position:absolute;left:28px;bottom:26px;right:28px;display:flex;justify-content:space-between;align-items:flex-end}h1{font:700 35px/1.02 var(--fd);letter-spacing:-.05em}.t button{border:2px solid var(--ink);border-radius:var(--rb);padding:10px 16px;font-weight:700}.t button:hover{background:var(--ink);color:var(--bg)}
+.t{position:absolute;left:28px;bottom:26px;right:28px;display:flex;justify-content:space-between;align-items:flex-end}h1{font:700 35px/1.02 var(--fd);letter-spacing:-.05em}.t button{background:var(--ib);color:var(--bg);padding:12px 28px;font-weight:700;clip-path:polygon(17px 0,calc(100% - 17px) 0,100% 50%,calc(100% - 17px) 100%,17px 100%,0 50%)}.t button:hover{background:var(--ac);color:var(--on)}
 b.lg{position:absolute;left:28px;top:20px;font-size:15px;font-weight:700}`,
   html: `
 <svg class="w" width="600" height="390" viewBox="0 0 600 390"><path class="l" d="M154 116C196 116 196 116 226 116"/><path d="M308 100C350 80 350 62 398 62"/><path class="l" d="M308 132C350 160 350 176 398 176"/><path d="M548 176C600 176 590 230 640 230M548 62h60"/></svg>
@@ -168,7 +160,7 @@ b.lg{position:absolute;left:28px;top:20px;font-size:15px;font-weight:700}`,
 
 web({
   id: 'cellgrid', n: 'Cell grid', fam: 'Work', is: 'The whole site laid out inside spreadsheet cells',
-  p: ['Moss: 1b1d1b 262926 e9ece8 94b886', 'Slate: 1c1e21 282b2f e9ebed 86aed0', 'Amber: 1e1d1a 2a2824 eeebe2 d5a652', 'Light: ffffff f1f3f0 1b1d1b 2f6a2b'],
+  p: ['Moss: 1e3329 2e4439 e9ece8 94b886', 'Slate: 333539 15171a e9ebed b3d6f3', 'Amber: 3f3e3b 4f4e4b eeebe2 d5a652', 'Light: c9cdce f3f5f5 1b1d1b 2f6a2b'],
   fd: 'Golos Text|400;500;600', fm: 'Azeret Mono|400;500|monospace', v: { r: '0px', rb: '0px', bw: '1px', sh: 'none', sp: '30px' },
   css: `
 .f{height:36px;display:flex;align-items:center;font:400 12.5px/36px var(--fm);border-bottom:1px solid var(--ln)}.f b{width:64px;text-align:center;border-right:1px solid var(--ln);font-weight:500}.f span{padding-left:14px;color:var(--mut)}.f em{font-style:normal;color:var(--at)}
@@ -199,32 +191,28 @@ web({
 });
 
 web({
-  id: 'blockedit', n: 'Block editor', fam: 'Work', is: 'A writing page with grab handles in the margin',
-  p: ['Sage: 20231f 2c302a ebeee8 a0b97b', 'Warm: 232220 2f2d2a efece6 d9905f', 'Cool: 1f2224 2b2f32 e9edef 84b2cf', 'Paper: ffffff f3f2ef 24221f a44a1c'],
-  fd: 'Newsreader|400;500|serif', fb: 'Albert Sans|400;500;600', v: { r: '6px', rb: '6px', bw: '1px', sh: '0 10px 30px rgb(0 0 0/.3)', sp: '6px' },
+  id: 'typeladder', n: 'Type ladder', fam: 'Work', is: 'Writing tool with its text styles wired to the page',
+  p: ['Rust: 242423 efeee9 1f1e1b dd8a62', 'Sea: 3b4043 eef1f2 1b2022 8cc7cd', 'Leaf: 0b0c0a eceee7 1b1d17 b3c97f', 'Light: dfe1e0 ffffff 1c1d1c a5431c'],
+  fd: 'Roboto Serif|300;400;500;600', v: { r: '0px', rb: '0px', bw: '1px', sh: '0 0 40px rgb(0 0 0/.22)', sp: '10px' },
   css: `
-.top{display:flex;padding:15px 24px;font-size:12.5px;color:var(--mut);gap:6px}.top b{color:var(--ink);font-weight:500}.top button{margin-left:auto;font-weight:600;color:var(--ink)}
-.d{position:absolute;left:112px;top:54px;width:392px}
-h1{font:500 37px/1.08 var(--fd);letter-spacing:-.025em;margin-bottom:11px}
-.p{font:400 16px/1.5 var(--fd);margin:0 -10px;padding:5px 10px;border-radius:var(--r);position:relative}
-.p.on{background:var(--sf)}.p .hd{position:absolute;left:-46px;top:7px;display:flex;gap:4px;color:var(--mut)}
-mark{background:color-mix(in srgb,var(--ac) 34%,transparent);color:inherit;border-radius:2px}
-.k{display:flex;align-items:center;gap:10px;font:400 14px/27px var(--fb)}.k i{width:15px;height:15px;border:1.5px solid var(--mut);border-radius:4px}.k.y i{background:var(--ac);border-color:var(--ac)}.k.y{color:var(--mut);text-decoration:line-through}
-.m{position:absolute;left:140px;top:266px;width:216px;background:var(--sf);border:1px solid var(--ln);border-radius:9px;box-shadow:var(--sh);padding:5px}
-.m p{height:32px;display:flex;align-items:center;gap:10px;padding:0 9px;border-radius:5px;font-weight:500}.m p span{margin-left:auto;color:var(--mut);font-weight:400}.m p:first-child{background:var(--ln)}.m p:first-child span{color:color-mix(in srgb,var(--ink) 78%,var(--ln))}.m p:hover{background:var(--ln)}
-.sl{position:absolute;left:112px;top:238px;font:400 16px/1.5 var(--fd)}.sl i{display:inline-block;width:1.5px;height:18px;background:var(--ac);vertical-align:-3px}`,
+.l a{position:absolute;right:348px;color:var(--mb);white-space:nowrap;line-height:1;translate:0 -50%}.l a:hover{color:var(--ib)}.l .o{color:var(--ib)}
+svg.w{position:absolute;left:0;top:0;pointer-events:none}.w path{fill:none;stroke:color-mix(in srgb,var(--ib) 30%,transparent)}.w .o{stroke:var(--ac);stroke-width:2.5}
+.d{position:absolute;left:318px;top:26px;right:0;bottom:0;background:var(--sf);color:var(--ink);box-shadow:var(--sh);padding:32px 34px 0 30px}
+.d h1{font:500 24px/1.1 var(--fd);letter-spacing:-.02em}.d .e{font-weight:300;font-size:16px;line-height:1.45;margin-top:12px}.d p{font-size:12.5px;line-height:1.6;margin-top:12px}.d h2{font-weight:600;font-size:17px;margin:15px 0 0;box-shadow:0 0 0 5px var(--sf),0 0 0 7px var(--ac);width:max-content}.d small{display:block;font-size:11px;color:var(--mut);margin-top:16px}
+.d button{position:absolute;right:0;top:0;width:58px;height:58px;background:linear-gradient(225deg,var(--bg) 50%,var(--ac) 50.5%);color:var(--on)}.d button svg{position:absolute;left:9px;bottom:9px}.d button:hover{width:68px;height:68px}
+.b{position:absolute;left:30px;bottom:24px;font-size:13px;color:var(--mb)}.b b{color:var(--ib);font-weight:600}`,
   html: `
-<header class="top">Handbook<span>/</span><b>How we write</b><button>Share</button></header>
-<article class="d"><h1>How we write</h1><p class="p">Short sentences win. If a word can go, <mark>let it go</mark>.</p>
-<div class="p on"><span class="hd">${ic('M8 3v10M3 8h10', 14)}<svg width="12" height="16" viewBox="0 0 12 16" fill="currentColor"><path d="M2 3h3v3H2zM7 3h3v3H7zM2 7h3v3H2zM7 7h3v3H7zM2 11h3v3H2zM7 11h3v3H7z"/></svg></span><p class="k y"><i></i>Say what it does first</p><p class="k"><i></i>Read it out loud before you send it</p></div></article>
-<p class="sl">/he<i></i></p><div class="m"><p>Heading<span>large</span></p><p>Heading<span>small</span></p><p>Help note<span>indented</span></p></div>`,
-  do: ['One 392px column. Handles and the plus sign live in the empty left margin.', 'The block being edited gets a soft fill that extends 10px past the text on both sides.', 'Writing is in a reading serif; the tool’s own words are in a sans.'],
-  no: 'No toolbar across the top, no emoji page icon.',
+<nav class="l">${each([['Title', 58, 50, 300], ['Lead', 122, 26, 300], ['Text', 171, 18, 400], ['Heading', 221, 31, 600], ['Note', 270, 14, 400]], ([t, y, s, w], i) => `<a class="${i === 3 ? 'o' : ''}" style="top:${y}px;font-size:${s}px;font-weight:${w}">${t}</a>`)}</nav>
+${svg(600, 390, each([[58, 73], [122, 132], [171, 196], [221, 250], [270, 352]], ([a, b], i) => `<path class="${i === 3 ? 'o' : ''}" d="M262 ${a}C292 ${a} 292 ${b} 324 ${b}h16"/>`), 'class="w"')}
+<article class="d"><h1>How we write</h1><p class="e">Short sentences win. If a word can go, let it go.</p><p>Say what a thing does before you say how it works. Read it out loud once, then send it.</p><h2>When it is bad news</h2><p>Put it first. Say what happens next, and who to ask.</p><small>Changed by Mina on Tuesday</small><button aria-label="Turn the page">${ic('M8 3v10M3 8h10', 15, 1.8)}</button></article>
+<p class="b"><b>Margin</b>, a place to write it down</p>`,
+  do: ['The style menu is five words set in their own style, each wired to where the page uses it.', 'The style under the cursor gets the accent wire and a 2px frame on the page.', 'New page is the folded top corner of the sheet.'],
+  no: 'No floating toolbar, no slash menu, no block handles.',
 });
 
 web({
   id: 'inboxstack', n: 'Stacked mail', fam: 'Work', is: 'Email as a leaning stack with one open letter',
-  p: ['Copper: 1c1b1a 2b2927 efebe5 d88758', 'Blue: 1a1c1f 282c31 e8ebee 7faad8', 'Ash: 1c1c1c 2b2b2a ecebe8 c9c2a8', 'Light: dddeda ffffff 1c1b1a a5461a'],
+  p: ['Copper: 363534 181716 efebe5 d88758', 'Blue: 090b0e 37393d e8ebee 7faad8', 'Ash: 060606 1c1c1c ecebe8 cec297', 'Light: ffffff ebecec 1c1b1a a5461a'],
   fd: 'Gabarito|400;500;600', fb: 'Hanken Grotesk|400;500;600', v: { r: '12px', rb: '8px', bw: '1px', sh: '0 -8px 24px rgb(0 0 0/.2)', sp: '26px' },
   css: `
 .top{display:flex;align-items:center;padding:18px 28px;gap:18px;color:var(--mut)}.top b{font:600 18px/1 var(--fd);color:var(--ink);margin-right:auto}
@@ -242,26 +230,19 @@ h1{position:absolute;left:28px;top:60px;font:600 26px/1 var(--fd);letter-spacing
 });
 
 web({
-  id: 'verttabs', n: 'Side tabs', fam: 'Work', is: 'Page tabs turned on their side, the open one joined to the page',
-  p: ['Sky and clay: 191b1d 27292c eaebec 86b2d8 d98b64', 'Wheat: 1c1b18 2a2824 eeeae0 d2b064 8ca894', 'Orchid grey: 1c1a1d 2a272b ede9ee c293b6 90a4b8', 'Light: d9dbdc ffffff 1a1b1d 245f92 a9481d'],
-  fd: 'Rethink Sans|400;500;600;700', v: { r: '14px', rb: '8px', bw: '0px', sh: 'none', sp: '10px' },
+  id: 'stairindex', n: 'Stair index', fam: 'Work', is: 'Company page with menu tabs that step outward',
+  p: ['Marigold: 0c0d0e 2a2c2f eff0f1 e5ae4e 8aa4bd', 'Rose: 3a3939 232222 f2eff0 dd94a1 a5b3a0', 'Glacier: 1b2023 323a3f ebf0f2 9fcbd8 d8a87c', 'Light: c9cdce f3f5f5 191c1d 855608 3a5f80'],
+  fd: 'Unbounded|300;400;500', fb: 'Hind Madurai|400;500;600', v: { r: '0px', rb: '0px', bw: '0px', sh: '6px 0 18px rgb(0 0 0/.22)', sp: '10px' },
   css: `
-.r{position:absolute;left:0;top:0;bottom:0;width:62px;padding:16px 0 0 14px;display:flex;flex-direction:column;gap:4px}
-.r a{writing-mode:vertical-rl;rotate:180deg;width:48px;padding:15px 0;display:flex;justify-content:center;border-radius:0 12px 12px 0;font-weight:500;font-size:13.5px;color:var(--mb);text-align:center;line-height:48px}
-.r a:hover{color:var(--ib)}.r a.on{background:var(--sf);color:var(--ink);font-weight:700}
-.p{position:absolute;left:62px;top:0;right:0;bottom:0;background:var(--sf);color:var(--ink);padding:26px 32px}
-.p b.l{font-weight:700;font-size:15px}
-h1{font:600 43px/1 var(--fd);letter-spacing:-.05em;margin:52px 0 14px;width:380px}.p>p{color:var(--mut);font-size:15px;width:300px}
-.f{position:absolute;left:32px;right:0;bottom:0;height:112px;display:grid;grid-template-columns:repeat(3,1fr) 34px;border-top:1px solid var(--ln)}.f div{padding:16px 12px 0 0;font-weight:600;font-size:14px;line-height:1.3}.f div+div{border-left:1px solid var(--ln);padding-left:14px}.f span{display:block;font-weight:400;font-size:12.5px;color:var(--mut);margin-top:3px}
-.sq{position:absolute;right:34px;top:26px}
-.sq a{display:inline-block;padding:9px 14px;background:var(--ac);color:var(--on);border-radius:var(--rb);font-weight:700;font-size:13px}.sq a:hover{filter:brightness(1.1)}
-.art{position:absolute;right:34px;top:88px}`,
+.p{position:absolute;left:0;top:0;width:436px;bottom:62px;background:var(--sf);color:var(--ink);padding:26px 30px;box-shadow:var(--sh)}.p>b{font:500 14px/1 var(--fd)}.p h1{font:300 34px/42px var(--fd);letter-spacing:-.05em;margin-top:34px}
+.p dl{position:absolute;left:30px;bottom:24px;display:flex;gap:30px}.p dt{font:400 22px/1.3 var(--fd);letter-spacing:-.04em}.p dd{margin:0;font-size:14px;color:var(--mut);line-height:1.3}
+nav a{position:absolute;left:436px;width:var(--w);height:66px;top:calc(var(--i)*65.6px);padding:0 0 0 18px;font-weight:500;font-size:15.5px;display:flex;align-items:center;background:var(--g);color:var(--k)}nav a:hover{width:calc(var(--w) + 8px)}
+.c{position:absolute;left:0;right:0;bottom:0;height:62px;background:var(--ac);color:var(--on);font:400 17px/62px var(--fd);letter-spacing:-.03em;padding:0 30px;display:flex;justify-content:space-between}.c span{font:500 15px/62px var(--fb);letter-spacing:0}.c:hover{background:color-mix(in srgb,var(--ac) 86%,var(--ib))}`,
   html: `
-<nav class="r"><a class="on">Overview</a><a>Reports</a><a>Pricing</a><a>Help</a></nav>
-<main class="p"><b class="l">Plumb</b><div class="sq"><a>Book a call</a></div><h1>Books that close themselves</h1><p>Month end in an afternoon. Your accountant gets a clean file, not a folder.</p>
-<div class="art">${svg(84, 128, `${rep(6, i => `<path d="M0 ${i * 22 + 4}h${[84, 62, 74, 40, 84, 52][i]}v10H0z" fill="var(--${i === 3 ? 'ac2' : 'ln'})"/>`)}`)}</div>
-<footer class="f"><div>Matches receipts<span>to card payments</span></div><div>Flags the odd ones<span>before they cost you</span></div><div>Files on time<span>in 21 countries</span></div><div></div></footer></main>`,
-  do: ['Tabs run vertically down the left edge. The open tab shares its colour with the page and has no seam.', 'The frame is darker than the page, and shows only on the left.', 'Three facts sit on the bottom rule, divided by hairlines.'],
-  no: 'No icons in the tabs, no header bar.',
+<nav>${each([['Overview', 96, 'var(--sf)', 'var(--ink)'], ['Reports', 113, 'color-mix(in srgb,var(--sf) 84%,var(--ib))', 'var(--ink)'], ['Prices', 130, 'color-mix(in srgb,var(--sf) 60%,var(--bg))', 'var(--ink)'], ['People', 147, 'color-mix(in srgb,var(--sf) 32%,var(--bg))', 'var(--ib)'], ['Help', 164, 'var(--ac2)', 'var(--on2)']], ([t, w, g, k], i) => `<a style="--i:${i};--w:${w}px;--g:${g};--k:${k}">${t}</a>`)}</nav>
+<section class="p"><b>Plumb</b><h1>Books that close themselves</h1><dl><div><dt>3 hours</dt><dd>for month end, was three days</dd></div><div><dt>21</dt><dd>countries filed on time</dd></div></dl></section>
+<button class="c">Book a call<span>Twenty minutes, no slides</span></button>`,
+  do: ['Menu tabs grow by 17px each step, so the right edge is a staircase.', 'The first tab shares the page colour and joins it. The rest fade back, and Help keeps the second accent.', 'The button is the whole bottom edge, 62px tall, with a second line at its far end.'],
+  no: 'No rounded tabs, no line under the active item, no button shorter than the page.',
 });
 }

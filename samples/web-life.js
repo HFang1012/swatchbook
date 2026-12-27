@@ -2,7 +2,7 @@
 {
 web({
   id: 'sleepsteps', n: 'Sleep steps', fam: 'Everyday', is: 'A night drawn as one stepped line with weight',
-  p: ['Dusk: 1a1b1f 27292f e9eaef 8fa0dc d6a26a', 'Ember: 1c1a1a 292626 eee9e7 d6826c 8fa8b3', 'Fog green: 1a1c1b 262a28 e8ebe9 86b0a0 cda363', 'Light: f1f1f4 ffffff 1a1b1f 4456a8 9a5512'],
+  p: ['Dusk: 03060f 131c2b e9eaef c2cffc d6a26a', 'Ember: 2f2d2d 403e3e eee9e7 d6826c 8fa8b3', 'Fog green: 0a0c0b 383a39 e8ebe9 76b49e cda363', 'Light: f4e2d6 ffffff 1a1b1f 4456a8 9a5512'],
   fd: 'Quicksand|400;500;600;700', v: { r: '7px', rb: '99px', bw: '14px', sh: 'none', sp: '12px' },
   css: `
 .t{position:absolute;left:28px;right:28px;top:22px;display:flex;justify-content:space-between;color:var(--mut);font-weight:500}.t b{color:var(--ink);font-weight:700;font-size:15px}
@@ -20,7 +20,7 @@ ${svg(600, 200, `${each(['Awake', 'Dreaming', 'Light', 'Deep'], (n) => `<text x=
 
 web({
   id: 'zoneweeks', n: 'Training weeks', fam: 'Everyday', is: 'Sixteen weeks of effort as stacked blocks',
-  p: ['River: 191c1e 262b2e e7ebee 6faccb c2a878', 'Rust: 1b1a19 292725 ece8e2 d57b4e 8a9ba3', 'Lime grey: 1b1c18 282a24 ebece3 aeb95b c37f58', 'Light: eeedea ffffff 1b1a19 b0421a 4c616b'],
+  p: ['River: 333638 15181a e7ebee 5db0d8 c2a878', 'Rust: 2f2e2c 3f3e3d ece8e2 ed8550 8a9ba3', 'Lime grey: 3e3f3a 4e4f4a ebece3 cfd897 c37f58', 'Light: dfe1e0 ffffff 1b1a19 b0421a 4c616b'],
   fd: 'Saira Semi Condensed|400;500;600;700', v: { r: '0px', rb: '0px', bw: '0px', sh: 'none', sp: '3px' },
   css: `
 h1{position:absolute;left:28px;top:20px;font:600 42px/.95 var(--fd);letter-spacing:-.04em}
@@ -40,7 +40,7 @@ h1{position:absolute;left:28px;top:20px;font:600 42px/.95 var(--fd);letter-spaci
 
 web({
   id: 'yeardots', n: 'Year of dots', fam: 'Everyday', is: 'A habit tracker with every day of the year in view',
-  p: ['Mint: 1a1d1b 262a28 e8ece9 7fbf98', 'Amber: 1c1b18 2a2824 edeae0 dcab52', 'Rose: 1d1b1c 2a2728 efe9ea dc8792', 'Light: f6f6f3 ffffff 1a1d1b 27754a'],
+  p: ['Mint: 2b2f2d 3c3f3d e8ece9 70c392', 'Amber: 0c0b08 3a3936 edeae0 efcb8f', 'Rose: 070607 1d1b1c efe9ea dc8792', 'Light: c9cdce f3f5f5 1a1d1b 27754a'],
   fd: 'Varela Round|400', fb: 'Varela Round|400', v: { r: '50%', rb: '99px', bw: '0px', sh: 'none', sp: '5px' },
   css: `
 .l{position:absolute;left:28px;top:24px;bottom:24px;width:150px;display:flex;flex-direction:column}h1{font:400 33px/1.05 var(--fd);letter-spacing:-.055em}.l p{color:var(--mut);margin-top:auto;font-size:13.5px}.l p b{display:block;font:400 58px/.95 var(--fd);letter-spacing:-.07em;color:var(--at)}
@@ -56,7 +56,7 @@ web({
 
 web({
   id: 'cooktracks', n: 'Cooking tracks', fam: 'Everyday', is: 'A recipe laid out as overlapping lanes of time',
-  p: ['Sea: 191c1d 262b2c e8ecec 6fb0b0 d3a35c', 'Paprika: 1c1a18 2a2724 eee8df d9794f a8a872', 'Fig: 1d1a1d 2a262a eee8ed b98aac a3a77a', 'Light: f5f2ec ffffff 1c1a18 b0401a 5f6321'],
+  p: ['Sea: 183238 284349 e8ecec 6fb0b0 d3a35c', 'Paprika: 403e3c 504e4c eee8df d9794f a8a872', 'Fig: 373437 191619 eee8ed cb8ebb a3a77a', 'Light: ffffff ebecec 1c1a18 b0401a 5f6321'],
   fd: 'Vollkorn|400;500;600|serif', fb: 'Commissioner|400;500;600', v: { r: '99px', rb: '99px', bw: '0px', sh: 'none', sp: '8px' },
   css: `
 h1{position:absolute;left:28px;top:18px;font:500 36px/1.05 var(--fd);letter-spacing:-.025em}
@@ -78,7 +78,7 @@ h1{position:absolute;left:28px;top:18px;font:500 36px/1.05 var(--fd);letter-spac
 
 web({
   id: 'lessonpath', n: 'Lesson path', fam: 'Everyday', is: 'A course as one thick bending road with shaped stops',
-  p: ['Marigold: 1b1b1a 292927 edece6 dda14b 7fa3b8', 'Fern: 1a1d1a 262b26 e9ede7 8bbd79 d09566', 'Periwinkle: 1b1b1f 28282f ebebf0 939be0 d5a56a', 'Light: eeeee9 ffffff 1b1b1a 925805 2b5f7c'],
+  p: ['Marigold: 353534 171716 edece6 dda14b 7fa3b8', 'Fern: 050705 1a1d1a e9ede7 83c06d d09566', 'Periwinkle: 0b0b0e 39393d ebebf0 c6cdfe d5a56a', 'Light: f4f4f2 dcdedc 1b1b1a 925805 2b5f7c'],
   fd: 'Fredoka|400;500;600', v: { r: '18px', rb: '14px', bw: '26px', sh: 'none', sp: '10px' },
   css: `
 svg{position:absolute;inset:0}
@@ -100,7 +100,7 @@ ${svg(600, 390, `<path d="M640 46H330a48 48 0 0 0 0 96h170a50 50 0 0 1 0 100H350
 
 web({
   id: 'recallfan', n: 'Recall fan', fam: 'Everyday', is: 'Flash cards fanned behind one big question',
-  p: ['Lilac: 1c1b1f 2a282f eceaf1 a698d6', 'Clay: 1c1b1a 2b2927 efeae3 d88660', 'Teal: 191d1d 262c2c e7ecec 68aba8', 'Light: e5e3de ffffff 1c1b1a ad471d'],
+  p: ['Lilac: 212023 eae9ed 1d1c1f a698d6', 'Clay: 22201d ece9e5 1f1c1a fdc2a7', 'Teal: 050707 191d1d e7ecec 68aba8', 'Light: f7e1d9 ffffff 1c1b1a ad471d'],
   fd: 'Hedvig Letters Serif|400|serif', fb: 'Afacad|400;500;600', v: { r: '16px', rb: '12px', bw: '1px', sh: '0 2px 10px rgb(0 0 0/.22)', sp: '4px' },
   css: `
 .k{position:absolute;left:150px;top:36px;width:300px;height:230px;border-radius:var(--r);background:var(--sf);box-shadow:var(--sh),inset 0 0 0 1px var(--ln);transition:rotate .4s;transform-origin:50% 130%}
@@ -116,27 +116,27 @@ web({
 });
 
 web({
-  id: 'onequestion', n: 'One question', fam: 'Everyday', is: 'A clinic form that asks one thing at a time',
-  p: ['Sea glass: 1a1d1d 262b2a e8eceb 82bdb1', 'Dawn: 1e1b1a 2b2726 f0e9e6 e0927a', 'Cloud: 1b1d20 272a2f e9ebef 8fb0df', 'Light: f3f6f5 ffffff 1a1d1d 1f6a5c'],
-  fd: 'Atkinson Hyperlegible Next|400;500;600;700', v: { r: '14px', rb: '14px', bw: '2px', sh: 'none', sp: '10px' },
+  id: 'answerline', n: 'Answer line', fam: 'Everyday', is: 'A form that asks one thing along a single line',
+  p: ['Seafoam: 353a3a 444a4a eef3f2 8fd0bd', 'Apricot: 0b0a0a 211f1e f2eeeb eda874', 'Iris: 24252b 34353d edeef4 a7aee8', 'Light: ffffff e7ebea 1a1e1d 17705c'],
+  fd: 'Livvic|400;500;600', v: { r: '99px', rb: '99px', bw: '3px', sh: 'none', sp: '10px' },
   css: `
-.pr{position:absolute;left:0;top:0;bottom:0;width:10px;background:var(--sf)}.pr i{position:absolute;left:0;right:0;top:0;height:42%;background:var(--ac)}
-.q{position:absolute;left:48px;top:30px;width:220px}.q p{color:var(--mut);font-size:14.5px}h1{font:600 33px/1.08 var(--fd);letter-spacing:-.04em;margin:10px 0 12px}
-.b{position:absolute;left:48px;bottom:28px;display:flex;gap:18px;align-items:center;font-size:15px;font-weight:500}.b button:first-child{color:var(--mut)}
-.a{position:absolute;right:30px;top:30px;bottom:28px;width:262px;display:grid;gap:10px}
-.a button{border:2px solid var(--ln);border-radius:var(--rb);padding:0 18px;display:flex;align-items:center;gap:14px;font-size:16.5px;font-weight:500;transition:.15s}.a button i{width:24px;height:24px;border-radius:50%;border:2px solid var(--mut);flex:none;transition:.15s}.a button:hover{border-color:var(--mut)}
-.a .on{background:var(--ac);border-color:var(--ac)!important;color:var(--on);font-weight:700}.a .on i{border:8px solid var(--on);background:var(--ac)}`,
+h1{position:absolute;left:70px;right:70px;top:52px;text-align:center;font:500 38px/1.12 var(--fd);letter-spacing:-.025em}.p{position:absolute;left:0;right:0;top:149px;text-align:center;color:var(--mb);font-size:15px}
+.l{position:absolute;left:0;right:0;top:258px;height:3px;background:var(--ln)}.k{position:absolute;top:0;left:calc(var(--x)*1px);width:calc(var(--w)*1px);cursor:pointer;color:var(--mb);font-size:14.5px;text-align:center}
+.k i{display:block;height:15px;margin-top:-6px;border:solid var(--ln);border-width:0 2px}.k span{position:absolute;left:-20px;right:-20px;top:-34px;white-space:nowrap}.k.d span{top:22px}.k:hover{color:var(--ib)}.k:hover i{border-color:var(--ib)}
+.k.o{color:var(--ib);font-weight:600;font-size:18px}.k.o i{height:27px;margin-top:-12px;background:var(--ac);border:0;border-radius:99px}.k.o span{top:26px}.k.h i{border-style:dotted;border-width:0 0 3px;height:10px;border-color:var(--mb)}
+.e{position:absolute;top:237px;height:46px;background:var(--bg);font-weight:600;font-size:15px;color:var(--mb)}.e.b{left:0;padding:0 16px 0 24px}.e.b:hover{color:var(--ib)}.e.n{right:0;padding:0 24px 0 28px;background:var(--ib);color:var(--bg);clip-path:polygon(0 50%,16px 0,100% 0,100% 100%,16px 100%)}.e.n:hover{background:var(--ac);color:var(--on)}
+.s2{position:absolute;left:0;right:0;bottom:24px;text-align:center;font-size:14px;color:var(--mb)}.s2 a{color:var(--ib);border-bottom:1px solid}`,
   html: `
-<div class="pr"><i></i></div><section class="q"><p>Before your visit</p><h1>How long has your knee been sore?</h1><p>A rough guess is fine. You can change it with the nurse.</p></section>
-<nav class="b"><button>Back</button><button>Skip this one</button></nav>
-<section class="a"><button><i></i>A few days</button><button class="on"><i></i>Two or three weeks</button><button><i></i>A month or more</button><button><i></i>It comes and goes</button><button><i></i>I’m not sure</button></section>`,
-  do: ['Answers are tall buttons that share the full height. Every one is at least 54px.', 'Progress is a 10px bar down the left edge, not a step count.', '“I’m not sure” is a real answer with the same weight as the others.'],
-  no: 'No heart icons, no pale blue gradient, no tiny radio buttons.',
+<h1>How long has your knee been sore?</h1><p class="p">A rough guess is fine. The nurse can change it.</p>
+<div class="l">${each([[92, 52, 'A few days', ''], [150, 128, 'Two or three weeks', 'o'], [284, 92, 'A month or more', ''], [388, 66, 'It comes and goes', 'd h'], [470, 28, 'Not sure', '']], ([x, w, t, c]) => `<a class="k ${c}" style="--x:${x};--w:${w}"><i></i><span>${t}</span></a>`)}</div>
+<button class="e b">Back</button><button class="e n">Next</button><p class="s2">Question 3 of 7. <a>Skip this one</a></p>`,
+  do: ['Answers are stretches of one line, longer for longer times, so the scale explains itself.', 'The chosen stretch swells into a 27px accent capsule with its label in bold.', 'Back and Next are the two ends of the same line. Next is cut to a point where the line meets it.'],
+  no: 'No radio buttons, no stacked answer cards, no progress bar.',
 });
 
 web({
   id: 'halfdoor', n: 'Half door', fam: 'Everyday', is: 'A sign-in page with a woven pattern as the other half',
-  p: ['Reed: 1b1d1a 282b26 eaece5 98ae6e c98e5b', 'Weave: 1b1b1b 29292a ebe9e4 d28158 6f8fa3', 'Berry: 1c1b1d 29272b ece9ed b47d99 7b9a98', 'Light: f1f0ed ffffff 1b1b1b b2481c 2f5f7c'],
+  p: ['Reed: 1e3329 2e4439 eaece5 98ae6e c98e5b', 'Weave: 0b0b0b 393939 ebe9e4 d28158 6f8fa3', 'Berry: 070608 1c1b1d ece9ed d38bb0 7b9a98', 'Light: dfe1e0 ffffff 1b1b1b b2481c 2f5f7c'],
   fd: 'Readex Pro|300;400;500;600', v: { r: '0px', rb: '8px', bw: '1.5px', sh: 'none', sp: '12px' },
   css: `
 .w{position:absolute;left:0;top:0;width:276px;height:390px;background:var(--sf)}
@@ -154,7 +154,7 @@ h1{font:400 31px/1.05 var(--fd);letter-spacing:-.05em;margin-bottom:22px}
 
 web({
   id: 'iconfirst', n: 'Icon first', fam: 'Everyday', is: 'An app page that opens with its icon at poster size',
-  p: ['Tangerine: 1b1b1c 29292b ecebe9 e08a55 86a0b3', 'Pool: 191c1e 262b2e e7ebed 62afc4 d9aa62', 'Moss: 1b1c19 282a25 ebece5 9fb266 c97f58', 'Light: ecebe7 ffffff 1b1b1c b9501a 2f5c78'],
+  p: ['Tangerine: 3e3e3f 4e4e4f ecebe9 eb8747 86a0b3', 'Pool: 090c0d 363a3c e7ebed 49b4cf d9aa62', 'Moss: 2d2e2b 3e3f3c ebece5 cad9a2 c97f58', 'Light: c9cdce f3f5f5 1b1b1c b9501a 2f5c78'],
   fd: 'Baloo 2|500;600;700', fb: 'Sofia Sans|400;500;600', v: { r: '58px', rb: '99px', bw: '0px', sh: '0 26px 50px rgb(0 0 0/.35)', sp: '14px' },
   css: `
 .i{position:absolute;left:40px;top:70px;width:250px;height:250px;border-radius:var(--r);background:var(--sf);box-shadow:var(--sh);overflow:hidden;transition:rotate .4s}.i:hover{rotate:-4deg}
@@ -173,7 +173,7 @@ web({
 
 web({
   id: 'lostpage', n: 'Lost page', fam: 'Everyday', is: 'A not-found page where the zero is a search field',
-  p: ['Sky: 191b1e 26292e e8eaed 7eaedd', 'Rust: 1a1a1a 282827 ebeae7 d67d53', 'Moss: 1a1c1a 262a26 e9ebe7 8fb580', 'Light: ededea ffffff 1a1a1a b4471b'],
+  p: ['Sky: 03060f 131c2b e8eaed 71afea', 'Rust: 2e2e2e 3e3e3e ebeae7 fdc2a7', 'Moss: 0a0c0a 383a38 e9ebe7 8fb580', 'Light: ffffff ebecec 1a1a1a b4471b'],
   fd: 'Hind|400;500;600', v: { r: '99px', rb: '99px', bw: '34px', sh: 'none', sp: '10px' },
   css: `
 svg.x{position:absolute;left:0;top:52px}

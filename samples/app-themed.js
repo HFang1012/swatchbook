@@ -4,7 +4,7 @@ const solid = (d, s = 16) => `<svg width="${s}" height="${s}" viewBox="0 0 16 16
 
 app({
   id: 'stepgrid', n: 'Step grid', fam: 'Themed', is: 'A drum machine grid with beats grouped in fours',
-  p: ['Teal pads: 1a1d1e 252a2b e6eaeb 58b0b0 d99a5c', 'Coral pads: 1b1a1b 282628 ebe8e9 df7466 8fa3bd', 'Lime pads: 1b1c18 282922 eaebe2 b3bf5e 8c9fc4', 'Light: dfdcdd f8f6f7 1b1a1b b23c30 3f5f8c'],
+  p: ['Teal pads: 333637 151819 e6eaeb 3db9ba d99a5c', 'Coral pads: 2e2d2e 3f3e3f ebe8e9 f27e6f 8fa3bd', 'Lime pads: 3e3f3a 4e4f4a eaebe2 ced895 8c9fc4', 'Light: c9cdce f3f5f5 1b1a1b b23c30 3f5f8c'],
   fd: 'Chakra Petch|400;500;600', v: { r: '5px', rb: '5px', bw: '1px', sh: 'none', sp: '4px' },
   css: `
 .h{position:absolute;left:22px;right:20px;top:0;height:78px;display:flex;align-items:center;gap:16px}.h button{width:46px;height:46px;border-radius:var(--rb);background:var(--ac);color:var(--on);display:grid;place-items:center}.h b{font-weight:500;font-size:40px;letter-spacing:-.05em;line-height:1}.h span{color:var(--mb);line-height:1.3}.h .k{margin-left:18px}.h .wc{margin-left:auto;color:var(--mb);align-self:start;margin-top:18px}
@@ -21,16 +21,16 @@ app({
 
 app({
   id: 'patchcords', n: 'Patch cords', fam: 'Themed', is: 'An automation app where cables join triggers to actions',
-  p: ['Two cords: 1a1b1c 262829 e8e9ea df8a54 6fa0c4', 'Moss cords: 1b1c19 272924 e9eae4 a6b263 c98399', 'Teal cords: 191d1d 242a2a e5eaea 5fb3a6 d5a159', 'Light: e3e4e4 fafafa 1a1b1c b1551b 2b648c'],
+  p: ['Two cords: 3d3e40 4d4e50 e8e9ea df8a54 6fa0c4', 'Moss cords: 353633 171815 e9eae4 ced89f c98399', 'Teal cords: 050707 191d1d e5eaea 5fb3a6 d5a159', 'Light: ffffff ebecec 1a1b1c b1551b 2b648c'],
   fd: 'Overpass|400;600;700', v: { r: '8px', rb: '50%', bw: '5px', sh: '0 3px 5px rgb(0 0 0/.35)', sp: '8px' },
   css: `
 font-size:14px;
-.h{position:absolute;left:24px;right:20px;top:16px;display:flex;align-items:center;gap:12px}.h b{font-weight:700;font-size:18px;letter-spacing:-.02em}.h span{color:var(--mb)}.h .wc{margin-left:auto;color:var(--mb)}
+.h>*{position:absolute;left:24px;top:18px}.h b{font-weight:700;font-size:18px;letter-spacing:-.02em}.h b+b{left:380px}.h span{left:264px;top:auto;bottom:22px;color:var(--mb)}.h .wc{left:auto;right:20px;top:20px;color:var(--mb)}
 .c{position:absolute;top:58px;width:196px;display:grid;gap:8px}.c p{height:56px;background:var(--sf);border-radius:var(--r);padding:11px 16px;font-weight:600;line-height:1.25;color:var(--ink)}.c p span{display:block;font-weight:400;color:var(--mut);font-size:13px}
 .a{left:24px}.b{right:24px}.b p{padding-left:44px}
 svg.w{position:absolute;inset:0;pointer-events:none;filter:drop-shadow(0 4px 3px rgb(0 0 0/.3))}`,
   html: (() => { const L = [86, 150, 214, 278, 342], j = (x, y) => `<circle cx="${x}" cy="${y}" r="11" fill="var(--ln)"/><circle cx="${x}" cy="${y}" r="5.5" fill="var(--bg)"/>`; const cord = (a, b, c, s) => `<path d="M202 ${L[a]}C${270 + s} ${L[a] + 96} ${330 - s} ${L[b] + 96} 398 ${L[b]}" fill="none" stroke="var(--${c})" stroke-width="6" stroke-linecap="round"/><circle cx="202" cy="${L[a]}" r="8.5" fill="var(--${c})"/><circle cx="398" cy="${L[b]}" r="8.5" fill="var(--${c})"/><circle cx="202" cy="${L[a]}" r="3" fill="var(--bg)"/><circle cx="398" cy="${L[b]}" r="3" fill="var(--bg)"/>`; return `
-<header class="h"><b>When this happens, do that</b><span>4 joined</span>${wc('ring')}</header>
+<header class="h"><b>When this happens</b><b>do that</b><span>4 joined</span>${wc('ring')}</header>
 <section class="c a">${each([['Form sent', 'from the website'], ['New file', 'in Contracts'], ['Every Monday', 'at 8:00'], ['Low stock', 'under ten left'], ['Missed call', 'nothing yet']], ([a, b]) => `<p>${a}<span>${b}</span></p>`)}</section>
 <section class="c b">${each([['Tell the team', 'in Launch'], ['Add a row', 'in Orders'], ['Send a letter', 'the short one'], ['Make a folder', 'by customer'], ['Wait', 'then carry on']], ([a, b]) => `<p>${a}<span>${b}</span></p>`)}</section>
 ${svg(600, 390, L.map(y => j(202, y) + j(398, y)).join('') + cord(0, 1, 'ac', 0) + cord(1, 3, 'ac2', 10) + cord(2, 0, 'ac', -10) + cord(3, 2, 'ac2', 0), 'class="w"')}`; })(),
@@ -40,7 +40,7 @@ ${svg(600, 390, L.map(y => j(202, y) + j(398, y)).join('') + cord(0, 1, 'ac', 0)
 
 app({
   id: 'scopetrace', n: 'Scope trace', fam: 'Themed', is: 'A live readings app drawn on a squared screen with two dials',
-  p: ['Pale green: 1a1c1b 212624 e4eae6 8fc7a5 d69c5b', 'Amber: 1b1a18 26231e eae6dc dcab56 86a7b4', 'Ice: 191c1f 21272b e4e9ec 8cbfd9 cf8b73', 'Light: e2e6e3 f9fbfa 1a1c1b 23694a 91500f'],
+  p: ['Pale green: 010905 0d2017 e4eae6 80cb9f d69c5b', 'Amber: 3f3e3c 4f4e4c eae6dc dcab56 86a7b4', 'Ice: 323639 15181a e4e9ec 7ac1e4 cf8b73', 'Light: f4f4f2 dcdedc 1a1c1b 23694a 91500f'],
   fd: 'B612|400;700', fm: 'B612 Mono|400;700|monospace', v: { r: '16px', rb: '50%', bw: '1px', sh: 'none', sp: '12px' },
   css: `
 .s1{position:absolute;left:20px;top:20px;width:416px;height:300px;background:var(--sf);border-radius:var(--r);overflow:hidden}.s1 svg{position:absolute;inset:0}.s1 text{font:400 12px/1 var(--fm);fill:var(--mut)}
@@ -57,7 +57,7 @@ app({
 
 app({
   id: 'rangerings', n: 'Range rings', fam: 'Themed', is: 'Tasks placed by how soon they’re due, closest in the middle',
-  p: ['Olive: 1b1c19 262823 e9eae4 a3b266 d68d5c', 'Teal: 191d1e 23292a e5eaeb 63aeb0 d5a45e', 'Clay: 1c1a19 282422 ebe7e4 d57f5e 90a8b8', 'Light: eff0ea ffffff 1b1c19 5e6d1c a04c1c'],
+  p: ['Olive: 2e301b 3f402b e9eae4 a2b453 d68d5c', 'Teal: 040708 191d1e e5eaeb 4db7ba d5a45e', 'Clay: 0d0b0a 3b3938 ebe7e4 fdc1ab 90a8b8', 'Light: f6e1d8 ffffff 1b1c19 5e6d1c a04c1c'],
   fd: 'Saira Semi Condensed|400;500;600', v: { r: '50%', rb: '6px', bw: '1px', sh: 'none', sp: '58px' },
   css: `
 font-size:14px;
@@ -73,7 +73,7 @@ ${svg(420, 390, `<circle cx="200" cy="200" r="174" fill="color-mix(in srgb,var(-
 
 app({
   id: 'filepair', n: 'File pair', fam: 'Themed', is: 'A two-sided file commander run from the keyboard',
-  p: ['Slate blue: 1a1c22 242833 dfe3ec 8aa8e6 d8b05c', 'Amber text: 1b1a17 27241d e8dfc9 dba44b 8faf8d', 'Grey green: 1a1d1b 242a27 dfe8e2 86bf98 d59a68', 'Light: e8ebf2 fbfcfe 1a1c22 2a4fa8 805c0a'],
+  p: ['Slate blue: 03060f 131c2b dfe3ec 8aa8e6 d8b05c', 'Amber text: 363532 181714 e8dfc9 f2ca8e 8faf8d', 'Grey green: 3c3f3d 4c4f4d dfe8e2 86bf98 d59a68', 'Light: dfe1e0 ffffff 1a1c22 2a4fa8 805c0a'],
   fd: 'Cousine|400;700|monospace', v: { r: '0px', rb: '0px', bw: '3px', sh: 'none', sp: '12px' },
   css: `
 font-size:13px;line-height:21px;
@@ -93,7 +93,7 @@ font-size:13px;line-height:21px;
   const dig = (n, x) => `<g transform="translate(${x} 0) skewX(-5)">${Object.entries(SEG).map(([k, d]) => `<path d="${d}" fill="var(--ink)" opacity="${n !== null && D[n].includes(k) ? 1 : .07}"/>`).join('')}</g>`;
   app({
     id: 'segmentclock', n: 'Segment clock', fam: 'Themed', is: 'A lap timer with seven-part digits and faint unlit parts',
-    p: ['Smoke: 1b1c1b 2b2e2c dfe4dd d99a55', 'Blue glass: 1a1c20 292e36 dde3ec 7fa5e0', 'Red glass: 1c1a1a 2f2928 ebdedb dd7a68', 'Light: d9dcd6 c3cabb 1b1c1b 9a4f0c'],
+    p: ['Smoke: 3e3f3e 4e4f4e dfe4dd d99a55', 'Blue glass: 33353a 15171b dde3ec 7fa5e0', 'Red glass: 070606 1d1b1b ebdedb f17f6a', 'Light: c9cdce f3f5f5 1b1c1b 9a4f0c'],
     fd: 'Titillium Web|400;600;700', v: { r: '12px', rb: '99px', bw: '2px', sh: 'inset 0 2px 5px rgb(0 0 0/.35)', sp: '10px' },
     css: `
 font-size:14px;
@@ -111,7 +111,7 @@ font-size:14px;
 
 app({
   id: 'roomstext', n: 'Rooms in text', fam: 'Themed', is: 'An adventure drawn with letters, with a plain log beside it',
-  p: ['Frost: 1a1c20 23272e dadfe8 8fb0de d5a267', 'Lantern: 1a1a19 242422 dcd9cf dcab58 8aa3b5', 'Cellar: 191c1a 222724 d7dfd9 85b98f d08a63', 'Light: f1efe8 ffffff 1a1a19 8a5b0a 345d7a'],
+  p: ['Frost: 050609 1a1c20 dadfe8 85b0ec d5a267', 'Lantern: 3e3e3d 4e4e4d dcd9cf e3a83d 8aa3b5', 'Cellar: 333634 151816 d7dfd9 b7dcbd d08a63', 'Light: ffffff ebecec 1a1a19 8a5b0a 345d7a'],
   fd: 'VT323|400|monospace', v: { r: '0px', rb: '0px', bw: '1px', sh: 'none', sp: '0px' },
   css: `
 font-size:19px;line-height:20px;
@@ -140,7 +140,7 @@ font-size:19px;line-height:20px;
 
 app({
   id: 'tapesum', n: 'Tape sum', fam: 'Themed', is: 'A calculator with a paper roll that keeps every line',
-  p: ['Bakelite: 1b1918 2a2624 ece7df cf7f55 8aa39a', 'Office blue: 1a1c1f 282c31 eaecee 789fc9 d2a25d', 'Moss: 1a1c19 282b26 ebece6 8fae72 cd8a80', 'Light: cfcbc4 f8f6f1 1b1918 a9481a 38604f'],
+  p: ['Bakelite: 373534 191716 ece7df cf7f55 8aa39a', 'Office blue: 050709 1a1c1f eaecee b7d4f5 d2a25d', 'Moss: 0a0c09 383a37 ebece6 8fae72 cd8a80', 'Light: f4f4f2 dcdedc 1b1918 a9481a 38604f'],
   fd: 'Cutive Mono|400|monospace', fb: 'Josefin Sans|400;600;700', v: { r: '50%', rb: '14px', bw: '0px', sh: '0 3px 0 rgb(0 0 0/.35)', sp: '8px' },
   css: `
 .t{position:absolute;left:28px;top:0;width:206px;height:330px;background:var(--ink);color:var(--bg);font:400 17px/25px var(--fd);padding:14px 20px 0;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:18px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}.t p{display:flex;justify-content:space-between;white-space:pre}.t p.r{color:color-mix(in srgb,var(--ac) 62%,var(--bg))}.t p.s2{border-top:1.5px solid var(--bg);margin-top:4px;padding-top:4px}.t p span{font:400 13.5px/27px var(--fb)}
@@ -157,10 +157,10 @@ app({
 
 app({
   id: 'carriage', n: 'Carriage', fam: 'Themed', is: 'A writing app that types onto paper behind a roller',
-  p: ['Ribbon: 1b1a19 292725 ebe7df c65f50 8b9f8a', 'Navy ribbon: 1a1b20 282a31 e8e9ec 7d95d6 cda566', 'Forest: 1a1c1a 272a27 e9ebe5 79a678 cf8c66', 'Light: d5d1c9 faf8f3 1b1a19 a03527 3f5d42'],
+  p: ['Ribbon: 3a2a1c 4c3b2c ebe7df c65f50 8b9f8a', 'Navy ribbon: 34353a 16171b e8e9ec 7d95d6 cda566', 'Forest: 3d3f3d 4d4f4d e9ebe5 7bb67a cf8c66', 'Light: dbebdc ffffff 1b1a19 a03527 3f5d42'],
   fd: 'Special Elite|400', fb: 'Courier Prime|400;700|monospace', v: { r: '50%', rb: '20px', bw: '2px', sh: '0 6px 18px rgb(0 0 0/.4)', sp: '27px' },
   css: `
-.p{position:absolute;left:84px;top:0;width:432px;height:252px;background:var(--ink);color:var(--bg);box-shadow:var(--sh);font:400 17.5px/27px var(--fd);padding:26px 44px 0;overflow:hidden}.p p{white-space:nowrap}.p i{font-style:normal;position:relative;top:var(--y);display:inline-block}.p u{text-decoration:none;color:color-mix(in srgb,var(--ac) 72%,var(--bg))}.p s{text-decoration-thickness:2px}
+.p{position:absolute;left:84px;top:0;width:432px;height:252px;background:var(--ink);color:var(--bg);box-shadow:var(--sh);font:400 17.5px/27px var(--fd);padding:26px 44px 0;overflow:hidden}.p p{white-space:nowrap}.p i{font-style:normal;position:relative;top:var(--y);display:inline-block}.p u{text-decoration:none;color:color-mix(in srgb,var(--ac) 48%,var(--bg))}.p s{text-decoration-thickness:2px}
 .r{position:absolute;left:36px;right:36px;top:252px;height:46px;background:var(--sf);border-radius:23px;box-shadow:0 -2px 0 var(--bg)}.r::before,.r::after{content:"";position:absolute;top:3px;width:18px;height:40px;background:repeating-linear-gradient(0deg,var(--mut) 0 2px,var(--ln) 2px 5px)}.r::before{left:-24px;border-radius:5px 0 0 5px}.r::after{right:-24px;border-radius:0 5px 5px 0}.r b{position:absolute;left:50%;top:-12px;width:46px;height:20px;margin-left:21px;background:var(--mut);clip-path:polygon(0 100%,18% 0,40% 0,40% 60%,60% 60%,60% 0,82% 0,100% 100%)}
 .r svg{position:absolute;left:48px;top:13px}
 .f{position:absolute;left:36px;right:36px;bottom:16px;display:flex;align-items:center;gap:22px;height:48px;color:var(--mb);font-size:14px}.f a{display:flex;align-items:center;gap:8px}.f a i{width:22px;height:22px;border-radius:50%;background:var(--k)}.f a.on i{outline:2px solid var(--ib);outline-offset:3px}.f .wc{margin-left:auto}.f b{font-weight:700;color:var(--ib)}
@@ -168,14 +168,14 @@ app({
   html: `
 <section class="p"><p>Dear Mr Hallam,</p><p>&nbsp;</p><p>Thank you for the <i style="--y:-1.5px">c</i>hair. It arrived on</p><p>Thursday with three legs, whi<i style="--y:1.5px">c</i>h is one</p><p><s>less then</s> fewer than we agreed.</p><p>&nbsp;</p><p><u>Please send the other one.</u> I am</p><p>sitting very care</p></section>
 <div class="r">${svg(432, 20, `${rep(44, i => `<path d="M${4 + i * 9.8} 20v-${i % 5 ? 7 : 14}" stroke="var(--mut)" stroke-width="1.5"/>`)}<path d="M204 0l6 10h-12z" fill="var(--ac)"/>`)}<b></b></div>
-<footer class="f"><a class="on"><i style="--k:var(--ink)"></i>Black</a><a><i style="--k:var(--ac)"></i>Red</a><span><b>41</b> words, no going back</span>${wc('line')}</footer>`,
+<footer class="f"><a class="on"><i style="--k:var(--ink)"></i>First ink</a><a><i style="--k:var(--ac)"></i>Second ink</a><span><b>41</b> words, no going back</span>${wc('line')}</footer>`,
   do: ['The page rises from behind a 46px roller with a ruled margin scale.', 'A few letters sit 1.5px off the line. Mistakes are struck through, never deleted.', 'Ink colour is the only setting.'],
   no: 'No paper texture, no key sounds panel, no brass.',
 });
 
 app({
   id: 'ringbinder', n: 'Ring binder', fam: 'Themed', is: 'A notebook with rings down the middle and tabs on the edge',
-  p: ['School: 1b1c1e 2a2c2f ebecea cf7762 7f9ec0', 'Field: 1a1c19 282b26 eaece5 9cb069 c98a6b', 'Lab: 191d1d 272c2c e8ecec 62aca4 d3a35d', 'Light: c9ccd0 fbfbf9 1b1c1e ad4531 2f5c8a'],
+  p: ['School: 343538 161719 ebecea fec0b1 7f9ec0', 'Field: 0a0c09 383a37 eaece5 9ab258 c98a6b', 'Lab: 050707 191d1d e8ecec a9ddd7 d3a35d', 'Light: dfe1e0 ffffff 1b1c1e ad4531 2f5c8a'],
   fd: 'Patrick Hand|400|cursive', fb: 'Sarabun|400;500;600', v: { r: '10px', rb: '0 8px 8px 0', bw: '7px', sh: '0 10px 26px rgb(0 0 0/.35)', sp: '26px' },
   css: `
 .b{position:absolute;top:22px;bottom:22px;background:var(--sf);color:var(--ink)}.b.l{left:22px;width:254px;border-radius:var(--r) 3px 3px var(--r);padding:20px 40px 0 24px}.b.r{left:282px;width:262px;border-radius:3px 0 0 3px;padding:20px 22px 0 42px}
@@ -201,7 +201,7 @@ app({
   const C = { w: 'var(--bg)', g: 'var(--sf)', f: 'var(--ln)', h: 'color-mix(in srgb,var(--ln) 70%,var(--mut))', m: 'var(--mut)' };
   app({
     id: 'hexfield', n: 'Hex field', fam: 'Themed', is: 'A turn-based map of flat six-sided tiles',
-    p: ['Heath: 1a1b1a 282b28 e8eae6 d3a052 7496ab', 'Clay land: 1b1919 2a2726 ebe7e4 d2745b 7fa08e', 'Marsh: 181c1c 252b2b e5eaea 6fb0a0 d2935c', 'Light: dfe3e0 c6ccc6 1a1b1a 98570a 2b5872'],
+    p: ['Heath: 1e3329 2e4439 e8eae6 d3a052 7496ab', 'Clay land: 403e3e 504e4e ebe7e4 fdc1b0 7fa08e', 'Marsh: 323636 141818 e5eaea 6fb0a0 d2935c', 'Light: c9cdce f3f5f5 1a1b1a 98570a 2b5872'],
     fd: 'Marcellus|400|serif', fb: 'Mukta|400;500;600', v: { r: '0px', rb: '4px', bw: '3px', sh: 'none', sp: '3px' },
     css: `
 svg.m{position:absolute;left:0;top:0}svg.m path.t{cursor:pointer;transition:opacity .15s}svg.m path.t:hover{opacity:.75}
@@ -216,7 +216,7 @@ ${svg(420, 390, M.map((row, r) => [...row].map((c, q) => hex(q, r, C[c], c === '
 
 app({
   id: 'negstrips', n: 'Negative strips', fam: 'Themed', is: 'Photo picks on film strips with pencil rings and frame numbers',
-  p: ['Grease pencil: 1a1a1a 262626 e9e8e6 df8a4f 8c9aa3', 'Red pencil: 1a1919 272525 ebe8e7 d66a5c 8d9d8e', 'Yellow pencil: 1a1b1c 25282a e7e9ea d9b851 8a95ad', 'Light: d8d8d6 1f1f1f e9e8e6 df8a4f 8c9aa3'],
+  p: ['Grease pencil: 060606 1c1c1c e9e8e6 e98942 8c9aa3', 'Red pencil: 2f2d2d 3f3e3e ebe8e7 d66a5c 8d9d8e', 'Yellow pencil: 0a0b0c 38393a e7e9ea ddb737 8a95ad', 'Light: d8d8d6 1f1f1f e9e8e6 df8a4f 8c9aa3'],
   fd: 'Barlow Condensed|500;600', v: { r: '1px', rb: '1px', bw: '3px', sh: 'none', sp: '10px' },
   css: `
 font-size:15px;
@@ -233,7 +233,7 @@ ${svg(600, 390, '<g fill="none" stroke="var(--ac)" stroke-width="3.5" stroke-lin
 
 app({
   id: 'cuecaller', n: 'Cue caller', fam: 'Themed', is: 'A running order where the next thing fills half the window',
-  p: ['Green room: 191c1a 242825 e6eae7 7fb586 d6a35b', 'Stage: 1a1a1b 252527 e9e9ea d9905a 87a1bd', 'Velvet: 1c191b 282427 ebe7ea c9788f 93a6c4', 'Light: e8e8ea ffffff 1a1a1b a8531b 305d8c'],
+  p: ['Green room: 050706 1a1d1b e6eae7 73b97e d6a35b', 'Stage: 353536 171718 e9e9ea e48c48 87a1bd', 'Velvet: 413d3f 514d50 ebe7ea fcbdcd 93a6c4', 'Light: f4f4f2 dcdedc 1a1a1b a8531b 305d8c'],
   fd: 'League Gothic|400', fb: 'Archivo|400;500;600', v: { r: '0px', rb: '10px', bw: '0px', sh: 'none', sp: '14px' },
   css: `
 .x{position:absolute;left:0;top:0;right:0;height:204px;background:var(--ac);color:var(--on)}.x b{position:absolute;left:24px;top:14px;font:400 150px/1 var(--fd);letter-spacing:-.02em}.x h1{position:absolute;left:196px;top:30px;font:400 58px/.95 var(--fd);width:260px}.x p{position:absolute;left:198px;bottom:22px;font-weight:500;font-size:14px}.x .wc{position:absolute;right:20px;top:18px}
@@ -248,7 +248,7 @@ app({
 
 app({
   id: 'stripbay', n: 'Strip bay', fam: 'Themed', is: 'Work as paper strips that slide down through three bays',
-  p: ['Tower: 1b1d1e 292c2e e6e8e6 7da7b8 d7a052', 'Field: 1b1c19 292b25 e8e9e1 9db068 cf8468', 'Rust: 1c1a19 2a2725 ebe7e3 d07c57 8aa5a4', 'Light: d2d5d5 f7f8f6 1b1d1e 29657c 8a560e'],
+  p: ['Tower: 343637 161718 e6e8e6 7da7b8 d7a052', 'Field: 0b0c09 393a36 e8e9e1 cad9a5 cf8468', 'Rust: 080606 1d1b1a ebe7e3 d07c57 8aa5a4', 'Light: f2e3d4 ffffff 1b1d1e 29657c 8a560e'],
   fd: 'Overpass Mono|400;600;700|monospace', v: { r: '2px', rb: '4px', bw: '1px', sh: '0 2px 0 rgb(0 0 0/.3)', sp: '4px' },
   css: `
 font-size:12.5px;
@@ -265,7 +265,7 @@ font-size:12.5px;
 
 app({
   id: 'ticketrail', n: 'Ticket rail', fam: 'Themed', is: 'Orders hanging from a rail, longer when there’s more to make',
-  p: ['Steel: 1b1c1d 282a2c ececea de8551 86a5a9', 'Sage: 1a1c1a 272a27 ebece7 93b277 cf8a6e', 'Mustard: 1c1b17 2a2822 eeebe0 d8a948 8ea3b8', 'Light: cbcdce 9a9d9f 1b1c1d a94c17 2c5b60'],
+  p: ['Steel: 3d3e40 4d4e50 ececea ec8649 86a5a9', 'Sage: 0a0c0a 383a38 ebece7 93b277 cf8a6e', 'Mustard: 2f2e2a 403e3a eeebe0 dea72a 8ea3b8', 'Light: dfe1e0 ffffff 1b1c1d a94c17 2c5b60'],
   fd: 'Nanum Gothic Coding|400;700|monospace', fb: 'Gabarito|400;500;600', v: { r: '0px', rb: '8px', bw: '14px', sh: '0 8px 16px rgb(0 0 0/.3)', sp: '12px' },
   css: `
 .b{position:absolute;left:0;right:0;top:44px;height:16px;background:var(--mb);box-shadow:0 3px 0 var(--sf);z-index:2}
@@ -287,7 +287,7 @@ ${each([[22, -1.2, 'l', '7', '19 min', ['2 soup', '1 toast', 'n:no butter', '1 p
   const S = (k, n, c) => `<i class="${c || ''}">${k ? svg(40, 40, it[k]) : ''}${n ? `<b>${n}</b>` : ''}</i>`;
   app({
     id: 'blockbench', n: 'Block bench', fam: 'Themed', is: 'A crafting screen with square slots and three-tone cubes',
-    p: ['Timber: 1b1b1a 2a2a28 e9e8e4 c98f57 7fa06c', 'Slate: 1a1c1f 272b30 e7e9ed 7f9cc8 b8a06a', 'Brick: 1c1a19 2b2725 ebe7e4 c7705a 8a9da6', 'Light: d9d8d4 f6f5f2 1b1b1a a4632a 4f7a3a'],
+    p: ['Timber: 1b1b1a 2a2a28 e9e8e4 c98f57 7fa06c', 'Slate: 2c2e31 3c3f42 e7e9ed 80a6e0 b8a06a', 'Brick: 0d0b0a 3b3938 ebe7e4 fec0b0 8a9da6', 'Light: c9cdce f3f5f5 1b1b1a a4632a 4f7a3a'],
     fd: 'Silkscreen|400;700', fb: 'Jersey 10|400', v: { r: '0px', rb: '0px', bw: '3px', sh: 'inset 3px 3px 0 rgb(0 0 0/.28)', sp: '3px' },
     css: `
 font-size:19px;line-height:1.1;
@@ -312,7 +312,7 @@ font-size:19px;line-height:1.1;
   const defs = `<defs>${pat.map(([k, s, d]) => `<pattern id="ob${k}" width="${s}" height="${s}" patternUnits="userSpaceOnUse"><g fill="var(--ink)">${d}</g></pattern>`).join('')}</defs>`;
   app({
     id: 'onebitpaint', n: 'One-bit paint', fam: 'Themed', is: 'A drawing app with two tones and patterns instead of greys',
-    p: ['Chalk: 1c1c1c 1c1c1c e8e7e3 d99257', 'Blueprint: 1b2130 1b2130 dfe6f2 8fb0ea', 'Bottle: 18211d 18211d dfeae3 86c29f', 'Light: ecebe6 ecebe6 1c1c1c a8511a'],
+    p: ['Chalk: 060606 1c1c1c e8e7e3 d99257', 'Blueprint: 33353a 15171b dfe6f2 b9d2fd', 'Bottle: 3b403d 4b504d dfeae3 86c29f', 'Light: ffffff ebecec 1c1c1c a8511a'],
     fd: 'Handjet|400;500;600', v: { r: '0px', rb: '0px', bw: '2px', sh: 'none', sp: '0px' },
     css: `
 font-size:18px;line-height:1;
@@ -334,7 +334,7 @@ font-size:18px;line-height:1;
   const reel = (x, r) => `<g class="rl" style="transform-origin:${x}px 78px"><circle cx="${x}" cy="78" r="${r}" fill="var(--mut)"/><circle cx="${x}" cy="78" r="19" fill="var(--ink)"/>${rep(6, i => { const [a, b] = polar(x, 78, 19, i * 60), [c, d] = polar(x, 78, 12, i * 60); return `<path d="M${a} ${b}L${c} ${d}" stroke="var(--bg)" stroke-width="4"/>`; })}<circle cx="${x}" cy="78" r="8" fill="var(--bg)"/></g>`;
   app({
     id: 'twinreels', n: 'Twin reels', fam: 'Themed', is: 'A voice recorder with turning reels that show what’s left',
-    p: ['Violet label: 1b1a1f 29272e eae8ee a08ed2 c9a263', 'Label: 1b1b1c 2a2a2b eae9e7 da7f58 87a3b2', 'Mint label: 1a1c1b 272b29 e7ebe9 77b79a d2a05f', 'Light: d6d5d3 f7f6f4 1b1b1c b04a1f 335d72'],
+    p: ['Violet label: 352839 46394a eae8ee d4c8fc c9a263', 'Label: 0b0b0c 39393a eae9e7 da7f58 87a3b2', 'Mint label: 060706 1a1c1b e7ebe9 65bb96 d2a05f', 'Light: f4f4f2 dcdedc 1b1b1c b04a1f 335d72'],
     fd: 'Krona One|400', fb: 'Questrial|400', v: { r: '14px', rb: '6px', bw: '2px', sh: 'none', sp: '4px' },
     css: `
 font-size:14.5px;
@@ -355,7 +355,7 @@ font-size:14.5px;
   const B = ['r-bq-rk-', 'pp--bppp', '--n-pn--', '---p----', '--BP----', '--N-PN--', 'PP---PPP', 'R-BQ-RK-'];
   app({
     id: 'chessroom', n: 'Chess room', fam: 'Themed', is: 'A chess board with solid pieces and moves read as sentences',
-    p: ['Walnut: 1b1a19 292624 ece8e1 c58b5a 86a295', 'Slate: 1a1c1f 272b2f e9ebee 7c9ab8 cfa35f', 'Moss: 1a1c19 272a25 eaece4 8ba36a c9846c', 'Light: e9e6df fbfaf6 1b1a19 8f5226 3c6353'],
+    p: ['Walnut: 3a2a1c 4c3b2c ece8e1 c58b5a 86a295', 'Slate: 3c3f42 4c4f52 e9ebee 7ea9d4 cfa35f', 'Moss: 343633 161815 eaece4 c6d9af c9846c', 'Light: d7ece2 ffffff 1b1a19 8f5226 3c6353'],
     fd: 'Gupter|400;500|serif', fb: 'Catamaran|400;500;600', v: { r: '0px', rb: '6px', bw: '0px', sh: 'none', sp: '43px' },
     css: `
 font-size:14.5px;

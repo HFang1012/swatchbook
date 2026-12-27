@@ -6,7 +6,7 @@ const wave = (n, seed, f = () => 1) => { const r = rnd(seed); return Array.from(
 
 app({
   id: 'coverwall', n: 'Cover wall', fam: 'Media', is: 'A music library with generated covers and one long now-playing bar',
-  p: ['Clay and slate: 1b1b1b 272727 eae8e5 d27c54 7a97ab', 'Olive and rose: 1b1c18 272922 e9eadf aab25c c5818f', 'Blue and sand: 1a1c1f 25292e e7eaed 6f9fd0 cda66c', 'Light: eeedeb ffffff 1b1b1b b04a1e 3f667f'],
+  p: ['Clay and slate: 060606 1c1c1c eae8e5 ec8554 7a97ab', 'Olive and rose: 0b0c08 393a35 e9eadf aab25c c5818f', 'Blue and sand: 2c2e31 3c3f42 e7eaed 6caae8 cda66c', 'Light: dfe1e0 ffffff 1b1b1b b04a1e 3f667f'],
   fd: 'Schibsted Grotesk|400;500;600;700', v: { r: '0px', rb: '99px', bw: '0px', sh: 'none', sp: '10px' },
   css: `
 .g{position:absolute;left:18px;right:18px;top:52px;display:grid;grid-template-columns:repeat(6,1fr);gap:13px 10px}.g a{font-weight:600;line-height:1.3;font-size:12.5px}.g a svg{width:100%;height:auto;margin-bottom:6px;transition:translate .2s}.g a:hover svg{translate:0 -4px}.g a span{display:block;font-weight:400;color:var(--mut)}.g .on{color:var(--at)}
@@ -22,7 +22,7 @@ app({
 
 app({
   id: 'cutline', n: 'Cut line', fam: 'Media', is: 'A video editor where clips are blocks of picture and sound',
-  p: ['Violet: 1b1a1e 26252b eae9ee a18dd9 d0a35c', 'Tomato grey: 1b1b1c 252527 e9e9ea dd7b62 86a7c6', 'Mint: 1a1d1c 232826 e6eae8 72bfa0 d6a059', 'Light: e9e9ea ffffff 1b1b1c b33f26 2f5f8c'],
+  p: ['Violet: 363539 17161a eae9ee d4c8fe d0a35c', 'Tomato grey: 3e3e3f 4e4e4f e9e9ea f18063 86a7c6', 'Mint: 2b2f2e 3c3f3e e6eae8 a9dfc8 d6a059', 'Light: c9cdce f3f5f5 1b1b1c b33f26 2f5f8c'],
   fd: 'Geist|400;500;600', fm: 'Geist Mono|400;500|monospace', v: { r: '5px', rb: '7px', bw: '1px', sh: 'none', sp: '3px' },
   css: `
 .v{position:absolute;left:12px;top:12px;width:348px;height:196px;border-radius:var(--rb);overflow:hidden;background:var(--sf)}
@@ -41,7 +41,7 @@ app({
 
 app({
   id: 'loupe', n: 'Loupe', fam: 'Media', is: 'A photo picker with a round magnifier and keep-or-drop marks',
-  p: ['Neutral: 1a1a1a 262626 e8e8e7 d9a65a 8a9dad', 'Warm: 1c1a19 282523 ebe7e4 d98866 9aa88a', 'Cool: 191c1e 25292c e6e9eb 7fb5cf c79b72', 'Light: dcdcdb f8f8f7 1a1a1a c78f2e 536a7d'],
+  p: ['Neutral: 1a1a1a 262626 e8e8e7 d9a65a 8a9dad', 'Warm: 373534 191716 ebe7e4 ffc1a7 9aa88a', 'Cool: 3c3f41 4b4f51 e6e9eb 7fb5cf c79b72', 'Light: ffffff ebecec 1a1a1a c78f2e 536a7d'],
   fd: 'Albert Sans|400;500;600', v: { r: '0px', rb: '50%', bw: '4px', sh: '0 12px 34px rgb(0 0 0/.5)', sp: '4px' },
   css: `
 .m{position:absolute;left:0;top:0;width:600px;height:316px;overflow:hidden}.m>svg{position:absolute;left:0;top:0}
@@ -59,7 +59,7 @@ app({
 
 app({
   id: 'slimplayer', n: 'Slim player', fam: 'Media', is: 'Three sizes of the same small music player on a desktop',
-  p: ['Lagoon: 1a1d1e 272b2c e6eaeb 62b0b4', 'Coral: 1c1c1d 2a2a2b eae9e8 e07f66', 'Gold: 1c1b18 2a2824 ebe8df dcae55', 'Light: d9d9d8 fbfbfa 1c1c1d b13d24'],
+  p: ['Lagoon: 183238 284349 e6eaeb a6dddf', 'Coral: 353536 171718 eae9e8 e07f66', 'Gold: 3f3e3b 4f4e4b ebe8df e3ac38', 'Light: f4f4f2 dcdedc 1c1c1d b13d24'],
   fd: 'Onest|400;500;600', v: { r: '20px', rb: '99px', bw: '0px', sh: '0 16px 40px rgb(0 0 0/.4)', sp: '18px' },
   css: `
 .k{position:absolute;background:var(--sf);color:var(--ink);box-shadow:var(--sh);overflow:hidden}.k b{font-weight:600;letter-spacing:-.015em}.k span{color:var(--mut)}
@@ -80,7 +80,7 @@ app({
 
 app({
   id: 'wavecut', n: 'Wave cut', fam: 'Media', is: 'A sound editor where the wave is as tall as the window',
-  p: ['Fern: 1a1c1a 222522 e6e9e5 88c08a d99a5c', 'Ice: 191c1f 22262a e5e9ec 84bbe0 d38b6d', 'Peach: 1c1a19 262322 ebe7e4 e39b74 86aeb0', 'Light: f7f8f6 ffffff 1a1c1a 2c7336 97500f'],
+  p: ['Fern: 3d3f3d 4d4f4d e6e9e5 88c08a d99a5c', 'Ice: 323639 15181a e5e9ec 74bdec d38b6d', 'Peach: 080606 1d1b1a ebe7e4 fac4a7 86aeb0', 'Light: f5e2d6 ffffff 1a1c1a 2c7336 97500f'],
   fd: 'Azeret Mono|300;400;500|monospace', fb: 'Sofia Sans|400;500;600', v: { r: '3px', rb: '99px', bw: '1px', sh: 'none', sp: '2px' },
   css: `
 font-size:14.5px;
@@ -97,7 +97,7 @@ font-size:14.5px;
 
 app({
   id: 'captionrows', n: 'Caption rows', fam: 'Media', is: 'A subtitle editor that warns when a line is too long to read',
-  p: ['Rose: 1c1a1b 272526 ebe8e9 da8b98 8db39a', 'Lemon grey: 1b1b1a 262625 eae9e6 d9c05c 7fa4c4', 'Aqua: 1a1d1e 242829 e6eaeb 74bcc4 d99d5f', 'Light: ebebe8 ffffff 1b1b1a 766108 2a6087'],
+  p: ['Rose: 373536 181617 ebe8e9 da8b98 8db39a', 'Lemon grey: 3e3e3d 4e4e4d eae9e6 e3d18d 7fa4c4', 'Aqua: 2b2e2f 3c3f40 e6eaeb 74bcc4 d99d5f', 'Light: dfe1e0 ffffff 1b1b1a 766108 2a6087'],
   fd: 'Noto Sans|400;500;600', fm: 'Noto Sans Mono|400;500|monospace', v: { r: '4px', rb: '6px', bw: '3px', sh: 'none', sp: '4px' },
   css: `
 .v{position:absolute;left:0;top:0;width:262px;bottom:0;background:var(--sf)}.v svg{position:absolute;left:16px;top:52px}.v .wc{position:absolute;left:18px;top:18px;color:var(--mut)}.v p{position:absolute;left:16px;right:16px;top:176px;text-align:center;font-weight:500;font-size:14px;line-height:1.35}.v p span{background:var(--bg);color:var(--ib);padding:2px 7px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
@@ -114,7 +114,7 @@ app({
   const wheel = (id, a, r, big) => { const [x, y] = polar(60, 60, r, a); return svg(120, 120, `${rep(48, i => { const [x1, y1] = polar(60, 60, 58, i * 7.5), [x2, y2] = polar(60, 60, i % 4 ? 53 : 49, i * 7.5); return `<path d="M${x1} ${y1}L${x2} ${y2}" stroke="var(--${Math.abs(((i * 7.5 - a + 540) % 360) - 180) < 24 ? 'ac' : 'mut'})" stroke-width="1.5"/>`; })}<circle cx="60" cy="60" r="43" fill="var(--sf)"/><path d="M60 20v80M20 60h80" stroke="var(--ln)"/><path d="M60 60L${x} ${y}" stroke="var(--ac)" stroke-width="2"/><circle cx="${x}" cy="${y}" r="7" fill="var(--${big})" stroke="var(--bg)" stroke-width="2.5"/>`); };
   app({
     id: 'gradewheels', n: 'Grade wheels', fam: 'Media', is: 'Colour grading with three ticked wheels under a split picture',
-    p: ['Teal and orange: 1a1a1b 262627 e8e8e8 df8c53 5c9ca0', 'Gold and indigo: 1b1b19 272724 e9e8e3 d6ab58 7d87bb', 'Rose and moss: 1b1a1b 272526 eae8e9 cf828f 85a06c', 'Light: e6e6e6 fafafa 1a1a1b b85a1c 2b6e73'],
+    p: ['Teal and orange: 060607 1c1c1d e8e8e8 df8c53 5c9ca0', 'Gold and indigo: 2e2e2c 3f3f3c e9e8e3 d6ab58 7d87bb', 'Rose and moss: 0c0b0c 3a393a eae8e9 e38495 85a06c', 'Light: c9cdce f3f5f5 1a1a1b b85a1c 2b6e73'],
     fd: 'Manrope|500;600;700', v: { r: '50%', rb: '8px', bw: '1.5px', sh: 'none', sp: '12px' },
     css: `
 .v{position:absolute;left:14px;right:14px;top:14px;height:186px;overflow:hidden;border-radius:var(--rb)}.v svg{position:absolute;left:0;top:0}.v .b{position:absolute;inset:0;clip-path:polygon(56% 0,100% 0,100% 100%,44% 100%)}.v p{position:absolute;bottom:10px;font-weight:600;background:var(--bg);color:var(--ib);padding:2px 9px;border-radius:5px;font-size:12px}
@@ -130,7 +130,7 @@ app({
 
 app({
   id: 'fadertops', n: 'Fader tops', fam: 'Media', is: 'A mixer with tall faders and the level drawn behind each',
-  p: ['Green: 1a1d1b 242826 e6eae7 7fbe90 d69a62', 'Amber: 1b1a18 262421 eae7e0 dba14b 7fa3ab', 'Coral: 1c1a1a 272424 ebe7e6 e07f6b 8ca9bf', 'Light: e6e4de fdfcfa 1b1a18 8f5a0a 2b6069'],
+  p: ['Green: 3c3f3d 4c4f4d e6eae7 7fbe90 d69a62', 'Amber: 2f2e2b 3f3e3c eae7e0 e39e2c 7fa3ab', 'Coral: 0c0b0b 3b3939 ebe7e6 fdc0b3 8ca9bf', 'Light: ffffff ebecec 1b1a18 8f5a0a 2b6069'],
   fd: 'Barlow Semi Condensed|400;500;600;700', v: { r: '4px', rb: '4px', bw: '1px', sh: '0 3px 8px rgb(0 0 0/.35)', sp: '6px' },
   css: `
 font-size:14.5px;
@@ -147,7 +147,7 @@ font-size:14.5px;
 
 app({
   id: 'monthmosaic', n: 'Month mosaic', fam: 'Media', is: 'A photo library where busy days get bigger pictures',
-  p: ['Sea and sand: 181b1c 252a2b e6eaea 5e9aa6 c4a676', 'Stone and rust: 191919 262625 e8e7e3 c9744e 7d8f86', 'Plum and moss: 1b191b 282528 ebe7ea a87896 8b9a67', 'Light: f4f3f1 e6e5e1 191919 a8461f 55695f'],
+  p: ['Sea and sand: 333637 151819 e6eaea 5e9aa6 c4a676', 'Stone and rust: 0b0b0b 393939 e8e7e3 fec1a8 7d8f86', 'Plum and moss: 070607 1d1b1d ebe7ea a87896 8b9a67', 'Light: f4f4f2 dcdedc 191919 a8461f 55695f'],
   fd: 'Bitter|400;500|serif', fb: 'Golos Text|400;500;600', v: { r: '2px', rb: '99px', bw: '0px', sh: 'none', sp: '3px' },
   css: `
 .g{position:absolute;left:0;top:0;bottom:0;width:476px;display:grid;grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(6,1fr);gap:3px}.g i{overflow:hidden;position:relative;cursor:pointer}.g svg{width:100%;height:100%;transition:scale .4s}.g i:hover svg{scale:1.08}
@@ -162,25 +162,25 @@ app({
 
 app({
   id: 'pageturn', n: 'Page turn', fam: 'Media', is: 'A book reader with two open pages and the thickness left to read',
-  p: ['Ink: 1b1b1a 272725 e6e3da cf9c57', 'Blue hour: 1a1c20 25282e e2e5ea 8aa9d8', 'Sepia dark: 1e1a16 2a251f e8dfd0 cb8156', 'Light: d8d5cd fbf9f3 1b1b1a 8a5a14'],
-  fd: 'Crimson Pro|400;500|serif', v: { r: '4px', rb: '99px', bw: '1px', sh: '0 18px 40px rgb(0 0 0/.35)', sp: '1.5px' },
+  p: ['Ink: 21211d eaeae5 1d1d1a cf9c57', 'Blue hour: 1f2023 e7e9ee 1b1d20 8aa9d8', 'Sepia dark: 080604 1e1b18 e8dfd0 e58a55', 'Light: f2e4d4 ffffff 1b1b1a 8a5a14'],
+  fd: 'Crimson Pro|400;500|serif', v: { r: '4px', rb: '99px', bw: '1px', sh: '0 18px 40px rgb(0 0 0/.35)', sp: '1px' },
   css: `
 .b{position:absolute;left:46px;right:46px;top:46px;bottom:52px;display:grid;grid-template-columns:1fr 1fr;box-shadow:var(--sh)}.b article{background:var(--sf);color:var(--ink);padding:26px 28px;font:400 15.5px/22px var(--fd);text-align:justify;hyphens:auto;overflow:hidden}.b article:first-child{border-radius:var(--r) 0 0 var(--r);background:linear-gradient(90deg,transparent 88%,rgb(0 0 0/.18)),var(--sf)}.b article:last-child{border-radius:0 var(--r) var(--r) 0;background:linear-gradient(270deg,transparent 88%,rgb(0 0 0/.18)),var(--sf)}.b h1{font:400 34px/1 var(--fd);text-align:left;margin:20px 0 20px;letter-spacing:-.02em}.b p+p{text-indent:18px}
 .b mark{background:none;color:inherit;border-bottom:2px solid var(--ac)}
-.e{position:absolute;top:50px;bottom:56px;background:repeating-linear-gradient(90deg,var(--sf) 0 1.5px,var(--bg) 1.5px 3px)}
+.e{position:absolute;top:50px;bottom:56px;background:repeating-linear-gradient(90deg,var(--sf) 0 1px,var(--bg) 1px 3px)}
 .t{position:absolute;left:46px;right:46px;top:0;height:46px;display:flex;align-items:center;font:500 15px/1 var(--fd);color:var(--mb);gap:14px}.t b{font-weight:500;color:var(--ib)}.t .wc{margin-left:auto}
 .f{position:absolute;left:46px;right:46px;bottom:17px;display:flex;justify-content:space-between;font:400 14.5px/1 var(--fd);color:var(--mb)}`,
   html: `
 <header class="t"><b>The Tin Lighthouse</b>Ada Winther${wc('thin')}</header><i class="e" style="left:36px;width:10px"></i><i class="e" style="right:21px;width:25px"></i>
 <section class="b"><article><h1>Nine</h1><p>The keeper’s boat came round the point at low water, which was the wrong time, and everybody on the wall knew it.</p><p>“She’ll ground,” said Tam. Nobody answered. The gulls had gone quiet, and the only sound was the chain.</p></article><article><p>It was then that the lamp went out. Not dimmed, as it did when the oil ran thin, but out, <mark>as though someone had put a hat over it.</mark></p><p>I counted, because that was what we’d been taught. Twelve seconds of dark between turns. I reached thirty, and then I stopped and ran.</p></article></section>
 <footer class="f"><span>Page 104</span><span>22 minutes to the end of nine</span><span>Page 105</span></footer>`,
-  do: ['The edges of the book are 1.5px lines. The right side is thicker because more is left.', 'A 12% shade falls into the fold on both pages.', 'Time left is given for the chapter, not the book.'],
+  do: ['The edges of the book are 1px lines. The right side is thicker because more is left.', 'A 12% shade falls into the fold on both pages.', 'Time left is given for the chapter, not the book.'],
   no: 'No page-curl animation, no wood shelf, no font menu in view.',
 });
 
 app({
   id: 'recframe', n: 'Record frame', fam: 'Media', is: 'A screen recorder that masks the desktop and hangs its controls below',
-  p: ['Signal: 1b1c1d 2a2b2c e9e9ea e0705c', 'Moss: 1b1d1a 292c28 e8ebe6 96b86e', 'Blue: 1a1c20 272b31 e7eaee 76a5e4', 'Light: cfd1d3 fbfbfb 1b1c1d b8341f'],
+  p: ['Signal: 242e3f 353f51 e9e9ea e0705c', 'Moss: 060705 1a1c19 e8ebe6 92ba5f', 'Blue: 090b0f 37393e e7eaee b4d4fe', 'Light: dfe1e0 ffffff 1b1c1d b8341f'],
   fd: 'Host Grotesk|400;500;600', v: { r: '14px', rb: '99px', bw: '3px', sh: '0 16px 36px rgb(0 0 0/.45)', sp: '6px' },
   css: `
 .d{position:absolute;inset:0}.d div{position:absolute;border-radius:8px;background:var(--sf)}.d div::before{content:"";position:absolute;left:14px;right:14px;top:14px;height:calc(100% - 28px);background:repeating-linear-gradient(var(--ln) 0 6px,transparent 6px 16px);opacity:.8}
@@ -197,7 +197,7 @@ app({
 
 app({
   id: 'drawdesk', n: 'Draw desk', fam: 'Media', is: 'A painting app with brushes shown by the strokes they make',
-  p: ['Gouache: 1b1b1b 272726 ebe9e4 d5744f 5f8fa5', 'Garden: 1a1c1a 262925 e9ebe5 7fa667 d08b9a', 'Night: 1a1b20 26282f e8e9ef 7b83cc d9a65c', 'Light: e2e0dc fbfaf7 1b1b1b c55f36 336b86'],
+  p: ['Gouache: 3e3e3e 4e4e4e ebe9e4 d5744f 5f8fa5', 'Garden: 2c2e2c 3d3f3d e9ebe5 bedcad d08b9a', 'Night: 0a0b0f 38393d e8e9ef 7b83cc d9a65c', 'Light: c9cdce f3f5f5 1b1b1b c55f36 336b86'],
   fd: 'Afacad|400;500;600', v: { r: '10px', rb: '50%', bw: '0px', sh: '0 10px 30px rgb(0 0 0/.35)', sp: '8px' },
   css: `
 font-size:15.5px;

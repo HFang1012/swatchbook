@@ -2,7 +2,7 @@
 {
 app({
   id: 'deskchat', n: 'Desk chat', fam: 'AI', is: 'A calm assistant window with a raised page for the conversation',
-  p: ['Clay and sky: 1f1e1d 2b2a28 f0ece4 d97e5c 82aed4', 'Moss: 1d1f1c 292b27 ebeee7 9db77a cf9a62', 'Slate: 1c1e21 282b2f e9ebee 86a9d6 d59b6c', 'Light: f1efea ffffff 1f1e1d b04a22 2d6390'],
+  p: ['Clay and sky: 363534 181716 f0ece4 d97e5c 82aed4', 'Moss: 060705 1a1c19 ebeee7 99b96b cf9a62', 'Slate: 090b0e 37393d e9ebee b9d3f5 d59b6c', 'Light: ffffff ebecec 1f1e1d b04a22 2d6390'],
   fd: 'Newsreader|400;500|serif', fb: 'Geist|400;500;600', v: { r: '14px', rb: '9px', bw: '1px', sh: '0 1px 0 rgb(255 255 255/.04) inset', sp: '8px' },
   css: `
 .l{position:absolute;left:0;top:0;bottom:0;width:152px;padding:14px 10px;display:flex;flex-direction:column}.l .wc{margin:0 0 20px 6px;color:var(--mut)}.l a{padding:6px 8px;border-radius:7px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:.15s}.l a:hover{color:var(--ink)}.l a.on{color:var(--ink);background:var(--sf)}.l p{color:var(--mut);font-size:12px;margin:14px 8px 4px}.l .n{color:var(--ink);font-weight:500}.l .u{margin-top:auto;display:flex;align-items:center;gap:8px}.l .u::before{content:"N";width:22px;height:22px;border-radius:50%;background:var(--ac2);color:var(--on2);font-weight:600;font-size:12px;line-height:22px;text-align:center}
@@ -21,7 +21,7 @@ app({
 
 app({
   id: 'pairedit', n: 'Pair edit', fam: 'AI', is: 'A code editor with the agent’s change shown in place',
-  p: ['Steel blue: 1a1c1f 212428 e4e7eb 7eaae0 8dbb8b', 'Warm: 1d1b19 262321 ebe7e1 d68b5f 8fb3a5', 'Olive: 1b1c18 24261f e8eadf b3bb6a c98a5e', 'Light: f4f5f6 ffffff 1a1c1f 1f5fa8 2f6b2d'],
+  p: ['Steel blue: 050709 1a1c1f e4e7eb 73aaed 8dbb8b', 'Warm: 373533 191715 ebe7e1 fcc3a3 8fb3a5', 'Olive: 3e3f3a 4e4f4a e8eadf b3bb6a c98a5e', 'Light: f4f4f2 dcdedc 1a1c1f 1f5fa8 2f6b2d'],
   fd: 'Geist|400;500;600', fm: 'Geist Mono|400;500|monospace', v: { r: '6px', rb: '6px', bw: '1px', sh: 'none', sp: '6px' },
   css: `
 display:grid;grid-template:34px 1fr 24px/1fr 196px;font-size:12.5px;
@@ -46,15 +46,15 @@ display:grid;grid-template:34px 1fr 24px/1fr 196px;font-size:12.5px;
 
 app({
   id: 'agentlanes', n: 'Agent lanes', fam: 'AI', is: 'Several agents working side by side on one clock',
-  p: ['Amber: 1b1a18 272622 ebe8e0 d8a350 87a9b8', 'Blue: 1a1c20 25282e e8eaee 82a8e2 d3a066', 'Mint: 1a1d1b 252a27 e7ece9 7cc09b d59a68', 'Light: f5f4f0 ffffff 1b1a18 8b5a06 2f5f74'],
+  p: ['Amber: 3f3e3c 4f4e4c ebe8e0 d8a350 87a9b8', 'Blue: 33353a 15171b e8eaee 82a8e2 d3a066', 'Mint: 050706 1a1d1b e7ece9 6bc496 d59a68', 'Light: d5eaf4 ffffff 1b1a18 8b5a06 2f5f74'],
   fd: 'Rethink Sans|400;500;600', v: { r: '5px', rb: '7px', bw: '1px', sh: 'none', sp: '6px' },
   css: `
-.h{position:absolute;left:18px;right:18px;top:0;height:48px;display:flex;align-items:center;gap:14px}.h b{font-weight:600;font-size:15px;letter-spacing:-.02em}.h span{color:var(--mut)}.h .wc{margin-left:auto;color:var(--mut);order:9}.h button{margin-left:auto;padding:6px 12px;border-radius:var(--rb);background:var(--sf);font-weight:500}.h button:hover{background:var(--ln)}.h button+.wc{margin-left:0}
+.h{position:absolute;left:18px;right:18px;top:0;height:48px;display:flex;align-items:center;gap:14px}.h b{font-weight:600;font-size:15px;letter-spacing:-.02em}.h span{color:var(--mut)}.h .wc{margin-left:auto;color:var(--mut);order:9}.h button{margin-left:auto;align-self:stretch;padding:0 22px;border:solid var(--ln);border-width:0 1px;font-weight:500}.h button:hover{background:var(--sf)}.h button+.wc{margin-left:0}
 .x{position:absolute;left:146px;right:18px;top:48px;height:20px;display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
 .g{position:absolute;left:0;right:0;top:70px;bottom:0;background:linear-gradient(90deg,var(--ln) 1px,transparent 1px) 146px 0/108.5px 100%;border-top:1px solid var(--ln)}
 .r{position:relative;height:44px;border-bottom:1px solid var(--ln);background:linear-gradient(90deg,var(--bg) 140px,transparent 140px)}.r>b{position:absolute;left:18px;top:5px;font-weight:500;line-height:17px}.r>span{position:absolute;left:18px;top:22px;font-size:12px;line-height:16px;color:var(--mut)}
 .r i{position:absolute;top:12px;height:20px;border-radius:var(--r);left:calc(146px + var(--a)*4.36px);width:calc(var(--w)*4.36px);background:var(--ln);font:500 12px/20px var(--fb);padding:0 7px;color:var(--ink);white-space:nowrap;overflow:hidden}.r i.a{background:var(--ac);color:var(--on)}.r i.b{background:var(--ac2);color:var(--on2)}.r i.w{background:repeating-linear-gradient(90deg,var(--mut) 0 2px,transparent 2px 6px);height:6px;top:19px;border-radius:0}
-.o{height:144px;background:var(--sf)}.o p{position:absolute;left:146px;top:42px;width:290px;line-height:1.45}.o div{position:absolute;left:146px;bottom:12px;display:flex;gap:7px}.o div button{padding:6px 12px;border-radius:var(--rb);border:1px solid var(--ln);font-weight:500}.o div button:first-child{background:var(--ac);border-color:var(--ac);color:var(--on)}
+.o{height:144px;background:var(--sf)}.o p{position:absolute;left:146px;top:42px;width:290px;line-height:1.45}.o div{position:absolute;left:146px;bottom:14px;display:flex}.o div button{padding:7px 14px;border:1px solid var(--mut);margin-right:-1px;font-weight:500}.o div button:hover{background:var(--bg)}.o div button:first-child{background:var(--ac);border-color:var(--ac);color:var(--on)}
 .now{position:absolute;left:472px;top:0;bottom:0;width:1.5px;background:var(--ink)}`,
   html: `
 <header class="h"><b>Tuesday’s work</b><span>5 agents, 1 needs you</span><button>Give out a task</button>${wc('ring')}</header><p class="x"><span>9:00</span><span>9:20</span><span>9:40</span><span>10:00</span><span></span></p>
@@ -66,26 +66,28 @@ app({
 });
 
 app({
-  id: 'speakertrack', n: 'Speaker track', fam: 'AI', is: 'Meeting notes under a strip that shows who spoke when',
-  p: ['Fern: 1b1d1b 262926 e9ece7 92b981 d9a35a', 'Rose: 1d1b1c 292627 efe9ea d58c98 8fb0ad', 'Blue: 1a1c1f 25282d e8eaee 80acd9 d6a266', 'Light: f3f5f1 ffffff 1b1d1b 3f7028 8b5a08'],
-  fd: 'Hanken Grotesk|400;500;600;700', v: { r: '3px', rb: '8px', bw: '1px', sh: 'none', sp: '3px' },
+  id: 'speakercols', n: 'Speaker columns', fam: 'AI', is: 'Meeting notes with one column per person',
+  p: ['Clover: 1a1c1a 242724 edf0ec 96c48c', 'Tangerine: 3b3a39 474645 f2f0ee eba36a', 'Cobalt: 08090b 15181d e9ecf1 8fb0ea', 'Light: f4f4f2 e3e5e2 1a1d1a 2f6a2a'],
+  fd: 'K2D|400;500;600;700', v: { r: '0px', rb: '0px', bw: '1px', sh: 'none', sp: '10px' },
   css: `
-.t{position:absolute;left:0;right:0;top:0;height:132px;background:var(--sf);padding:14px 20px}.t header{display:flex;align-items:center;gap:12px;margin-bottom:13px}.t b{font-weight:600;font-size:15px;letter-spacing:-.02em}.t header span{color:var(--mut)}.t .wc{margin-left:auto;color:var(--mut)}
-.k{display:grid;grid-template-columns:52px 1fr;font-size:12px;line-height:18px;color:var(--mut)}.k svg{height:18px}
-.n{position:absolute;left:20px;top:150px;width:328px}.n p{display:grid;grid-template-columns:52px 1fr;line-height:1.5;margin-bottom:9px;font-size:13.5px}.n span{color:var(--mut);font-size:12px;line-height:20px}.n .on{background:color-mix(in srgb,var(--ac) 16%,var(--bg));margin-left:-8px;padding:5px 8px;border-radius:7px;width:344px}
-.s2{position:absolute;right:0;top:132px;bottom:0;width:212px;border-left:1px solid var(--ln);padding:18px 20px}.s2 h2{font-weight:600;font-size:13px;margin-bottom:7px}.s2 li{display:grid;grid-template-columns:15px 1fr;gap:9px;line-height:1.4;padding:5px 0}.s2 li::before{content:"";width:15px;height:15px;border:1.5px solid var(--mut);border-radius:4px;margin-top:1px}.s2 li.d{color:var(--mut)}.s2 li.d::before{background:var(--mut)}.s2 ul+h2{margin-top:9px}.s2 p{color:var(--mut);line-height:1.45}
-.s2 button{position:absolute;left:20px;right:20px;bottom:18px;height:36px;border-radius:var(--rb);background:var(--ac);color:var(--on);font-weight:600;text-align:center}`,
-  html: (() => { const T = [['Ines', [[0, 60], [150, 40], [330, 74], [452, 30]], 'ac'], ['Marcus', [[64, 82], [240, 50], [408, 40]], 'ac2'], ['Yuki', [[196, 40], [294, 32]], 'mut']]; return `
-<section class="t"><header><b>Pricing catch-up</b><span>Thursday, 24 min</span>${wc('half')}</header>${T.map(([n, s, c]) => `<div class="k">${n}<svg viewBox="0 0 508 18" width="508">${s.map(([x, w]) => `<rect x="${x}" y="4" width="${w}" height="10" rx="3" fill="var(--${c})"/>`).join('')}<path d="M352 0v18" stroke="var(--ink)" stroke-width="2"/></svg></div>`).join('')}</section>
-<section class="n"><p><span>Marcus</span>If we drop the free seat limit to three, most teams still fit.</p><p><span>Yuki</span>Eighty-one percent do. I can send the numbers.</p><p class="on"><span>Ines</span>Then let’s go with three, and tell people a month before.</p><p><span>Marcus</span>I’ll write that email.</p></section>
-<aside class="s2"><h2>To do</h2><ul><li class="d">Yuki sends seat numbers</li><li>Marcus writes the email</li><li>Ines updates the page</li></ul><h2>Decided</h2><p>Three free seats from April.</p><button>Share notes</button></aside>`; })(),
-  do: ['Each speaker has one 18px track. The playhead crosses all of them.', 'The line being played is tinted in the transcript.', 'Notes are split into what to do and what was decided, in that order.'],
-  no: 'No waveforms, no AI summary badge, no avatars.',
+.k{position:absolute;top:0;bottom:56px;width:172px;padding:20px 18px 0}.k.m{background:var(--sf)}.k b{display:block;font-size:19px;font-weight:600;line-height:1;margin-bottom:9px}.k i{display:block;height:4px;width:calc(var(--w)*1%);background:var(--ib)}
+p{position:absolute;width:172px;padding:0 18px;font-size:14px;line-height:19px;left:calc(var(--c)*172px);top:calc(var(--y)*1px)}p small{display:block;font-size:12px;color:var(--mut);line-height:16px}
+.d{position:absolute;left:0;right:0;top:224px;height:46px;background:var(--ac);color:var(--on);display:flex;align-items:center;justify-content:space-between;padding:0 18px;font-weight:600;font-size:17px}.d span{font-size:13px;font-weight:500}
+.wc{position:absolute;right:16px;top:18px;color:var(--mb)}.t{position:absolute;right:18px;font-size:12px;color:var(--mb);text-align:right}
+.f{position:absolute;left:0;right:0;bottom:0;height:56px;border-top:1px solid var(--ln);display:flex;align-items:center;padding-left:18px;gap:22px;font-size:14px}.f a:hover{color:var(--at)}.f span{color:var(--mb)}.f button{margin-left:auto;height:56px;padding:0 26px;background:var(--ib);color:var(--bg);font-weight:600;font-size:15px;clip-path:polygon(18px 0,100% 0,100% 100%,0 100%)}.f button:hover{background:var(--ac);color:var(--on)}`,
+  html: `
+${each([['Ines', 78], ['Marcus', 56], ['Yuki', 24]], ([n, w], i) => `<div class="k ${i === 1 ? 'm' : ''}" style="left:${i * 172}px;--w:${w}"><b>${n}</b><i></i></div>`)}${wc('half')}
+<p style="--c:1;--y:66"><small>13:52</small>If we drop the free seats to three, most teams still fit.</p><p style="--c:2;--y:104"><small>13:58</small>Four in five do. I can send the numbers.</p><p style="--c:0;--y:126"><small>14:11</small>Then let’s go with three, and tell people a month before.</p>
+<div class="d">Three free seats, from April<span>agreed at 14:20</span></div>
+<p style="--c:1;--y:282"><small>14:21</small>I’ll write that email.</p><p style="--c:2;--y:282"><small>14:22</small>Numbers by noon.</p>
+<footer class="f"><b>Pricing catch-up</b><span>24 minutes</span><a>3 things to do</a><button>Share notes</button></footer>`,
+  do: ['Each person has a column. Reading down is time, reading across is who.', 'The bar under a name is their share of the talking.', 'A decision breaks across every column as a 46px accent band.'],
+  no: 'No avatars, no speech bubbles, no transcript in a single stream.',
 });
 
 app({
   id: 'askbar', n: 'Ask bar', fam: 'AI', is: 'A floating bar that unrolls an answer over whatever you’re doing',
-  p: ['Iris: 1c1c21 2a2a31 ecebf1 a59ae0', 'Clay: 1c1b1a 2a2826 eeeae3 d8845e', 'Teal: 191d1e 262b2c e7ecec 6cb5b5', 'Light: d9d8de fbfbfd 1c1c21 5b4bb0'],
+  p: ['Iris: 202023 e9e9ed 1d1d20 a59ae0', 'Clay: 22201d ece9e5 1f1c1a eb8657', 'Teal: 040708 191d1e e7ecec a7dddc', 'Light: dfe1e0 ffffff 1c1c21 5b4bb0'],
   fd: 'Onest|400;500;600', v: { r: '18px', rb: '8px', bw: '1px', sh: '0 24px 60px rgb(0 0 0/.42),inset 0 0 0 1px rgb(255 255 255/.06)', sp: '10px' },
   css: `
 .b{position:absolute;inset:0;padding:22px 30px;color:var(--mb)}.b h2{font-size:22px;font-weight:500;margin-bottom:12px;color:var(--mb)}.b i{display:block;height:9px;border-radius:2px;background:var(--ib);opacity:.1;margin:11px 0;width:calc(var(--w)*1%)}.b .hl{opacity:1;background:color-mix(in srgb,var(--ac) 55%,var(--bg));margin-top:-4px;height:17px;margin-bottom:-4px}
@@ -102,7 +104,7 @@ app({
 
 app({
   id: 'forktree', n: 'Fork tree', fam: 'AI', is: 'A chat you can branch, drawn as a small tree',
-  p: ['Sky and clay: 1a1c1e 25282b e8eaec 7fb2dc d68760', 'Gold and green: 1c1b17 282722 ebe9df d3a94f 8bb58a', 'Rose and blue: 1d1b1d 29272a ede9ed cf8ba6 84a8cf', 'Light: f2f4f6 ffffff 1a1c1e 1d639b ab451a'],
+  p: ['Sky and clay: 2c3647 0e1727 e8eaec 7fb2dc d68760', 'Gold and green: 070604 1d1c18 ebe9df ebcd90 8bb58a', 'Rose and blue: 0c0a0c 3b383b ede9ed cf8ba6 84a8cf', 'Light: c9cdce f3f5f5 1a1c1e 1d639b ab451a'],
   fd: 'Figtree|400;500;600', v: { r: '12px', rb: '99px', bw: '2px', sh: 'none', sp: '12px' },
   css: `
 .t{position:absolute;left:0;top:0;bottom:0;width:214px;background:var(--sf)}.t .wc{position:absolute;left:18px;top:16px;color:var(--mut)}.t svg.g{position:absolute;left:0;top:44px}.t text{font:500 12.5px/1 var(--fb);fill:var(--mut)}.t text.on{fill:var(--ink)}.t circle{cursor:pointer}
@@ -120,27 +122,27 @@ app({
 });
 
 app({
-  id: 'suggestpen', n: 'Suggest pen', fam: 'AI', is: 'A writing window with edits struck and added in the text',
-  p: ['Berry: 1d1b1c 282627 eee9ea d1849a', 'Forest: 1a1d1b 252a27 e8ece9 7fb894', 'Ochre: 1c1a17 292622 ece8df d2a050', 'Light: f5f2f1 ffffff 1d1b1c a03a58'],
-  fd: 'Literata|400;500;600|serif', fb: 'Albert Sans|400;500;600', v: { r: '8px', rb: '6px', bw: '1px', sh: '0 8px 24px rgb(0 0 0/.3)', sp: '8px' },
+  id: 'interlinear', n: 'Between the lines', fam: 'AI', is: 'Writing help that pencils changes above the words',
+  p: ['Blue pencil: 3a3d42 26292d eceef1 9cc0ee', 'Red pencil: 0f0e0e 211f1f f1edec ea8a80', 'Graphite: 28272a 38373b efeef1 d9c38c', 'Light: ffffff e9ebeb 1c1c1e 9c3328'],
+  fd: 'STIX Two Text|400;500;600', fb: 'Assistant|400;600;700', v: { r: '4px', rb: '0px', bw: '2px', sh: 'none', sp: '12px' },
   css: `
-.p{position:absolute;left:112px;top:0;bottom:0;width:372px;background:var(--sf);padding:52px 40px 0;font:400 16px/27px var(--fd)}.p h1{font:500 27px/1.15 var(--fd);letter-spacing:-.02em;margin-bottom:14px}.p p+p{margin-top:12px}
-.p s{color:var(--mut);text-decoration-color:var(--ac)}.p ins{text-decoration:none;background:color-mix(in srgb,var(--ac) 24%,var(--sf));padding:1px 2px;border-radius:2px}
-.k{position:absolute;left:450px;top:206px;width:138px;background:var(--bg);border-radius:var(--r);box-shadow:var(--sh),0 0 0 1px var(--ln);padding:11px 12px;line-height:1.4;color:var(--ib)}.k div{display:flex;gap:5px;margin-top:9px}.k button{height:28px;padding:0 9px;border-radius:var(--rb);font-weight:600;border:1px solid var(--ln)}.k button:first-child{background:var(--ac);color:var(--on);border-color:var(--ac)}
-.w{position:absolute;left:18px;top:16px;color:var(--mb)}.o{position:absolute;left:18px;top:56px;width:80px;color:var(--mb);line-height:1.35}.o a{display:block;padding:5px 0}.o .on{color:var(--ib);font-weight:500}
-.f{position:absolute;left:18px;bottom:16px;color:var(--mb);width:80px;line-height:1.4}.f b{display:block;font:500 26px/1.1 var(--fd);color:var(--at)}
-.r{position:absolute;right:20px;top:14px;font-weight:500}`,
+.h{position:absolute;left:44px;right:22px;top:18px;display:flex;justify-content:space-between;color:var(--mb);font-size:14px}.h b{color:var(--ib);font-weight:600}
+.t{position:absolute;left:44px;right:40px;top:58px;font:400 25px/57px var(--fd);color:var(--ib)}
+.e{position:relative;white-space:nowrap}.e del{color:var(--mb);text-decoration-thickness:1.5px;text-decoration-color:var(--ac)}.e ins{position:absolute;left:0;top:-23px;font:500 17px/1 var(--fd);font-style:italic;color:var(--at);text-decoration:none;white-space:nowrap}
+.e.o{box-shadow:0 2px 0 var(--ac);padding-bottom:3px}.e.o ins{background:var(--ac);color:var(--on);padding:3px 8px 4px;top:-28px;left:-1px;border-radius:var(--r) var(--r) var(--r) 0}
+.f{position:absolute;left:0;right:0;bottom:0;height:62px;background:var(--sf);color:var(--ink);display:grid;grid-template-columns:1fr auto auto;font-size:14.5px;padding-left:44px;align-items:center}.f p span{color:var(--mut)}
+.f button{height:62px;padding:0 22px;font-weight:600;border-left:1px solid var(--bg)}.f button:hover{background:var(--ac);color:var(--on)}.f kbd{font:400 13px/1 var(--fb);opacity:.72;margin-left:8px}`,
   html: `
-<div class="w">${wc('line')}</div><nav class="o"><a>Opening</a><a class="on">The move</a><a>First winter</a><a>Ending</a></nav><p class="f"><b>5</b>edits left to look at</p><button class="r">Accept all</button>
-<article class="p"><h1>The move</h1><p>We packed the van <s>in what I would describe as</s> <ins>in</ins> steady rain, <s>and</s> <ins>then</ins> drove north with the piano strapped to the door.</p><p>Nobody spoke until Carlisle. Then my mother laughed, <s>suddenly and without warning,</s> and that was the start of it.</p></article>
-<div class="k">“Laughed” is already sudden. Cut the rest?<div><button>Cut</button><button>Keep</button></div></div>`,
-  do: ['Cuts are struck through, additions are tinted. Both stay in the line where they belong.', 'One suggestion card at a time, overlapping the page edge beside its words.', 'The page is a full-height column with no top edge.'],
-  no: 'No side panel of forty suggestions, no score, no wand.',
+<div class="h"><span><b>The move</b>, second draft</span>${wc('chev')}</div>
+<div class="t">We left the flat on a wet Tuesday with <span class="e"><del>all of our</del><ins>our</ins></span> things in <span class="e o"><del>what you might call a</del><ins>a</ins></span> van that <span class="e"><del>made a sound like laughter</del><ins>laughed</ins></span> when Dad turned the key. Nobody <span class="e"><del>really</del></span> spoke until the bridge.</div>
+<footer class="f"><p>“What you might call” hides the van. <span>2 of 4</span></p><button>Change it<kbd>Tab</kbd></button><button>Leave it<kbd>Esc</kbd></button></footer>`,
+  do: ['Lines are 57px apart so a new word fits above the old one, like an editor’s pencil.', 'Only the change being looked at is a solid accent flag. The rest are italic accent text.', 'The reason is one plain sentence in the 62px foot, next to two keys.'],
+  no: 'No side panel, no pop-up over the text, no accept-all button.',
 });
 
 app({
   id: 'modelrack', n: 'Model rack', fam: 'AI', is: 'Local models as rack units filling a fixed amount of memory',
-  p: ['Teal: 191d1d 242a2a e6ebeb 6bb0aa d59f5c', 'Ember: 1c1a19 292624 ede8e4 d9805a 8ba6ae', 'Violet: 1b1a1f 27262d ebeaf0 9f93d6 cda55f', 'Light: ebefef ffffff 191d1d 1f6661 8c560c'],
+  p: ['Teal: 323636 141818 e6ebeb 6bb0aa d59f5c', 'Ember: 0d0b0a 3b3938 ede8e4 ee8455 8ba6ae', 'Violet: 070609 1c1b1f ebeaf0 d1c9fc cda55f', 'Light: f4f4f2 dcdedc 191d1d 1f6661 8c560c'],
   fd: 'Sofia Sans Semi Condensed|400;500;600;700', fm: 'Spline Sans Mono|400;500|monospace', v: { r: '4px', rb: '4px', bw: '1px', sh: 'none', sp: '3px' },
   css: `
 font-size:15px;
@@ -166,7 +168,7 @@ font-size:15px;
     '<rect width="150" height="150" fill="var(--bg)"/><circle cx="75" cy="75" r="50" fill="var(--ac)"/><path d="M0 75h150v14H0zM0 98h150v9H0zM0 116h150v5H0z" fill="var(--bg)"/>'];
   app({
     id: 'fourtakes', n: 'Four takes', fam: 'AI', is: 'An image maker with four big results and a film of past tries',
-    p: ['Clay and blue: 1b1b1b 272727 ecebe8 d6835d 6d90b0', 'Gold and teal: 1b1b18 282723 ecebe0 d6a751 4f8c8a', 'Rose and slate: 1c1b1d 29272a edeaed d18a9a 6f7f9b', 'Light: ecebe9 ffffff 1b1b1b b7532a 3f6788'],
+    p: ['Clay and blue: 1b1b1b 272727 ecebe8 d6835d 6d90b0', 'Gold and teal: 3f3f3b 4f4f4b ecebe0 eecc91 4f8c8a', 'Rose and slate: 2e2d2f 3f3e40 edeaed d18a9a 6f7f9b', 'Light: d8e9f7 ffffff 1b1b1b b7532a 3f6788'],
     fd: 'Outfit|400;500;600', v: { r: '0px', rb: '99px', bw: '0px', sh: 'none', sp: '4px' },
     css: `
 .g{position:absolute;left:0;top:0;width:338px;height:338px;display:grid;grid-template-columns:1fr 1fr;gap:4px}.g button{position:relative;overflow:hidden}.g svg{width:100%;height:100%;transition:scale .4s}.g button:hover svg{scale:1.06}.g .on::after{content:"";position:absolute;inset:0;border:4px solid var(--ink)}
@@ -186,13 +188,13 @@ font-size:15px;
 
 app({
   id: 'claimdesk', n: 'Claim desk', fam: 'AI', is: 'A research window that ties every sentence to its sources',
-  p: ['Lichen: 1b1c19 262822 e9ebe3 abb868 7fa5b5', 'Coral: 1d1b1a 292624 efe9e5 df8a70 8ea9ab', 'Sky: 1a1c1f 25282c e8ebee 7bb0db cda766', 'Light: f4f4ee ffffff 1b1c19 5f6a14 2a5f75'],
+  p: ['Lichen: 2e301b 3f402b e9ebe3 abb868 7fa5b5', 'Coral: 080606 1d1b1a efe9e5 df8a70 8ea9ab', 'Sky: 090b0e 37393d e8ebee 6cb1e8 cda766', 'Light: dfe1e0 ffffff 1b1c19 5f6a14 2a5f75'],
   fd: 'Schibsted Grotesk|400;500;600;700', v: { r: '4px', rb: '6px', bw: '3px', sh: 'none', sp: '4px' },
   css: `
 .h{position:absolute;left:24px;right:20px;top:16px;display:flex;gap:16px;align-items:flex-start}.h h1{font:600 21px/1.2 var(--fd);letter-spacing:-.03em;flex:1}.h .wc{color:var(--mut);margin-top:5px}
 .a{position:absolute;left:24px;top:66px;width:304px}.a p{--c:var(--mut);position:relative;font-size:14px;line-height:1.5;padding:9px 12px 9px 14px;border-radius:var(--r);transition:background .2s}.a p::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:3px;background:repeating-linear-gradient(var(--c) 0 calc(100%/var(--n) - 2px),transparent 0 calc(100%/var(--n)))}.a p:hover{background:var(--sf)}.a .on{background:var(--sf);--c:var(--ac)}.a .w{--c:var(--ac2)}
 .s2{position:absolute;right:0;top:66px;bottom:0;width:246px;padding-right:20px}.s2 h2{color:var(--mut);margin-bottom:8px}.s2 article{background:var(--sf);padding:10px 12px;margin-bottom:4px;border-radius:var(--r)}.s2 b{font-weight:600;display:block}.s2 article p{color:var(--mut);line-height:1.4;font-size:12.5px;margin-top:2px}.s2 mark{background:color-mix(in srgb,var(--ac) 30%,var(--sf));color:var(--ink)}
-.f{position:absolute;left:24px;right:20px;bottom:16px;height:38px;display:flex;gap:8px}.f div{flex:1;border-bottom:1.5px solid var(--mut);display:flex;align-items:center;color:var(--mut)}.f button{padding:0 16px;border-radius:var(--rb);background:var(--ac);color:var(--on);font-weight:600}
+.f{position:absolute;left:24px;right:0;bottom:0;height:52px;display:flex}.f div{flex:1;border-top:1.5px solid var(--ln);display:flex;align-items:center;color:var(--mut)}.f button{padding:0 24px;border-radius:18px 0 0 0;background:var(--ac);color:var(--on);font-weight:600}
 .g{position:absolute;left:328px;top:112px}`,
   html: `
 <header class="h"><h1>Do four-day weeks change how much gets done?</h1>${wc('dia')}</header>

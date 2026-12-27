@@ -3,7 +3,7 @@
 const up = ic('M8 13V3M3.5 7.5L8 3l4.5 4.5', 15, 1.8);
 web({
   id: 'composer', n: 'Composer', fam: 'AI', is: 'A calm greeting over one large message box',
-  p: ['Clay and sky: 262624 30302e f5f3ec d97c5a 7fabd0', 'Moss: 20231f 2b2f29 eff1ea a3b86c 86a8b8', 'Slate: 1f2327 2a2f34 ebeff2 82b1d6 d99a6c', 'Paper: f4f3ef ffffff 23221f b9532f 2f6690'],
+  p: ['Clay and sky: 2e2e2c 3e3e3c f5f3ec d97c5a 7fabd0', 'Moss: 0a0c09 373a36 eff1ea a1ba5a 86a8b8', 'Slate: 050709 191c1f ebeff2 b2d6f3 d99a6c', 'Paper: f4f3ef ffffff 23221f b9532f 2f6690'],
   fd: 'Source Serif 4|400|serif', fb: 'Figtree|400;500;600', v: { r: '20px', rb: '9px', bw: '1px', sh: '0 6px 22px rgb(0 0 0/.16)', sp: '8px' },
   css: `
 .rail{position:absolute;left:0;top:0;bottom:0;width:46px;padding:15px 0;display:flex;flex-direction:column;align-items:center;gap:19px;color:var(--mut);border-right:1px solid var(--ln)}
@@ -34,70 +34,52 @@ h1 svg{color:var(--ac)}
 });
 
 web({
-  id: 'twinpanes', n: 'Twin panes', fam: 'AI', is: 'Two answers share a seam, with the vote bar across it',
-  p: ['Cool: 1a1e22 252b31 e7ecef 7fb7c9 d88a7a', 'Graphite: 1c1d1f 27292c eceae4 d98b5a 6fa3c7', 'Warm: 23211e 2f2c28 f1ece2 c9a14e 9fae7a', 'Light: eceeed ffffff 1c1f20 a8481f 1f5f86'],
-  fd: 'Geologica|400;500;600', v: { r: '12px', rb: '99px', bw: '1px', sh: 'none', sp: '10px' },
+  id: 'tugbar', n: 'Tug bar', fam: 'AI', is: 'Compare two answers and vote by pulling a bar',
+  p: ['Blue and clay: 1c1e22 2b2f36 eceef1 8fb4dd df8d6d', 'Sage and lilac: 323633 414642 eef1ee 9fc7a2 b7a6e0', 'Sand and teal: 0a0a09 1f1e1b f0ede5 dcb778 74bdb8', 'Light: e3e5e6 ffffff 1a1d21 2f64a8 b04c2a'],
+  fd: 'Anek Latin|200;400;500;600', v: { r: '0px', rb: '0px', bw: '1px', sh: 'none', sp: '8px' },
   css: `
-.top{display:flex;align-items:center;gap:18px;padding:14px 22px;font-size:12.5px;color:var(--mut)}.top b{color:var(--ink);font-weight:600;font-size:15px;margin-right:auto}
-h1{font:500 25px/1.15 var(--fd);letter-spacing:-.03em;padding:4px 22px 14px}
-.panes{position:relative;margin:0 22px;display:grid;grid-template-columns:1fr 1fr;height:226px;background:var(--sf);border-radius:var(--r)}
-.panes>div{padding:15px 18px;font-size:12.5px;line-height:1.55}
-.panes>div+div{border-left:1px solid var(--bg)}
-.tag{display:flex;align-items:center;gap:8px;font-weight:600;margin-bottom:8px}
-.tag i{width:22px;height:22px;border-radius:7px;background:var(--ac);color:var(--on);font:600 12px/22px var(--fd);text-align:center}
-.tag.b i{background:var(--ac2);color:var(--on2)}
-.tag span{margin-left:auto;font-weight:400;color:var(--mut)}
-.vote{position:absolute;left:50%;bottom:-18px;translate:-50%;padding:4px!important;display:flex;background:var(--bg);border:1px solid var(--ln)!important;border-radius:var(--rb);white-space:nowrap}
-.vote button{padding:7px 15px;border-radius:var(--rb);font-weight:500;font-size:12.5px;color:var(--mut)}
-.vote button:hover{color:var(--ink)}
-.vote .a{background:var(--ac);color:var(--on)!important}
-.foot{position:absolute;left:22px;bottom:16px;font-size:12px;color:var(--mut)}.foot+.foot{left:auto;right:22px}`,
+.q{position:absolute;left:0;right:0;top:0;height:74px;display:grid;grid-template-columns:110px 1fr 110px;align-items:center;padding:0 26px;font-size:13px}
+.q b{font-weight:600;font-size:16px}.q h1{font:500 24px/1 var(--fd);text-align:center}.q a{text-align:right;color:var(--mb)}.q a:hover{color:var(--ib)}
+.h{position:absolute;top:74px;bottom:74px;width:300px;padding:10px 28px 0;font-size:14.5px;line-height:20px;color:var(--ink)}.h.l{left:0;background:var(--sf)}.h.r{right:0;border-top:1px solid var(--ln);color:var(--ib)}
+.h div{display:flex;justify-content:space-between;align-items:flex-start;color:var(--mut)}.h i{font:200 126px/118px var(--fd);margin-left:-5px;color:var(--ac)}.h.r i{color:var(--ac2)}.h.r div{color:var(--mb)}
+.v{position:absolute;left:0;right:0;bottom:0;height:74px;display:flex;font-weight:600;font-size:17px}.v button{padding:0 28px}.v .y{width:62%;background:var(--ac);color:var(--on)}.v .z{flex:1;background:var(--ac2);color:var(--on2);text-align:right}
+.v .y:hover{background:color-mix(in srgb,var(--ac) 86%,var(--ib))}.v .z:hover{background:color-mix(in srgb,var(--ac2) 86%,var(--ib))}
+.k{position:absolute;left:62%;bottom:-6px;width:30px;height:98px;margin-left:-15px;background:var(--ib);color:var(--bg);border-radius:4px;display:grid;place-items:center;cursor:ew-resize}
+.t{position:absolute;left:300px;bottom:74px;width:1px;height:12px;background:var(--ib)}`,
   html: `
-<nav class="top"><b>Versus</b><a>Compare</a><a>Leaderboard</a><a>About</a></nav>
-<h1>Same question, two models. Pick one.</h1>
-<section class="panes"><div><p class="tag"><i>A</i>Model A<span>1.4 s</span></p>Start with the smallest room. Empty one shelf, wipe it, and only put back what you used this year. Twenty minutes is enough for a first pass.<br><br>Repeat with the next shelf tomorrow. Stop before you are tired.</div><div><p class="tag b"><i>B</i>Model B<span>2.1 s</span></p>Make three piles: keep, give, bin. Do not open old letters until the end, or the afternoon is gone. Finish by taking the bin pile outside.<br><br>Give the second pile a deadline, such as Sunday.</div>
-<div class="vote"><button class="a">A is better</button><button>Tie</button><button>Neither</button><button>B is better</button></div></section>
-<p class="foot">“How do I start decluttering?”</p><p class="foot">Names show after you vote</p>`,
-  do: ['One surface split by a 1px seam. The two halves are never separate cards.', 'The decision bar is a pill centred on the seam and hanging half outside the panel.', 'Each side owns one accent, shown only on its letter tile and its vote.'],
-  no: 'No versus graphic, no score meters, no coloured panel backgrounds.',
+<div class="q"><b>Versus</b><h1>How do I start decluttering?</h1><a>Leaderboard</a></div>
+<section class="h l"><div><i>A</i>1.4 s</div><p>Start with the smallest room. Empty one shelf, wipe it, and only put back what you used this year.</p></section>
+<section class="h r"><div><i>B</i>2.1 s</div><p>Make three piles: keep, give, bin. Finish by taking the bin pile outside before you sit down.</p></section>
+<div class="v"><button class="y">A is better</button><button class="z">B is better</button></div><i class="t"></i><button class="k" aria-label="Pull towards the better answer">${ic('M5 3v10M8 3v10M11 3v10', 16, 1.4)}</button>`,
+  do: ['The vote is one full-width bar. Its handle stands 24px taller than the bar and slides to any point.', 'Each side owns one colour, used for its letter and its half of the bar.', 'Answer letters are 126px at weight 200, everything else stays under 24px.'],
+  no: 'No cards, no radio buttons, no gap between the two halves.',
 });
 
 web({
-  id: 'elbows', n: 'Elbow steps', fam: 'AI', is: 'An agent run drawn as nested steps with elbow lines',
-  p: ['Olive and rust: 1e1f1c 292a26 ecebe2 b7c077 d07a55', 'Sky and sand: 1b1f23 262c32 e9edf0 8ab6d8 d6b27a', 'Rose: 221e20 2e292c f1ebed d892a2 93a9bd', 'Light: f0f0ec ffffff 1f201c 5c6b1c a94a24'],
-  fd: 'Onest|400;500;600', fm: 'Red Hat Mono|400|monospace', v: { r: '6px', rb: '6px', bw: '1.5px', sh: 'none', sp: '8px' },
+  id: 'struckrun', n: 'Struck run', fam: 'AI', is: 'A running job as large lines that cross themselves out',
+  p: ['Amber: 3a3b3a 484a48 f1f1ec e3b066', 'Ice: 0b0d0f 1d2125 e9eef1 a9cbe0', 'Coral: 262324 353133 f2ecec e58f7c', 'Light: f4f4f2 dcdedc 1d1f1d 8a5a10'],
+  fd: 'Zen Kaku Gothic New|300;400;500;700', v: { r: '0px', rb: '0 0 0 14px', bw: '1px', sh: 'none', sp: '10px' },
   css: `
-.l{position:absolute;left:26px;top:22px;bottom:24px;width:208px;display:flex;flex-direction:column}
-.l b{font-weight:600;font-size:15px}
-h1{font:500 31px/1.06 var(--fd);letter-spacing:-.04em;margin:auto 0 12px}
-.l p{color:var(--mut);margin-bottom:18px}
-.l button{align-self:flex-start;background:var(--ink);color:var(--bg);font-weight:600;padding:10px 15px;border-radius:var(--rb)}
-.l button:hover{background:var(--ac);color:var(--on)}
-.run{position:absolute;left:262px;right:0;top:0;bottom:0;background:var(--sf);padding:21px 24px;font-size:12.5px}
-.run h2{display:flex;justify-content:space-between;font-weight:500;padding-bottom:12px;border-bottom:1px solid var(--ln);margin-bottom:12px}
-.run h2 span{color:var(--mut)}
-.st{position:relative;height:31px;display:flex;align-items:center;gap:10px;padding-left:calc(var(--d,0)*24px)}
-.st i{width:11px;height:11px;border:1.5px solid var(--mut);border-radius:3px;flex:none;z-index:1;background:var(--sf)}
-.st.y i{background:var(--ac);border-color:var(--ac)}.st.n i{border-color:var(--ac2);background:linear-gradient(90deg,var(--ac2) 50%,transparent 50%)}
-.st.w{color:var(--mut)}
-.st span{margin-left:auto;font:400 11.5px/1 var(--fm);color:var(--mut)}
-.st[style]::before{content:"";position:absolute;left:calc(var(--d)*24px - 19px);bottom:15px;height:var(--h,31px);width:15px;border:solid var(--ln);border-width:0 0 1.5px 1.5px;border-radius:0 0 0 6px}
-.st:hover{color:var(--ink)}
-code{font:400 11.5px/1 var(--fm);background:var(--bg);padding:4px 6px;border-radius:4px}`,
+.t{position:absolute;left:28px;right:28px;top:20px;display:flex;justify-content:space-between;font-size:13px;color:var(--mb)}.t b{font-weight:700;color:var(--ib)}
+ol{position:absolute;left:0;right:0;top:49px;font:300 24px/36px var(--fd)}li{padding:0 28px;display:flex;justify-content:space-between;align-items:baseline;color:var(--mb)}li small{font:400 13px/1 var(--fd)}
+li.x span{text-decoration:line-through;text-decoration-thickness:1.5px;text-decoration-color:var(--ac)}
+li.n{background:var(--ac);color:var(--on);height:80px;position:relative;font-weight:500;font-size:32px;align-items:flex-start;padding-top:10px;margin:9px 0}
+.g{position:absolute;left:28px;bottom:13px;display:flex;gap:4px}.g i{width:15px;height:7px;background:var(--on);opacity:.25}.g i.d{opacity:1}
+.n button{position:absolute;right:0;top:0;height:52px;padding:0 22px 0 24px;background:var(--bg);color:var(--ib);font:500 14px/1 var(--fd);border-radius:var(--rb)}.n button:hover{color:var(--at)}
+.f{position:absolute;left:28px;right:28px;bottom:20px;font-size:14px;color:var(--mb)}.f a{color:var(--ib);border-bottom:1px solid var(--ac);font-weight:500}.f a:hover{color:var(--at)}`,
   html: `
-<div class="l"><b>Underling</b><h1>Hand it the boring half</h1><p>Give it a chore with ten steps. Watch each one, stop it any time.</p><button>Assign a chore</button></div>
-<section class="run"><h2>Refund late orders<span>3 min 12 s</span></h2>
-<div class="st y"><i></i>Read the request<span>2 s</span></div><div class="st y"><i></i>Find orders over 14 days late<span>41 s</span></div>
-<div class="st y" style="--d:1"><i></i>Search <code>orders</code><span>212 rows</span></div><div class="st y" style="--d:1;--h:46px"><i></i>Drop the ones already refunded<span>18 left</span></div>
-<div class="st n"><i></i>Refund 18 customers<span>7 of 18</span></div><div class="st n" style="--d:1"><i></i>Write to each of them<span>now</span></div>
-<div class="st w" style="--d:2"><i></i>Ask before sending over $100<span>waits</span></div><div class="st w"><i></i>Post a summary in chat<span></span></div></section>`,
-  do: ['Child steps hang from their parent on a 1.5px elbow with a 6px bend.', 'Status is a small square: filled is done, half filled is running, hollow is waiting.', 'Text and panel share the page edge to edge. There is no outer card.'],
-  no: 'No spinners, no tick icons, no coloured text for status.',
+<div class="t"><b>Refund late orders</b><span>Step 4 of 6, three minutes in</span></div>
+<ol><li class="x"><span>Read the request</span><small>2 s</small></li><li class="x"><span>Find orders over 14 days late</span><small>41 s</small></li><li class="x"><span>Drop the ones already refunded</span><small>9 s</small></li>
+<li class="n">Refund 18 customers<div class="g">${rep(18, i => `<i class="${i < 7 ? 'd' : ''}"></i>`)}</div><button>Stop here</button></li>
+<li><span>Ask before anything over $100</span></li><li><span>Post a summary in chat</span></li></ol>
+<p class="f">Underling does the boring half. <a>Hand it a chore</a>, <a>see prices</a> or <a>read a log</a>.</p>`,
+  do: ['Every step is a 24px line at weight 300. Finished ones stay readable with a thin accent strike.', 'The running step becomes a full-width accent band, 80px tall, with one small block per item.', 'Stop is cut out of the band’s top right corner in the page colour.'],
+  no: 'No tick icons, no sidebar, no menu bar: the links sit in the closing sentence.',
 });
 
 web({
   id: 'raisedcol', n: 'Raised column', fam: 'AI', is: 'Comparison table where one column stands proud',
-  p: ['Clay: 201f1d 2e2c29 f2eee5 dc8259', 'Steel: 1b1e21 282d32 e9edef 9db7cc', 'Fern: 1b1f1c 272d29 e9efea 8fbd93', 'Light: eeeeea ffffff 1d1d1b b24a22'],
+  p: ['Clay: 363533 181715 f2eee5 dc8259', 'Steel: 3b3f42 4b4f52 e9edef b2d6f3', 'Fern: 2b2f2c 3b403c e9efea 8fbd93', 'Light: f4f4f2 dcdedc 1d1d1b b24a22'],
   fd: 'Hanken Grotesk|400;500;700', v: { r: '16px', rb: '8px', bw: '1px', sh: '0 10px 26px rgb(0 0 0/.24)', sp: '8px' },
   css: `
 .top{display:flex;gap:20px;padding:15px 28px;font-size:12.5px;color:var(--mut)}.top b{font-weight:700;font-size:15px;color:var(--ink);margin-right:auto}
@@ -125,7 +107,7 @@ ${each([['Small', 'for bulk jobs', ['Sorting', '100 pages', '0.4 s', '$0.60'], '
 
 web({
   id: 'voicering', n: 'Voice ring', fam: 'AI', is: 'Radial bars around a silent centre',
-  p: ['Ember: 1d1b1a 2a2725 f3ece6 dd845f 8f9fb0', 'Ice: 181d21 242b31 e8eef1 8cc0d9 c2a27c', 'Sage: 1a1e1b 262c28 eaf0eb 9cc3a0 b7a27a', 'Light: f1efec ffffff 211d1b b04e2b 4e6379'],
+  p: ['Ember: 0c0501 26180b f3ece6 ee8457 8f9fb0', 'Ice: 2a2e32 3b3f42 e8eef1 8cc0d9 c2a27c', 'Sage: 090c0a 363a37 eaf0eb 92c798 b7a27a', 'Light: dae8f7 ffffff 211d1b b04e2b 4e6379'],
   fd: 'Gantari|400;500;600', v: { r: '50%', rb: '50%', bw: '3px', sh: 'none', sp: '12px' },
   css: `
 .top{display:flex;justify-content:space-between;padding:17px 26px;font-weight:600;font-size:14px}.top span{color:var(--mut);font-weight:400}
@@ -150,34 +132,27 @@ ${svg(250, 250, `<g stroke-width="3" fill="none">${b}</g>`, 'class="ring"')}
 });
 
 web({
-  id: 'footnotes', n: 'Footnotes', fam: 'AI', is: 'A written answer with numbered sources in the margin',
-  p: ['Ink blue: 1d1f22 282b2f ebe9e2 86add0', 'Clay: 232120 2e2b29 f2ede5 dc8b68', 'Lichen: 1d201c 282c26 ecefe6 b0bf7d', 'Light: f6f5f1 ffffff 222120 2a5f8a'],
-  fd: 'Literata|400;500|serif', fb: 'Schibsted Grotesk|400;500;700', v: { r: '5px', rb: '5px', bw: '1px', sh: 'none', sp: '7px' },
+  id: 'sourceslips', n: 'Source slips', fam: 'AI', is: 'An answer with its sources poking up from the bottom edge',
+  p: ['Brass: 34302e f0ede8 211e1c d9ab62', 'Mint: 0c100f e8edeb 18201d 85c4a9', 'Sky: 262b31 e9edf1 1a1f25 93bce4', 'Light: d6d9d8 ffffff 1b1f1e 1f6a55'],
+  fd: 'Besley|400;500;600', fb: 'Assistant|400;600', v: { r: '5px 5px 0 0', rb: '0px', bw: '0px', sh: '0 -6px 18px rgb(0 0 0/.18)', sp: '10px' },
   css: `
-.q{display:flex;align-items:center;gap:14px;height:52px;padding:0 26px;border-bottom:1px solid var(--ln);font-size:13px}.q b{font-weight:700}.q span{margin-left:auto;color:var(--mut)}
-.ans{position:absolute;left:26px;top:74px;width:338px}
-h1{font:500 25px/1.16 var(--fd);letter-spacing:-.02em;margin-bottom:12px}
-.ans p{font:400 14.5px/1.62 var(--fd);margin-bottom:10px}
-sup{font:700 10.5px/15px var(--fb);background:var(--ln);color:var(--at);min-width:15px;height:15px;display:inline-block;text-align:center;border-radius:4px;vertical-align:4px;margin:0 1px}
-.src{position:absolute;left:396px;right:26px;top:78px}
-.src li{position:relative;padding:0 0 15px 26px;font-size:12.5px;line-height:1.35;cursor:pointer}
-.src li b{position:absolute;left:0;top:1px;font-weight:700;color:var(--at)}
-.src li span{display:block;color:var(--mut)}
-.src li:hover{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--ac)}
-.ask{position:absolute;left:0;right:0;bottom:0;height:50px;border-top:1px solid var(--ln);background:var(--bg);display:flex;align-items:center;padding:0 26px;color:var(--mut)}
-.ask button{margin-left:auto;color:var(--at);font-weight:700}`,
+.q{position:absolute;left:0;right:0;top:24px;text-align:center;font-size:14.5px;color:var(--mb)}
+h1{position:absolute;left:62px;right:62px;top:58px;font:400 23.5px/35px var(--fd);text-align:center;color:var(--ib);text-wrap:balance}h1 mark{color:inherit;background:none;border-bottom:2px solid color-mix(in srgb,var(--ib) 34%,transparent);padding-bottom:1px}h1 mark.o{border-color:var(--ac)}
+.a{position:absolute;left:0;right:0;top:222px;text-align:center;font-weight:600;font-size:14px;color:var(--ib)}.a a{border-bottom:1px solid;padding-bottom:1px}.a a:hover{color:var(--ac)}
+.s2{position:absolute;left:28px;right:28px;bottom:0;display:flex;align-items:flex-end;gap:9px}.s2 a{flex:1;background:var(--sf);color:var(--ink);border-radius:var(--r);box-shadow:var(--sh);padding:11px 11px 0;font-size:12.5px;line-height:1.3;height:var(--h);transition:height .18s}
+.s2 a:hover{height:calc(var(--h) + 9px)}.s2 b{display:block;font:500 24px/1 var(--fd);margin-bottom:6px}.s2 .o{background:var(--ac);color:var(--on)}`,
   html: `
-<header class="q"><b>Plainly</b>Why does bread go stale faster in the fridge?<span>5 sources</span></header>
-<article class="ans"><h1>Cold makes starch harden sooner</h1><p>Stale bread is not dry bread. As a loaf cools, its starch slowly turns back into crystals and squeezes out water.<sup>1</sup> That happens quickest just above freezing.<sup>2</sup></p><p>A bread box keeps a loaf soft for about three days. A freezer all but stops the clock.<sup>3</sup><sup>4</sup></p></article>
-<ol class="src">${each([['Starch retrogradation, explained', 'Cereal Chemistry'], ['Why fridges ruin bread', 'Kitchen Notebook'], ['Freezing baked goods', 'Food Standards guide'], ['Six loaves, six days', 'The Crumb Test'], ['On staling', 'Baker’s handbook, ch. 7']], ([a, b], i) => `<li><b>${i + 1}</b>${a}<span>${b}</span></li>`)}</ol>
-<div class="ask">Ask something else<button>Ask</button></div>`,
-  do: ['Answer in a reading serif on the left; sources in a narrow sans column on the right, level with the headline.', 'Citations are 15px square tiles set into the line of text.', 'The question bar and the follow-up bar are full-width rules, not floating boxes.'],
-  no: 'No source logos, no cards, no icons beside the answer.',
+<p class="q">Why does bread go stale faster in the fridge?</p>
+<h1>Cold makes starch harden sooner. As a loaf cools, its starch <mark>turns back into crystals</mark> and squeezes out water, and that <mark class="o">runs quickest just above freezing</mark>.</h1>
+<p class="a"><a>Ask what to do instead</a></p>
+<nav class="s2">${each([[1, 'Starch, explained', 96], [2, 'Why fridges ruin bread', 126], [3, 'Freezing baked goods', 84], [4, 'Six loaves', 76], [5, 'A baker’s handbook', 62]], ([n, t, h], i) => `<a class="${i === 1 ? 'o' : ''}" style="--h:${h}px"><b>${n}</b>${h > 70 ? t : ''}</a>`)}</nav>`,
+  do: ['Sources are paper slips along the bottom edge. The more an answer leans on one, the higher it stands.', 'The slip in use takes the accent, and so does the underline it supports.', 'The answer is the headline: one centred paragraph at 23.5px in a sturdy slab.'],
+  no: 'No numbered chips inside the sentence, no side column, no chat bubbles.',
 });
 
 web({
   id: 'mosaicprompt', n: 'Mosaic', fam: 'AI', is: 'Four results meet at the prompt bar in the middle',
-  p: ['Rose and fog: 1c1a1c 2f2b2f f0ebee cf8a99 8f9bab', 'Clay and slate: 191a1b 2a2c2e efece5 d67f59 7596ad', 'Sage and gold: 1a1c1a 2a2e2a edefe8 90ad87 d4a95a', 'Light: e6e6e3 ffffff 1c1c1a bd5630 4d7085'],
+  p: ['Rose and fog: 0a040c 221725 f0ebee cf8a99 8f9bab', 'Clay and slate: 343537 161718 efece5 ed8456 7596ad', 'Sage and gold: 3d3f3d 4d4f4d edefe8 c0dab7 d4a95a', 'Light: dfe1e0 ffffff 1c1c1a bd5630 4d7085'],
   fd: 'Rethink Sans|400;600;700', v: { r: '0px', rb: '10px', bw: '6px', sh: '0 8px 24px rgb(0 0 0/.35)', sp: '6px' },
   css: `
 .g{position:absolute;inset:0;display:grid;grid-template-columns:1.18fr 1fr;grid-template-rows:1fr 1fr;gap:6px}
@@ -201,25 +176,25 @@ web({
 
 web({
   id: 'tokens', n: 'Token view', fam: 'AI', is: 'Each word is a tile shaded by how sure the model was',
-  p: ['Amber: 1c1c1a 282825 eeece3 d9a84e', 'Blue: 1a1d21 252a30 e8ecf0 7aaedb', 'Clay: 201d1c 2c2826 f1eae5 dc8061', 'Light: f3f3f0 ffffff 1b1b19 9a6a10'],
+  p: ['Amber: 3a2a1c 4c3b2c eeece3 d9a84e', 'Blue: 090b0f 36393d e8ecf0 b0d6f8', 'Clay: 080605 1e1b1a f1eae5 dc8061', 'Light: c9cdce f3f5f5 1b1b19 9a6a10'],
   fd: 'Martian Mono|400;600|monospace', fb: 'Golos Text|400;500', v: { r: '3px', rb: '3px', bw: '1px', sh: '0 6px 18px rgb(0 0 0/.3)', sp: '4px' },
   css: `
 .top{display:flex;gap:20px;padding:16px 26px;font-size:12.5px}.top b{font:600 13px/1.4 var(--fd);margin-right:auto}.top a{color:var(--mut)}
 .out{padding:16px 26px 0;font:400 19px/40px var(--fd);letter-spacing:-.05em}
 .out i{font-style:normal;padding:5px 5px 6px;margin-right:3px;border-radius:var(--r);background:color-mix(in srgb,var(--ac) calc(var(--u)*1%),var(--sf));white-space:nowrap}
-.out i.h{outline:2px solid var(--ac);outline-offset:1px}
+.out i.h{color:var(--on);outline:2px solid var(--ac);outline-offset:1px}
 .pop{position:absolute;left:300px;top:192px;width:236px;background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);box-shadow:var(--sh);padding:11px 13px;font-size:12px}
 .pop div{display:grid;grid-template-columns:78px 1fr 34px;align-items:center;gap:8px;height:22px;font:400 11px/1 var(--fd)}
 .pop s{height:6px;background:var(--ln);display:block;text-decoration:none}.pop s::before{content:"";display:block;height:6px;width:calc(var(--w)*1%);background:var(--ac)}
 .pop p{color:var(--mut);margin-bottom:5px}
 .l{position:absolute;left:26px;bottom:24px;width:246px}
 h1{font:500 22px/1.15 var(--fb);letter-spacing:-.025em;margin-bottom:12px}
-.l button{border:1px solid var(--ink);padding:8px 13px;border-radius:var(--rb);font-weight:500}.l button:hover{background:var(--ink);color:var(--bg)}
+.l button{padding:8px 0;font-weight:500}.l button::before{content:"[";color:var(--at);margin-right:9px;font-weight:700}.l button::after{content:"]";color:var(--at);margin-left:9px;font-weight:700}.l button:hover::before,.l button:hover::after{margin-inline:4px 14px}.l button:hover::after{margin-inline:14px 4px}
 .key{position:absolute;right:26px;bottom:26px;display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mut)}
 .key u{width:78px;height:9px;background:linear-gradient(90deg,var(--sf),var(--ac));display:block}`,
   html: `
 <nav class="top"><b>logprob</b><a>Playground</a><a>Docs</a><a>Pricing</a></nav>
-<p class="out">${each([['The', 4], ['meeting', 8], ['moved', 14], ['to', 3], ['Thursday', 62, 1], ['because', 20], ['the', 2], ['room', 34], ['was', 5], ['double', 44], ['booked.', 6]], ([t, u, h]) => `<i class="${h ? 'h' : ''}" style="--u:${u}">${t}</i> `)}</p>
+<p class="out">${each([['The', 4], ['meeting', 8], ['moved', 14], ['to', 3], ['Thursday', 100, 1], ['because', 20], ['the', 2], ['room', 34], ['was', 5], ['double', 44], ['booked.', 6]], ([t, u, h]) => `<i class="${h ? 'h' : ''}" style="--u:${u}">${t}</i> `)}</p>
 <div class="pop"><p>Other words it considered</p>${each([['Thursday', 38], ['Friday', 31], ['Monday', 18], ['noon', 7]], ([t, w]) => `<div>${t}<s style="--w:${w}"></s>${w}%</div>`)}</div>
 <div class="l"><h1>See where the model was guessing</h1><button>Paste an answer</button></div>
 <div class="key">sure<u></u>unsure</div>`,
@@ -229,7 +204,7 @@ h1{font:500 22px/1.15 var(--fb);letter-spacing:-.025em;margin-bottom:12px}
 
 web({
   id: 'constellation', n: 'Linked circles', fam: 'AI', is: 'A knowledge map made of sized circles and thin links',
-  p: ['Teal: 1a1e1f 262c2d e8edec 74b5ae d69a63', 'Clay: 211f1e 2d2a28 f1ece6 d98662 8aa6bb', 'Straw: 1e1e1a 2a2a24 eeecdf d1b765 8fa886', 'Light: eff1f0 ffffff 1a2021 1c6f69 a35a1e'],
+  p: ['Teal: 00080b 062024 e8edec 74b5ae d69a63', 'Clay: 403e3d 504e4d f1ece6 d98662 8aa6bb', 'Straw: 363631 171714 eeecdf d6b64d 8fa886', 'Light: ffffff ebecec 1a2021 1c6f69 a35a1e'],
   fd: 'Albert Sans|400;500;600', v: { r: '50%', rb: '8px', bw: '1.5px', sh: 'none', sp: '8px' },
   css: `
 svg.m{position:absolute;inset:0}
@@ -238,8 +213,8 @@ svg.m{position:absolute;inset:0}
 .top{position:absolute;left:26px;top:18px;font-weight:600;font-size:15px}
 h1{position:absolute;left:26px;top:56px;width:216px;font:600 30px/1.05 var(--fd);letter-spacing:-.035em}
 .p{position:absolute;left:26px;top:160px;width:180px;color:var(--mut)}
-.bar{position:absolute;left:26px;bottom:24px;display:flex;background:var(--sf);border-radius:10px;padding:4px}
-.bar a{padding:8px 14px;border-radius:7px;font-weight:500;color:var(--mut);font-size:12.5px}.bar a:hover{color:var(--ink)}.bar a.on{background:var(--ac);color:var(--on)}`,
+.bar{position:absolute;left:26px;bottom:24px;display:flex}
+.bar a{position:relative;padding-top:22px;min-width:64px;font-weight:500;color:var(--mb);font-size:13px}.bar a::before{content:"";position:absolute;left:0;top:2px;width:11px;height:11px;border-radius:50%;border:1.5px solid var(--mb)}.bar a:not(:last-child)::after{content:"";position:absolute;left:17px;right:3px;top:8px;height:1.5px;background:var(--ln)}.bar a:hover{color:var(--ib)}.bar a.on{color:var(--ib)}.bar a.on::before{background:var(--ac);border-color:var(--ac)}`,
   html: (() => { const N = { a: [402, 196, 62, 'ac'], b: [292, 270, 34, 'sf'], c: [504, 108, 40, 'sf'], d: [530, 258, 46, 'sf'], e: [320, 92, 30, 'sf'], f: [420, 340, 30, 'ac2'], g: [430, 52, 20, 'sf'], h: [248, 206, 15, 'sf'] }, L = { a: 'Kitchen', b: 'Tiles', c: 'Budget', d: 'Builders', e: 'Colours', f: 'Snags', g: '', h: '' }, E = ['ab', 'ac', 'ad', 'ae', 'af', 'cg', 'eg', 'bh', 'df', 'cd']; return `
 <svg class="m" width="600" height="390" viewBox="0 0 600 390"><g stroke="var(--ln)" stroke-width="1.5">${each(E, ([p, q]) => `<path d="M${N[p][0]} ${N[p][1]}L${N[q][0]} ${N[q][1]}"/>`)}</g>
 ${each(Object.entries(N), ([k, [x, y, r, c]]) => `<g><circle cx="${x}" cy="${y}" r="${r}" fill="var(--${c})" stroke="var(--bg)" stroke-width="5"/><text x="${x}" y="${y + 4}" style="${c === 'ac' ? 'fill:var(--on);font-size:15px;font-weight:600' : c === 'ac2' ? 'fill:var(--on2)' : ''}">${L[k]}</text></g>`)}</svg>

@@ -50,3 +50,11 @@ Use the role variables (`--bg`, `--sf`, `--ink`, `--mut`, `--ln`, `--ac`, `--ac2
 ```bash
 node tools/check.mjs web-ai --shot sheet.png
 ```
+
+To see which samples look most alike, start a local server on port 4173 and run:
+
+```bash
+node tools/alike.mjs --kind web --top 20
+```
+
+It compares shrunken pictures, so two sparse dark screens can score close. Look at the pairs it lists before you redesign one.

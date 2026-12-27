@@ -1,26 +1,24 @@
 /* Desktop apps: for developers */
 {
 app({
-  id: 'quietcode', n: 'Quiet code', fam: 'Developer', is: 'A code editor where files are tabs down the side and nothing else shows',
-  p: ['Sage: 1b1d1b 222522 e6e9e4 8fb58a d1a262', 'Coal: 1c1c1d 242425 e8e8e9 e0885f 8fa9c4', 'Night: 191b20 21242a e4e7ed 82a5df c99c6c', 'Light: f0f1ee ffffff 1b1d1b 38702f 8a5a0c'],
-  fd: 'Geologica|400;500;600', fm: 'JetBrains Mono|400;500|monospace', v: { r: '10px', rb: '6px', bw: '2px', sh: 'none', sp: '4px' },
+  id: 'foldslats', n: 'Fold slats', fam: 'Code', is: 'Code editor that curls away everything but one function',
+  p: ['Wheat: 3b3b39 282826 efeee8 e0c07e 9db8a4', 'Ocean: 070a0c 1b2328 e6eef1 7fc0d2 d6a579', 'Heather: 27242c 38343f efebf3 b9a3dc 9dbd9f', 'Light: c9cdce f6f7f7 1b1d1e 76500a 2a6272'],
+  fd: 'Red Hat Mono|400;500;600', v: { r: '6px', rb: '4px', bw: '1px', sh: '0 10px 30px rgb(0 0 0/.24)', sp: '2px' },
   css: `
-.f{position:absolute;left:0;top:0;bottom:0;width:140px;padding:16px 0 0 16px}.f .wc{color:var(--mut);margin-bottom:22px}.f a{display:block;line-height:30px;color:var(--mut);padding-left:11px;border-radius:var(--r) 0 0 var(--r);transition:color .15s}.f a:hover{color:var(--ink)}.f a.on{background:var(--sf);color:var(--ink);position:relative}.f a.on::before,.f a.on::after{content:"";position:absolute;right:0;width:10px;height:10px;background:radial-gradient(circle at 0 0,transparent 10px,var(--sf) 10.5px)}.f a.on::before{top:-10px}.f a.on::after{bottom:-10px;transform:scaleY(-1)}.f p{margin:16px 0 2px 11px;color:var(--mut);font-size:12px}
-.e{position:absolute;left:140px;right:0;top:0;bottom:0;background:var(--sf);font:400 13px/21px var(--fm);padding-top:42px}.e p{white-space:pre;padding-left:20px;position:relative}.e p::before{content:"";position:absolute;left:calc(20px + var(--i,0)*15.6px);top:0;bottom:0;border-left:1px solid var(--ln);display:none}
-.e b{font-weight:400;color:var(--at)}.e i{font-style:normal;color:color-mix(in srgb,var(--ac2) 85%,var(--ink))}.e s{text-decoration:none;color:var(--mut)}.e .on{background:color-mix(in srgb,var(--ln) 45%,transparent)}.e .on::after{content:"";display:inline-block;width:2px;height:16px;background:var(--ac);vertical-align:-3px}
-.c{position:absolute;left:160px;top:14px;color:var(--mut)}.c b{color:var(--ink);font-weight:500}
-.m{position:absolute;right:16px;top:44px;opacity:.8}.g{position:absolute;right:16px;bottom:14px;color:var(--mut)}`,
+.x{position:absolute;background:color-mix(in srgb,var(--sf) var(--m),var(--bg));color:var(--ink);left:calc(var(--g)*1px);right:calc(var(--g)*1px);top:calc(var(--y)*1px);height:calc(var(--h)*1px);display:flex;align-items:center;gap:12px;padding:0 16px;font-size:var(--f);border-radius:4px;cursor:pointer}.x span{margin-left:auto;color:var(--mut)}.x em{font-style:normal;color:var(--mut)}.x u{width:7px;height:7px;background:var(--ac2);flex:none}.x:hover{background:color-mix(in srgb,var(--sf) 88%,var(--ib))}
+.o{position:absolute;left:10px;right:10px;top:97px;height:196px;background:var(--sf);color:var(--ink);border-radius:var(--r);box-shadow:var(--sh)}
+.o header{display:flex;align-items:center;padding:11px 16px 9px;font-weight:600;font-size:14.5px;gap:10px}.o header em{font-style:normal;font-weight:400;color:var(--mut)}.o header .wc{margin-left:auto;color:var(--mut)}
+pre{font:400 13.5px/21px var(--fd)}pre span{display:block;padding:0 16px}pre .n{background:color-mix(in srgb,var(--ac) 16%,transparent);box-shadow:inset 0 -1px 0 var(--ac)}pre i{font-style:normal;color:var(--at)}pre u{text-decoration:none;color:color-mix(in srgb,var(--ac2) 88%,var(--ink))}pre em{font-style:normal;color:var(--mut)}`,
   html: `
-<nav class="f">${wc('bars')}<a>server.py</a><a class="on">queue.py</a><a>mail.py</a><p>Tests</p><a>test_queue.py</a><a>test_mail.py</a></nav>
-<section class="e">${each([['<b>from</b> time <b>import</b> sleep'], [' '], ['<b>class</b> Queue:'], ['    <b>def</b> __init__(self, limit=<i>100</i>):'], ['        self.jobs = []'], ['        self.limit = limit'], [' '], ['    <b>def</b> add(self, job):'], ['        <s># refuse work we can’t finish</s>'], ['        <b>if</b> len(self.jobs) >= self.limit:', 1], ['            <b>raise</b> Full(<i>"Queue is full"</i>)'], ['        self.jobs.append(job)'], [' '], ['    <b>def</b> next(self):'], ['        <b>return</b> self.jobs.pop(<i>0</i>)']], ([l, o]) => `<p class="${o ? 'on' : ''}">${l}</p>`)}</section>
-<p class="c">Queue / <b>add</b></p>${svg(52, 150, `${rep(28, i => { const r = rnd(i + 5)() * 20 + (i * 13) % 22; return i % 7 === 6 ? '' : `<path d="M${(i * 5) % 14} ${i * 5 + 2}h${12 + r}" stroke="var(--${i % 5 === 2 ? 'ac' : i % 6 === 4 ? 'ac2' : 'mut'})" stroke-width="2" opacity="${i > 5 && i < 20 ? .9 : .35}"/>`; })}`, 'class="m"')}<p class="g">Saved</p>`,
-  do: ['The open file is a tab that flows into the page with inverted 10px corners.', 'Keywords use the accent, values the second accent, and names stay in the text colour.', 'The only chrome is a two-part path at the top and one word at the bottom.'],
-  no: 'No activity bar of icons, no status bar, no rainbow brackets.',
+${each([[46, 11, 22, '10.5px', 55, 'load', '(path)', '4 lines'], [31, 35, 27, '12px', 72, 'open', '(self)', '9 lines', 1], [18, 64, 31, '13px', 88, '__init__', '(self, limit=100)', '3 lines'], [18, 295, 31, '13px', 88, 'next', '(self)', '2 lines'], [31, 328, 27, '12px', 72, 'retry', '(self, job, times)', '14 lines', 1], [46, 357, 22, '10.5px', 55, 'close', '(self)', '5 lines']], ([g, y, h, f, m, n, a, l, c]) => `<a class="x" style="--g:${g};--y:${y};--h:${h};--f:${f};--m:${m}%">${c ? '<u></u>' : ''}<b style="font-weight:500">${n}<em>${a}</em></b><span>${l}</span></a>`)}
+<section class="o"><header>add<em>(self, job)</em>${wc('thin')}</header><pre><span><em># refuse work we can’t finish</em></span><span><i>if</i> len(self.jobs) >= self.limit:</span><span class="n">    <i>raise</i> Full(<u>"Queue is full"</u>)</span><span>self.jobs.append(job)</span><span>self.log(<u>"added"</u>, job.id)</span><span><i>return</i> len(self.jobs)</span></pre></section>`,
+  do: ['One function is open. The others shrink and narrow above and below it, as if printed on a drum.', 'Folded slats still show name, inputs and length.', 'A small square in the second accent marks the slats that call the open function.'],
+  no: 'No file tree, no tabs, no minimap, no line numbers.',
 });
 
 app({
   id: 'splitterm', n: 'Split terminal', fam: 'Developer', is: 'Three panes with labels set into their borders',
-  p: ['Green: 181b19 181b19 dfe5e0 86bd8e d2a65f', 'Copper: 1a1918 1a1918 e6e1d9 d48c5c 86a99b', 'Ice: 181a1d 181a1d e0e5ea 88b5da c99d74', 'Light: fbfaf7 fbfaf7 1a1918 9c4a17 2a6350'],
+  p: ['Green: 050706 1a1d1b dfe5e0 7ac186 d2a65f', 'Copper: 363534 181716 e6e1d9 e38c50 86a99b', 'Ice: 3c3f42 4c4f52 e0e5ea b3d6f3 c99d74', 'Light: c9cdce f3f5f5 1a1918 9c4a17 2a6350'],
   fd: 'Fira Code|400;500|monospace', fm: 'Fira Code|400;500|monospace', v: { r: '6px', rb: '4px', bw: '1px', sh: 'none', sp: '10px' },
   css: `
 font:400 12.5px/20px var(--fm);
@@ -38,13 +36,13 @@ b{font-weight:400;color:var(--at)}i{font-style:normal;color:color-mix(in srgb,va
 
 app({
   id: 'gitrails', n: 'Git rails', fam: 'Developer', is: 'Commit history as thick coloured rails beside a plain list',
-  p: ['Rail blue: 1b1c1f 25272b e8eaed 7aa9e0 d99a5b', 'Moss: 1b1d1a 262925 e8ebe5 93b56f c587a0', 'Clay: 1c1b1a 282624 ece8e2 d98058 7fa8b0', 'Light: ffffff f1f2f4 1b1c1f 235fa8 95500f'],
+  p: ['Rail blue: 343539 16171a e8eaed 7aa9e0 d99a5b', 'Moss: 0a0c09 383a37 e8ebe5 c1dba8 c587a0', 'Clay: 070606 1c1b1a ece8e2 d98058 7fa8b0', 'Light: ffffff ebecec 1b1c1f 235fa8 95500f'],
   fd: 'Host Grotesk|400;500;600', fm: 'DM Mono|400|monospace', v: { r: '6px', rb: '6px', bw: '4px', sh: 'none', sp: '6px' },
   css: `
-.h{position:absolute;left:18px;right:18px;top:0;height:46px;display:flex;align-items:center;gap:8px}.h b{font-weight:600;font-size:15px;letter-spacing:-.02em;margin-right:8px}.h a{padding:4px 10px;border-radius:var(--rb);color:var(--mut)}.h a.on{background:var(--sf);color:var(--ink)}.h .wc{margin-left:auto;color:var(--mut)}
+.h{position:absolute;left:18px;right:18px;top:0;height:46px;display:flex;align-items:center;gap:8px}.h b{font-weight:600;font-size:15px;letter-spacing:-.02em;margin-right:8px}.h a{padding:0 8px;line-height:46px;color:var(--mut)}.h a:hover{color:var(--ink)}.h a.on{color:var(--ink);box-shadow:inset 0 4px var(--ac)}.h .wc{margin-left:auto;color:var(--mut)}
 svg.g{position:absolute;left:0;top:46px}
 .l{position:absolute;left:0;right:0;top:46px}.l p{height:34px;display:flex;align-items:center;padding:0 18px 0 104px;gap:10px;white-space:nowrap}.l p span{margin-left:auto;color:var(--mut)}.l p code{font:400 12px/1 var(--fm);color:var(--mut);width:52px}.l p em{font-style:normal;font-size:12px;font-weight:500;padding:1px 8px;border-radius:4px;background:var(--ac);color:var(--on)}.l p em.b{background:var(--ac2);color:var(--on2)}.l p:hover,.l p.on{background:var(--sf)}
-.d{position:absolute;left:0;right:0;bottom:0;height:72px;background:var(--sf);display:flex;align-items:center;gap:10px;padding:0 18px}.d div{flex:1}.d b{font-weight:600;display:block}.d span{color:var(--mut)}.d button{padding:8px 13px;border-radius:var(--rb);background:var(--bg);font-weight:500}.d button:last-child{background:var(--ac);color:var(--on)}`,
+.d{position:absolute;left:0;right:0;bottom:0;height:72px;background:var(--sf);display:flex;align-items:center;gap:10px;padding:0 18px}.d div{flex:1}.d b{font-weight:600;display:block}.d span{color:var(--mut)}.d button{position:relative;padding:6px 0 6px 21px;margin-left:12px;font-weight:600}.d button::before{content:"";position:absolute;left:0;top:50%;box-sizing:border-box;width:14px;height:14px;margin-top:-7px;border-radius:50%;border:4px solid var(--ac2)}.d button:last-child::before{border-color:var(--ac)}.d button:hover::before{border-width:7px}`,
   html: `
 <header class="h"><b>ferry</b><a class="on">History</a><a>Changes 3</a><a>Stash</a>${wc('sq')}</header>
 <section class="l">${each([['Merge queue limits', 'main', '', 'b81f0', 'today'], ['Say why a job was refused', 'limits', 'b', '4c0a2', 'today', 1], ['Add a limit to the queue', '', '', '91de7', 'yesterday'], ['Fix clock drift on wake', '', '', 'a3370', 'yesterday'], ['Start queue limits', '', '', '07bb4', 'Mon'], ['Docs: how retries work', 'docs', 'c', 'ee512', 'Mon'], ['Release 4.1', '', '', '5f9c8', '12 Dec'], ['Retry with a pause', '', '', '1d24e', '11 Dec']], ([m, t, c, h, d, o]) => `<p class="${o ? 'on' : ''}">${t ? `<em class="${c === 'b' ? 'b' : ''}" ${c === 'c' ? 'style="background:var(--ln);color:var(--ink)"' : ''}>${t}</em>` : ''}${m}<span>${d}</span><code>${h}</code></p>`)}</section>
@@ -56,12 +54,12 @@ ${svg(100, 272, `<g fill="none" stroke-width="4"><path d="M28 17V272" stroke="va
 
 app({
   id: 'rowlens', n: 'Row lens', fam: 'Developer', is: 'A database browser where the chosen row opens as a lens in the table',
-  p: ['Teal: 1a1d1e 242829 e6eaeb 67b2b8 d2a35d', 'Clay: 1c1b1a 282624 ebe8e3 d6845d 86a6b4', 'Plum: 1c1a1d 28262a eceaee b58bbd 9fb173', 'Light: ffffff f0f3f3 1a1d1e 1b666c 88560d'],
+  p: ['Teal: 183238 284349 e6eaeb 67b2b8 d2a35d', 'Clay: 3f3e3d 4f4e4d ebe8e3 d6845d 86a6b4', 'Plum: 373438 181619 eceaee c38ece 9fb173', 'Light: f4f4f2 dcdedc 1a1d1e 1b666c 88560d'],
   fd: 'Public Sans|400;500;600', fm: 'Azeret Mono|400;500|monospace', v: { r: '0px', rb: '5px', bw: '1px', sh: '0 10px 30px rgb(0 0 0/.35)', sp: '7px' },
   css: `
 .t{position:absolute;left:0;right:0;top:0;height:42px;display:flex;align-items:center;padding:0 16px;gap:18px;color:var(--mut)}.t b{color:var(--ink);font-weight:600}.t .wc{margin-left:auto}.t a.on{color:var(--ink);box-shadow:0 2px var(--ac);line-height:26px}
 table{position:absolute;left:0;top:42px;width:600px;font:400 12px/1 var(--fm);table-layout:fixed}th{font:500 12.5px/1 var(--fd);color:var(--mut);height:28px;background:var(--sf);padding-left:14px}td{height:29px;padding-left:14px;border-bottom:1px solid var(--ln);border-right:1px solid var(--ln);white-space:nowrap;overflow:hidden}td:first-child{color:var(--mut)}tr.d td{opacity:.75}tr:hover td{background:var(--sf)}td s{text-decoration:none;color:var(--mut)}
-.k{position:absolute;left:34px;right:34px;top:126px;height:150px;background:var(--sf);box-shadow:var(--sh),0 0 0 2px var(--ac);display:grid;grid-template-columns:1fr 1fr 1fr;padding:14px 18px;gap:10px 18px;z-index:2}.k label{font-size:12.5px;color:var(--mut);line-height:1.3}.k label span{display:block;font:400 13.5px/1.4 var(--fm);color:var(--ink)}.k label.ed span{border-bottom:1.5px solid var(--ac);width:fit-content}.k div{grid-column:1/-1;display:flex;gap:8px;align-items:center;color:var(--mut)}.k button{padding:7px 13px;border-radius:var(--rb);background:var(--bg);color:var(--ink);font-weight:600}.k .y{background:var(--ac);color:var(--on);margin-left:auto}
+.k{position:absolute;left:34px;right:34px;top:126px;height:150px;background:var(--sf);box-shadow:var(--sh),0 0 0 2px var(--ac);display:grid;grid-template-columns:1fr 1fr 1fr;padding:14px 18px;gap:10px 18px;z-index:2}.k label{font-size:12.5px;color:var(--mut);line-height:1.3}.k label span{display:block;font:400 13.5px/1.4 var(--fm);color:var(--ink)}.k label.ed span{border-bottom:1.5px solid var(--ac);width:fit-content}.k div{grid-column:1/-1;display:flex;align-items:center;color:var(--mut)}.k div{margin:0 -18px -14px 0;align-self:end}.k button{height:40px;padding:0 18px;background:var(--bg);color:var(--ink);font-weight:600}.k button:hover{color:var(--at)}.k .y:hover{color:var(--on)}.k .y{background:var(--ac);color:var(--on);margin-left:auto}
 .f{position:absolute;left:0;right:0;bottom:0;height:40px;background:var(--bg);border-top:1px solid var(--ln);display:flex;align-items:center;padding:0 16px;font:400 12.5px/1 var(--fm);gap:12px}.f u{text-decoration:none;color:var(--at)}.f span{margin-left:auto;font-family:var(--fd);color:var(--mut)}`,
   html: `
 <header class="t"><b>shop</b><a class="on">orders</a><a>people</a><a>items</a><a>refunds</a>${wc('thin')}</header>
@@ -74,7 +72,7 @@ table{position:absolute;left:0;top:42px;width:600px;font:400 12px/1 var(--fm);ta
 
 app({
   id: 'sendbar', n: 'Send bar', fam: 'Developer', is: 'An API client built round one long request bar',
-  p: ['Blue: 1a1c20 24272d e7eaef 7ea6e6 cda35c', 'Tangerine: 1c1b1b 272625 ebe8e6 e58c56 85b09a', 'Grass: 1a1d1a 252926 e7ebe7 82bb7c d79a60', 'Light: f3f2f1 ffffff 1c1b1b b04f14 23664a'],
+  p: ['Blue: 090b0f 37393e e7eaef 7ea6e6 cda35c', 'Tangerine: 070606 1c1b1b ebe8e6 ec8849 85b09a', 'Grass: 333633 151815 e7ebe7 b5deb0 d79a60', 'Light: d8ece1 ffffff 1c1b1b b04f14 23664a'],
   fd: 'Funnel Sans|400;500;600', fm: 'Red Hat Mono|400;500|monospace', v: { r: '12px', rb: '9px', bw: '0px', sh: 'none', sp: '10px' },
   css: `
 .w{position:absolute;right:18px;top:15px;color:var(--mut)}.n{position:absolute;left:20px;top:12px;font-weight:500;font-size:14px}.n span{color:var(--mut);font-weight:400}
@@ -93,7 +91,7 @@ app({
 
 app({
   id: 'stepframe', n: 'Step frame', fam: 'Developer', is: 'A debugger with calls as nested frames you’re standing inside',
-  p: ['Lavender: 1b1b20 27272d ebebf0 a7a0de cba364', 'Amber: 1c1b18 282723 ebe9e1 dba74c 80a5c2', 'Red clay: 1d1b1a 292624 eee8e5 da7b62 8ab09b', 'Light: f1f0eb ffffff 1c1b18 865a05 2a5d80'],
+  p: ['Lavender: 0a040c 221725 ebebf0 cfcbf9 cba364', 'Amber: 363532 181714 ebe9e1 f1cb8e 80a5c2', 'Red clay: 403e3d 504e4d eee8e5 da7b62 8ab09b', 'Light: dfe1e0 ffffff 1c1b18 865a05 2a5d80'],
   fd: 'Gantari|400;500;600', fm: 'Source Code Pro|400;500|monospace', v: { r: '8px', rb: '50%', bw: '1.5px', sh: 'none', sp: '12px' },
   css: `
 .w{position:absolute;right:16px;top:12px;color:var(--mut);z-index:3}
@@ -113,27 +111,27 @@ app({
 
 app({
   id: 'threeway', n: 'Three way', fam: 'Developer', is: 'A merge tool where pieces flow into the middle from both sides',
-  p: ['Blue and clay: 1b1c1e 252729 e8e9eb 7ea9da d98a5e', 'Green and rose: 1b1d1b 262826 e8eae8 86b886 cf8595', 'Teal and gold: 1a1d1d 252829 e7eaea 6bb3ae d0a457', 'Light: f0f1f2 ffffff 1b1c1e 255f9c a5491a'],
+  p: ['Blue and clay: 3d3e41 4d4e51 e8e9eb 7ea9da d98a5e', 'Green and rose: 343634 161816 e8eae8 86b886 cf8595', 'Teal and gold: 050707 191c1c e7eaea 52b8b2 d0a457', 'Light: c9cdce f3f5f5 1b1c1e 255f9c a5491a'],
   fd: 'Reddit Sans|400;500;600', fm: 'Reddit Mono|400;500|monospace', v: { r: '4px', rb: '6px', bw: '1px', sh: 'none', sp: '0px' },
   css: `
 .h div{position:absolute;top:15px}.h b{font-weight:600;font-size:14px;display:block;line-height:1.25}.h span{color:var(--mut);font-size:12.5px}.h .wc{position:absolute;right:16px;top:16px;color:var(--mut)}
 .c{position:absolute;top:64px;bottom:50px;background:var(--sf);font:400 12px/20px var(--fm);padding-top:10px}.c p{white-space:pre;padding:0 10px}.c .a{background:color-mix(in srgb,var(--ac) 30%,var(--sf))}.c .b{background:color-mix(in srgb,var(--ac2) 30%,var(--sf))}.c s{text-decoration:none;color:var(--mut)}
 svg{position:absolute;top:64px}
-.f{position:absolute;left:0;right:0;bottom:0;height:50px;display:flex;align-items:center;padding:0 16px;gap:8px;color:var(--mut)}.f button{padding:8px 14px;border-radius:var(--rb);background:var(--sf);color:var(--ink);font-weight:500}.f p+button{margin-left:auto}.f button:last-child{background:var(--ac);color:var(--on)}`,
+.f{position:absolute;left:0;right:0;bottom:0;height:50px;color:var(--mut)}.f p{position:absolute;left:438px;top:16px}.f button{position:absolute;left:0;top:0;height:50px;width:172px;padding-left:12px;text-align:left;color:var(--ink);font-weight:500}.f button:hover{color:var(--at)}.f button:last-child{left:204px;width:192px;background:var(--ac);color:var(--on);font-weight:600}.f button:last-child:hover{height:54px;top:-4px}`,
   html: (() => { const L = (x, w, rows) => `<div class="c" style="left:${x}px;width:${w}px">${rows.map(([t, c]) => `<p class="${c || ''}">${t}</p>`).join('')}</div>`; return `
 <header class="h"><div style="left:12px"><b>Yours</b><span>dark-mode</span></div><div style="left:214px"><b>Result</b><span>theme.css</span></div><div style="left:438px"><b>Theirs</b><span>main</span></div>${wc('x')}</header>
 ${L(0, 172, [[':root {'], ['  --ink: #111;'], ['  --gap: 8px;', 'a'], ['  --dim: #777;', 'a'], ['}'], [' '], ['body {'], ['  margin: 0;'], ['  color: inherit;'], ['}']])}
 ${L(204, 192, [[':root {'], ['  --ink: #111;'], ['  --gap: 8px;', 'a'], ['  --dim: #777;', 'a'], ['  --page: 640px;', 'b'], ['}'], [' '], ['body {'], ['  margin: 0;'], ['  color: var(--ink);', 'b'], ['}']])}
 ${L(428, 172, [[':root {'], ['  --ink: #111;'], ['  --page: 640px;', 'b'], ['}'], [' '], ['body {'], ['  margin: 0;'], ['  color: var(--ink);', 'b'], ['}']])}
 <svg style="left:172px" width="32" height="276"><path d="M0 50h32v40H0z" fill="var(--ac)" opacity=".3"/></svg><svg style="left:396px" width="32" height="276"><g fill="var(--ac2)" opacity=".3"><path d="M32 50C16 50 16 90 0 90v20c16 0 16-40 32-40z"/><path d="M32 150c-16 0-16 40-32 40v20c16 0 16-40 32-40z"/></g></svg>
-<footer class="f"><p>Both sides kept, 0 clashes left</p><button>Take all mine</button><button>Finish merge</button></footer>`; })(),
-  do: ['Changed lines are joined to where they land with curved bands between columns.', 'Left is always the first accent, right the second. The result shows both.', 'The middle column is slightly wider and has no outline.'],
+<footer class="f"><p>Both sides kept</p><button>Take all mine</button><button>Finish merge</button></footer>`; })(),
+  do: ['Changed lines are joined to where they land with curved bands between columns.', 'Left is always the first accent, right the second. The result shows both.', 'The middle column ends in the button that finishes the merge.'],
   no: 'No conflict markers in the text, no four toolbars.',
 });
 
 app({
   id: 'portlist', n: 'Port list', fam: 'Developer', is: 'Local services listed by their port number, set large',
-  p: ['Mint: 1a1d1c 232826 e6ebe9 79c2a1 d8985f', 'Gold: 1c1b18 272520 ebe8df d8ac55 8aa9b9', 'Blue: 1a1c1f 24272b e7eaed 80b0e0 d4926a', 'Light: f2f5f3 ffffff 1a1d1c 1f6b4c 98500f'],
+  p: ['Mint: 050706 191c1b e6ebe9 66c69d d8985f', 'Gold: 3f3e3b 4f4e4b ebe8df dfaa38 8aa9b9', 'Blue: 333539 15171a e7eaed b2d5f9 d4926a', 'Light: ffffff ebecec 1a1d1c 1f6b4c 98500f'],
   fd: 'Familjen Grotesk|400;500;600;700', v: { r: '0px', rb: '99px', bw: '1px', sh: 'none', sp: '0px' },
   css: `
 .h{position:absolute;left:22px;right:22px;top:0;height:48px;display:flex;align-items:center}.h span{color:var(--mut)}.h .wc{margin-left:auto;color:var(--mut)}
@@ -149,7 +147,7 @@ ${each([['3000', 'Site', 'Started 2 h ago', [3, 5, 4, 8, 6, 9, 5, 7, 6, 8, 12, 7
 
 app({
   id: 'matchmark', n: 'Match mark', fam: 'Developer', is: 'A pattern tester that brackets each group under the text',
-  p: ['Apricot: 1b1b1a 262524 ebe9e6 e0986a 7eaecb', 'Leaf: 1a1c1a 252825 e8ebe7 94bf7c d28d9e', 'Violet: 1b1a1e 26252b eae9ee ab98dc 7fb9a6', 'Light: f5f4f2 ffffff 1b1b1a a4501b 21608a'],
+  p: ['Apricot: 3a2a1c 4c3b2c ebe9e6 e0986a 7eaecb', 'Leaf: 060706 1a1c1a e8ebe7 bddcac d28d9e', 'Violet: 0b0a0e 39383d eae9ee ab98dc 7fb9a6', 'Light: f4f4f2 dcdedc 1b1b1a a4501b 21608a'],
   fd: 'Rubik|400;500;600', fm: 'Spline Sans Mono|400;500|monospace', v: { r: '6px', rb: '6px', bw: '2px', sh: 'none', sp: '8px' },
   css: `
 .w{position:absolute;right:20px;top:16px;color:var(--mut)}
@@ -157,7 +155,7 @@ app({
 .e{position:absolute;left:24px;top:62px;color:var(--mut);font-size:14px}.e b{font-weight:500;color:var(--ink)}
 .t{position:absolute;left:0;right:0;top:104px;height:196px;background:var(--sf);padding:16px 24px;font:400 15px/44px var(--fm)}.t p{white-space:pre;height:44px}
 .t i{font-style:normal;position:relative;display:inline-block;line-height:24px;color:var(--c)}.t i::after{content:"";position:absolute;left:0;right:0;top:24px;border:2px solid var(--k);border-top:0;height:6px}.t i::before{content:attr(data-g);position:absolute;left:0;right:0;top:35px;font:500 11.5px/1 var(--fd);text-align:center}.t .a{--k:var(--ac);--c:var(--at)}.t .b{--k:var(--ac2);--c:color-mix(in srgb,var(--ac2) 90%,var(--ink))}.t s{text-decoration:none;color:var(--mut)}
-.r{position:absolute;left:24px;right:24px;bottom:20px;display:flex;align-items:flex-end;justify-content:space-between}.r p{color:var(--mut);line-height:1.4}.r p b{color:var(--ink);font-weight:500;font-family:var(--fm);font-size:15px}.r button{background:var(--ac);color:var(--on);font-weight:500;padding:9px 16px;border-radius:var(--rb)}`,
+.r{position:absolute;left:24px;right:24px;bottom:20px;display:flex;align-items:flex-end;justify-content:space-between}.r p{color:var(--mut);line-height:1.4}.r p b{color:var(--ink);font-weight:500;font-family:var(--fm);font-size:15px}.r button{border:2px solid var(--ac);border-top:0;font-weight:500;font-size:15px;padding:0 12px 9px}.r button:hover{background:var(--ac);color:var(--on)}`,
   html: `
 <div class="w">${wc('corner')}</div><h1 class="p"><b>(\\w+)</b><s>@</s><u>(\\w+\\.\\w+)</u></h1><p class="e">Any word, an at sign, then <b>a word with one dot in it</b></p>
 <section class="t"><p>Send it to <i class="a" data-g="1">dana</i>@<i class="b" data-g="2">mail.com</i> before noon,</p><p>copy <i class="a" data-g="1">hiro</i>@<i class="b" data-g="2">keel.dev</i> and <i class="a" data-g="1">accounts</i>@<i class="b" data-g="2">keel.dev</i>.</p><p><s>Not me@localhost, that one has no dot.</s></p><p><s>Paste more text to test</s></p></section>
@@ -168,7 +166,7 @@ app({
 
 app({
   id: 'flamestack', n: 'Flame stack', fam: 'Developer', is: 'A profiler where time is width and calls hang downward',
-  p: ['Ember: 1c1a19 272423 ece7e3 dc8052 c9a56a', 'Deep blue: 191b1f 24272d e6e9ee 7195d6 74b1ae', 'Olive: 1b1c18 262722 e9eae1 aab257 c98a5a', 'Light: f6f3f0 ffffff 1c1a19 b14a1a 7d5a14'],
+  p: ['Ember: 2f2d2c 403e3d ece7e3 ed8550 c9a56a', 'Deep blue: 33353a 15171b e6e9ee 7195d6 74b1ae', 'Olive: 3e3f3a 4e4f4a e9eae1 aab33f c98a5a', 'Light: f0e5d3 ffffff 1c1a19 b14a1a 7d5a14'],
   fd: 'Barlow|400;500;600', v: { r: '2px', rb: '5px', bw: '0px', sh: 'none', sp: '2px' },
   css: `
 font-size:14px;
@@ -185,7 +183,7 @@ font-size:14px;
 
 app({
   id: 'bytegrid', n: 'Byte grid', fam: 'Developer', is: 'A hex viewer that labels regions of a file with outlines',
-  p: ['Cyan grey: 1a1c1d 232627 e5e9ea 74b6c4 d6a05c', 'Moss: 1a1c18 242720 e6e9df a2b767 c78d6a', 'Rose: 1d1a1b 282425 eee7e8 d8899a 8bafb0', 'Light: fafbfb eef1f1 1a1c1d 1a6373 8c540c'],
+  p: ['Cyan grey: 00080b 062024 e5e9ea 5cb9cc d6a05c', 'Moss: 0a0c08 383a36 e6e9df a0b955 c78d6a', 'Rose: 302d2e 413d3e eee7e8 fbbeca 8bafb0', 'Light: dfe1e0 ffffff 1a1c1d 1a6373 8c540c'],
   fd: 'IBM Plex Sans Condensed|400;500;600', fm: 'IBM Plex Mono|400;500|monospace', v: { r: '4px', rb: '4px', bw: '1.5px', sh: 'none', sp: '0px' },
   css: `
 .h{position:absolute;left:20px;right:20px;top:14px;display:flex;gap:12px;font-size:14px}.h b{font-weight:600}.h span{color:var(--mut)}.h .wc{margin-left:auto;color:var(--mut)}
@@ -205,25 +203,29 @@ ${svg(480, 216, '<g fill="none" stroke-width="1.5"><rect x="45" y="1" width="206
 });
 
 app({
-  id: 'jsonfold', n: 'Fold tree', fam: 'Developer', is: 'A JSON viewer with nested blocks that fold like paper',
-  p: ['Wheat: 1b1b19 262623 ebe9e2 d4ac62 87abc0', 'Rose: 1c1b1c 272527 ece9eb cd8a9f 97b184', 'Aqua: 1a1d1e 252829 e7ebec 71b7bd d59b64', 'Light: f2f1ec ffffff 1b1b19 83590a 285d79'],
-  fd: 'Wix Madefor Text|400;500;600', fm: 'Martian Mono|300;400|monospace', v: { r: '6px', rb: '5px', bw: '0px', sh: 'none', sp: '4px' },
+  id: 'nesttables', n: 'Nested tables', fam: 'Code', is: 'Data file shown as tables inside tables',
+  p: ['Straw: 1d1e1c 2c2d2a eeeee7 dcc07c 8fb6c9', 'Coral: 3a3d3f 4a4e51 f0f2f3 f0a58d a9cbb0', 'Lilac: 0b0b0e 1f1f25 ecebf1 b6a8ea d8b27a', 'Light: ffffff eceeed 1b1d1b 7a5106 28607a'],
+  fd: 'DM Mono|400;500', v: { r: '0px', rb: '0px', bw: '1px', sh: 'none', sp: '0px' },
   css: `
-.h{position:absolute;left:18px;right:18px;top:0;height:46px;display:flex;align-items:center;gap:5px;color:var(--mut)}.h a{padding:3px 8px;border-radius:var(--rb)}.h a:hover{background:var(--sf);color:var(--ink)}.h a:last-of-type{color:var(--ink);font-weight:500}.h .wc{margin-left:auto}
-.b{border-radius:var(--r);padding:5px 6px 6px 12px;background:var(--sf);margin-top:4px}.b .b{background:var(--bg)}.b .b .b{background:var(--sf)}
-.w{position:absolute;left:18px;right:18px;top:42px;font:400 11.5px/22px var(--fm);letter-spacing:-.03em}.w p{display:flex;gap:10px}.w p span{color:var(--mut);width:88px;white-space:nowrap}.w p b{font-weight:400;color:var(--at)}.w p i{font-style:normal;color:color-mix(in srgb,var(--ac2) 90%,var(--ink))}.w p.t{color:var(--ink);cursor:pointer}.w p.t::before{content:"";width:8px;height:6px;background:var(--mut);clip-path:polygon(0 0,100% 0,50% 100%);margin:9px 0 0}.w p.t.c::before{rotate:-90deg}.w p em{font-style:normal;color:var(--mut);margin-left:auto;padding-right:6px;font-family:var(--fb);font-size:12.5px;letter-spacing:0}
-.f{position:absolute;left:18px;right:18px;bottom:14px;display:flex;align-items:center;color:var(--mut)}.f b{font:400 12px/1 var(--fm);color:var(--ink);letter-spacing:-.04em}.f button{margin-left:auto;padding:7px 12px;border-radius:var(--rb);background:var(--ac);color:var(--on);font-weight:600}`,
+.h{height:40px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:13px}.h span{color:var(--mb)}.h .wc{color:var(--mb)}
+.g{display:grid;grid-template-columns:auto 1fr;border-top:1px solid var(--ln);font-size:13px;line-height:26px}.g>*{border-bottom:1px solid var(--ln)}.g .g>*:nth-last-child(-n+2){border-bottom:0}.g .g{border-top:0}
+.k{padding:0 14px;width:92px;background:color-mix(in srgb,var(--sf) 90%,var(--ib));color:var(--ink);border-right:1px solid var(--ln)}.g .g .k{background:var(--sf);width:88px}.g .g .g .k{background:color-mix(in srgb,var(--sf) 46%,var(--bg));width:80px}.v{padding:0 14px}.n{color:var(--ac)}.b{color:var(--ac2)}.z{color:var(--mb)}.v:hover{background:var(--sf)}
+.o{background:var(--ac)!important;color:var(--on)}.w{padding:0}
+table{width:100%;font-size:13px;line-height:25px}th{font-weight:400;background:var(--sf);color:var(--mut);padding:0 14px;border-right:1px solid var(--ln);border-bottom:1px solid var(--ln)}td{padding:0 14px;border-right:1px solid var(--ln)}th:last-child,td:last-child{border-right:0;text-align:right}tr+tr+tr td{border-top:1px solid var(--ln)}
+.f{position:absolute;left:0;right:0;bottom:0;height:37px;display:flex;align-items:center;padding-left:16px;font-size:13px}.f span{color:var(--mb)}.f button{margin-left:auto;height:37px;padding:0 18px;border-left:1px solid var(--ln);font-weight:500;color:var(--at)}.f button:hover{background:var(--ac);color:var(--on)}`,
   html: `
-<header class="h"><a>order.json</a>/<a>customer</a>/<a>address</a>${wc('ring')}</header>
-<section class="w"><div class="b"><p><span>id</span><i>4118</i></p><p><span>placed</span><b>"2026-12-26T08:31:00Z"</b></p><p class="t">customer<em>4 fields</em></p><div class="b"><p><span>name</span><b>"Kemi Balogun"</b></p><p><span>member</span><i>true</i></p><p class="t">address<em>3 fields</em></p><div class="b"><p><span>street</span><b>"14 Harbour Row"</b></p><p><span>city</span><b>"Bristol"</b></p></div></div><p class="t c">items<em>3 things</em></p><p class="t c">payment<em>5 fields</em></p></div></section>
-<footer class="f"><b>customer.address.city</b><button>Copy path</button></footer>`,
-  do: ['Depth is shown by alternating two greys, 12px in at a time. No braces, no guide lines.', 'Folded parts say what is inside them in words.', 'The path to the chosen value is always ready to copy.'],
-  no: 'No line numbers, no syntax rainbow, no plus and minus boxes.',
+<header class="h"><div>order-4118.json <span>1.2 KB</span></div>${wc('dia')}</header>
+<div class="g"><b class="k">id</b><div class="v n">4118</div><b class="k">placed</b><div class="v">26 Dec 2026, 08:31</div>
+<b class="k">customer</b><div class="w"><div class="g"><b class="k">name</b><div class="v">Kemi Balogun</div><b class="k">member</b><div class="v b">yes</div><b class="k">address</b><div class="w"><div class="g"><b class="k">street</b><div class="v">14 Harbour Row</div><b class="k">city</b><div class="v o">Bristol</div></div></div></div></div>
+<b class="k">items</b><div class="w"><table><tr><th>code</th><th>what</th><th>how many</th><th>each</th></tr>${each([['LM-2', 'Desk lamp', 1, '52.00'], ['BK-9', 'Notebook, plain', 3, '4.50'], ['PN-1', 'Pen', 2, '6.25']], r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td class="n">${r[2]}</td><td class="n">${r[3]}</td></tr>`)}</table></div><b class="k">note</b><div class="v z">empty</div></div>
+<footer class="f"><span>customer.address.</span>city<button>Copy this path</button></footer>`,
+  do: ['A group inside a group is a table inside a cell. Lists of like things get real column heads.', 'Name cells get darker the deeper they sit, so depth reads without indents.', 'The picked cell fills with the accent, and the foot spells out where it is.'],
+  no: 'No curly brackets, no fold arrows, no tree lines.',
 });
 
 app({
   id: 'testgrid', n: 'Test grid', fam: 'Developer', is: 'Every test as one square, with the failure pulled out',
-  p: ['Lime grey: 1b1c1a 262725 e9eae6 9dbb6a dd7f66', 'Teal and clay: 1a1d1d 252829 e7eaea 69b0a3 da845c', 'Blue and gold: 1a1c1f 24272b e7e9ec 78a3d8 dda94e', 'Light: f2f2ef ffffff 1b1c1a 4d6e14 b03b20'],
+  p: ['Lime grey: 353634 171816 e9eae6 9abd59 dd7f66', 'Teal and clay: 3c3f3f 4c4f4f e7eaea aaddd3 da845c', 'Blue and gold: 2c2e31 3c3f42 e7e9ec 78a3d8 dda94e', 'Light: c9cdce f3f5f5 1b1c1a 4d6e14 b03b20'],
   fd: 'Urbanist|400;500;600;700', fm: 'Fragment Mono|400|monospace', v: { r: '3px', rb: '8px', bw: '0px', sh: 'none', sp: '3px' },
   css: `
 .l{position:absolute;left:22px;top:20px;bottom:20px;width:250px}.l h1{font:600 34px/1 var(--fd);letter-spacing:-.04em}.l h1+p{color:var(--mut);font-size:14px;margin:5px 0 18px}

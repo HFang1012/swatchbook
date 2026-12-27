@@ -2,7 +2,7 @@
 {
 web({
   id: 'lengthlist', n: 'Length list', fam: 'Reading', is: 'A blog index where longer reads get bigger titles',
-  p: ['Fog: 1b1d20 282b2f e9ebee 8fb1d0', 'Clay: 1e1d1b 2b2927 eeeae2 d98a63', 'Hay: 1d1d18 2a2a24 edecdf cdb562', 'Light: faf9f6 efeeea 1e1d1b a8461b'],
+  p: ['Fog: 2c2e31 3c3f42 e9ebee 8fb1d0', 'Clay: 0c0b09 3a3937 eeeae2 e88858', 'Hay: 070704 1c1c18 edecdf e2d197', 'Light: f4f4f2 dcdedc 1e1d1b a8461b'],
   fd: 'Spectral|300;400;500|serif', fb: 'Nunito Sans|400;600;700', v: { r: '0px', rb: '99px', bw: '1px', sh: 'none', sp: '9px' },
   css: `
 .top{position:absolute;left:30px;right:30px;top:20px;display:flex;gap:18px;font-size:13px;color:var(--mut)}.top b{font-weight:700;color:var(--ink);font-size:15px;margin-right:auto}
@@ -19,7 +19,7 @@ web({
 
 web({
   id: 'sidenotes', n: 'Side notes', fam: 'Reading', is: 'An essay with notes tied to the line by a thin rule',
-  p: ['Lamp: 211f1c 2d2a26 eae4d8 d1a055', 'Slate: 1e2124 2a2e32 e4e7ea 8db3cf', 'Moss: 1e211d 2a2e28 e5e9e1 a5bb82', 'Paper: fbfaf7 f0eee8 26231f 8d5614'],
+  p: ['Lamp: 3a2a1c 4c3b2c eae4d8 d1a055', 'Slate: 3b3f42 4b4f52 e4e7ea b1d7f2', 'Moss: 333632 151815 e5e9e1 a5bb82', 'Paper: fbfaf7 f0eee8 26231f 8d5614'],
   fd: 'Crimson Pro|400;500;600|serif', fb: 'Crimson Pro|400;500;600|serif', v: { r: '0px', rb: '0px', bw: '1px', sh: 'none', sp: '8px' },
   css: `
 font-size:17px;
@@ -41,27 +41,28 @@ h1{font:500 36px/1 var(--fd);letter-spacing:-.03em;margin-bottom:6px;white-space
 });
 
 web({
-  id: 'waveshow', n: 'Wave show', fam: 'Reading', is: 'A podcast page built on one full-width waveform',
-  p: ['Lagoon: 191d1e 262c2d e7eded 6fb7bd', 'Persimmon: 1c1b1b 2a2828 eeebe8 df8259', 'Heather: 1d1b20 2a272e edeaf0 b09cd0', 'Light: f0efec ffffff 1c1b1b ad4519'],
-  fd: 'Syne|500;600;700', fb: 'Overpass|400;500;600', v: { r: '99px', rb: '50%', bw: '4px', sh: 'none', sp: '3px' },
+  id: 'centrewave', n: 'Centre wave', fam: 'Reading', is: 'Podcast page with the sound running down the middle',
+  p: ['Coral: 141315 262428 f0edf0 ec8f7a', 'Mist: 3b3f42 4a4f53 eff2f3 a4cfd6', 'Citron: 0a0b08 20221b eef0e6 ccd07a', 'Light: f4f4f2 dcdedc 1b1a1d b23f28'],
+  fd: 'Syne|500;600;700', fb: 'Cabin|400;500;600', v: { r: '99px', rb: '99px', bw: '0px', sh: 'none', sp: '8px' },
   css: `
-.t{position:absolute;left:30px;right:30px;top:24px;display:flex;justify-content:space-between;font-size:14px;color:var(--mut)}.t b{font:700 16px/1 var(--fd);color:var(--ink)}
-h1{position:absolute;left:30px;top:66px;font:600 41px/1 var(--fd);letter-spacing:-.045em;width:430px}
-.w{position:absolute;left:0;right:0;top:172px;height:112px;display:flex;align-items:center;gap:3px;padding:0 30px}.w i{flex:1;height:calc(var(--h)*1px);background:var(--ln);border-radius:var(--r);transition:height .2s}.w i.p{background:var(--ac)}.w i:hover{background:var(--ink)}
-.c{position:absolute;left:30px;right:30px;top:292px;display:grid;grid-template-columns:3fr 5fr 4fr 6fr;gap:3px;font-size:13px;color:var(--mut)}.c span{border-top:2px solid var(--ln);padding-top:6px}.c .on{border-color:var(--ac);color:var(--ink);font-weight:600}
-.b{position:absolute;left:30px;right:30px;bottom:18px;display:flex;align-items:center;gap:12px;font-size:14px}.b button{width:34px;height:34px;border-radius:50%;background:var(--ac);color:var(--on);display:grid;place-items:center}.b button:hover{scale:1.08}.b span:last-child{margin-left:auto;color:var(--mut)}`,
-  html: (() => { const r = rnd(21); return `
-<header class="t"><b>Room Tone</b><span>Episode 48</span></header><h1>The man who records empty rooms</h1>
-<div class="w">${rep(90, i => { const e = Math.abs(Math.sin(i * .11) * Math.cos(i * .043 + .4)); return `<i class="${i < 31 ? 'p' : ''}" style="--h:${(8 + e * 92 * (.45 + r() * .55)).toFixed()}"></i>`; })}</div>
-<nav class="c"><span>Hello</span><span class="on">A church at 4 am</span><span>Fridges hum in B</span><span>Your letters</span></nav>
-<footer class="b"><button><svg width="12" height="14" viewBox="0 0 12 14"><path d="M1 1l10 6-10 6z" fill="currentColor"/></svg></button><span>14:20 of 41:07</span><span>Normal speed</span></footer>`; })(),
-  do: ['Ninety rounded bars span the page. Played bars are accent, the rest are the line colour.', 'Chapters sit under the wave as segments whose widths match their length.', 'The page has no player bar. The wave is the player.'],
-  no: 'No cover art square, no row of store badges.',
+svg.w{position:absolute;left:220px;top:0}.w path{stroke:color-mix(in srgb,var(--ib) 26%,var(--bg));stroke-width:2.6}.w path+path{stroke:var(--ac)}
+p,h1{position:absolute}.a{right:392px;text-align:right}.z{left:392px}h1{top:24px;width:190px;font:700 25px/1.08 var(--fd);letter-spacing:-.03em}.e{top:27px;font-size:14px;color:var(--mb)}.e b{display:block;color:var(--ib);font-weight:600}
+.t{width:178px;font-size:15px;line-height:21px;color:var(--mb)}.t.n{color:var(--ib);font-size:17px;line-height:23px;font-weight:500}
+button{position:absolute;left:272px;top:178px;width:56px;height:56px;border-radius:50%;background:var(--ib);color:var(--bg);display:grid;place-items:center;box-shadow:0 0 0 9px var(--bg)}button:hover{background:var(--ac);color:var(--on)}
+.m{position:absolute;left:28px;bottom:22px;font-size:13.5px;color:var(--mb)}.m+.m{left:auto;right:28px}`,
+  html: `
+${svg(160, 390, (() => { const r = rnd(29), f = (a, b) => { let d = ''; for (let y = a; y < b; y += 6) { if (y > 166 && y < 246) { r(); continue; } const w = 8 + (Math.abs(Math.sin(y / 27)) * .7 + r() * .5) * 56; d += `M${(80 - w).toFixed(1)} ${y}h${(w * 2).toFixed(1)}`; } return d; }; return `<path d="${f(207, 392)}"/><path d="${f(3, 206)}"/>`; })(), 'class="w"')}
+<h1 class="a">The man who records empty rooms</h1><p class="z e"><b>Room Tone</b>Episode 48</p>
+<p class="z t" style="top:88px">I went at four in the morning. A church still hums when nobody is in it.</p>
+<p class="a t n" style="top:183px">What does it<br>sound like?</p><p class="z t" style="top:226px">Like a held breath, and then a radiator.</p><p class="a t" style="top:282px">And people buy that?</p><p class="z t" style="top:304px">Film crews do. Silence always comes from somewhere.</p>
+<button aria-label="Pause">${ic('M5.5 3v10M10.5 3v10', 20, 3)}</button><p class="m">14:20 of 41:07</p>`,
+  do: ['The waveform is vertical and centred. Time runs down the page.', 'One voice sits left of it, set right-aligned. The other sits right, set left-aligned.', 'Pause is a 56px disc on the wave itself, exactly where the sound is now.'],
+  no: 'No player bar, no cover picture, no list of platforms.',
 });
 
 web({
   id: 'quotecut', n: 'Cut quote', fam: 'Reading', is: 'An interview page led by quote marks as solid shapes',
-  p: ['Brick: 1d1b1a 2b2826 f0ebe4 cf6f4f', 'Petrol: 181c1e 252b2e e7ecee 5f9fb0', 'Pear: 1c1d18 292b23 edeee2 b9bf5d', 'Light: efece6 ffffff 1d1b1a b0401f'],
+  p: ['Brick: 0e0404 291516 f0ebe4 f0815d', 'Petrol: 323638 14181a e7ecee 58b3ca', 'Pear: 3e3f3a 4e4f4a edeee2 d2d794', 'Light: c9cdce f3f5f5 1d1b1a b0401f'],
   fd: 'Gloock|400|serif', fb: 'Work Sans|400;500;600', v: { r: '0px', rb: '0px', bw: '1px', sh: 'none', sp: '14px' },
   css: `
 .q{position:absolute;left:0;top:0;width:214px;height:390px;background:var(--ac)}.q svg{position:absolute;left:30px;top:40px;color:var(--bg)}
@@ -80,7 +81,7 @@ h1{position:absolute;left:246px;right:28px;top:38px;font:400 35px/1.09 var(--fd)
 
 web({
   id: 'spinesweb', n: 'Book spines', fam: 'Reading', is: 'A library shelf with titles set along the spines',
-  p: ['Sea shelf: 191c1e 272c2f e8ecee 7da9bf c4a066', 'Shelf: 1b1a19 2a2826 ece7dd c9825a 7c94a0', 'Moss shelf: 1b1c19 292b26 eaebe2 93a874 c08163', 'Light: e5e2dc ffffff 1b1a19 a94c22 3f5f70'],
+  p: ['Sea shelf: 3c3f41 4b4f51 e8ecee 7da9bf c4a066', 'Shelf: 363534 181716 ece7dd fac3a6 7c94a0', 'Moss shelf: 060705 1b1c19 eaebe2 93a874 c08163', 'Light: ffffff ebecec 1b1a19 a94c22 3f5f70'],
   fd: 'Faustina|400;500;600|serif', fb: 'Cabin|400;500;600', v: { r: '2px', rb: '6px', bw: '1px', sh: 'none', sp: '3px' },
   css: `
 .sh{position:absolute;left:0;right:0;top:86px;height:228px;display:flex;align-items:flex-end;gap:3px;padding:0 28px;border-bottom:7px solid var(--sf)}
@@ -100,7 +101,7 @@ web({
 
 web({
   id: 'onefield', n: 'One field', fam: 'Reading', is: 'A newsletter page where the email field is the headline',
-  p: ['Butter: 1d1c18 2b2a24 efeddf d8b356', 'Coral: 1f1c1c 2c2828 f0eaea e08775', 'Teal: 191d1d 262b2b e7eded 76b6b0', 'Light: f7f6f1 ffffff 1c1b17 7d5b06'],
+  p: ['Butter: 2e301b 3f402b efeddf deb138', 'Coral: 413d3d 514d4d f0eaea e08775', 'Teal: 323636 141818 e7eded 5fbab3', 'Light: f4f4f2 dcdedc 1c1b17 7d5b06'],
   fd: 'Bitter|300;400;500|serif', fb: 'Bitter|300;400;500|serif', v: { r: '0px', rb: '0px', bw: '3px', sh: 'none', sp: '14px' },
   css: `
 .t{position:absolute;left:34px;right:34px;top:24px;display:flex;justify-content:space-between;color:var(--mut);font-size:14px}.t b{font-weight:500;color:var(--ink)}
@@ -120,7 +121,7 @@ web({
 
 web({
   id: 'bridgetext', n: 'Bridged text', fam: 'Reading', is: 'Two languages side by side with the matching lines joined',
-  p: ['Blue: 1b1d20 292c30 e9ebee 86aede', 'Rust: 1f1c1a 2d2926 eee8e2 d98d68', 'Sage: 1c1e1b 292c28 eaece8 9dbb8c', 'Light: ffffff eef0f3 1b1d20 2561a0'],
+  p: ['Blue: 333539 15171a e9ebee 86aede', 'Rust: 080605 1e1b19 eee8e2 e68a5c', 'Sage: 0a0c09 383a37 eaece8 c2dab5', 'Light: dae8f8 ffffff 1b1d20 2561a0'],
   fd: 'Noto Serif|400;500|serif', fb: 'Noto Sans|400;500;600', v: { r: '6px', rb: '6px', bw: '1px', sh: 'none', sp: '10px' },
   css: `
 .t{height:50px;display:grid;grid-template-columns:1fr 1fr;align-items:center;font-weight:600;padding:0 28px;border-bottom:1px solid var(--ln)}.t span{display:flex;gap:9px;align-items:center}.t span+span{padding-left:32px}.t a{margin-left:auto;font-weight:400;color:var(--mut)}
@@ -139,7 +140,7 @@ svg.j{position:absolute;left:261px;top:0}
 
 web({
   id: 'chapterbars', n: 'Chapter bars', fam: 'Reading', is: 'A lesson video with chapters as a skyline of attention',
-  p: ['Amber: 1a1a1a 282827 ecebe7 d99f4f', 'Sky: 191c1f 262a2e e8ebee 7eb0da', 'Fuchsia grey: 1d1a1c 2a272a eeeaec c886a6', 'Light: ececea ffffff 1a1a1a 8a5408'],
+  p: ['Amber: 353535 171717 ecebe7 d99f4f', 'Sky: 2b2e31 3b3f42 e8ebee b2d6f5', 'Fuchsia grey: 413d3f 514d4f eeeaec c886a6', 'Light: dfe1e0 ffffff 1a1a1a 8a5408'],
   fd: 'Sen|400;500;600;700', v: { r: '8px', rb: '50%', bw: '0px', sh: 'none', sp: '2px' },
   css: `
 .v{position:absolute;left:0;top:0;right:0;height:290px;background:var(--sf);overflow:hidden}

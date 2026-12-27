@@ -2,7 +2,7 @@
 {
 web({
   id: 'brackets', n: 'Bracket threads', fam: 'Community', is: 'A discussion where replies hang inside nested brackets',
-  p: ['Blue: 1b1d20 26292d e8eaed 82abda c9a56b', 'Clay: 1c1b1a 282624 ebe7e0 d68c64 86a3b5', 'Green: 1b1d1b 262926 e8ebe6 93b685 cc8c74', 'Light: f7f7f5 ffffff 1c1b1a a5481f 33607a'],
+  p: ['Blue: 3c3f42 4c4f52 e8eaed 82abda c9a56b', 'Clay: 363534 181716 ebe7e0 d68c64 86a3b5', 'Green: 060706 1a1c1a e8ebe6 8cb97a cc8c74', 'Light: c9cdce f3f5f5 1c1b1a a5481f 33607a'],
   fd: 'Radio Canada Big|400;500;600;700', v: { r: '10px', rb: '6px', bw: '2px', sh: 'none', sp: '14px' },
   css: `
 .h{position:absolute;left:28px;right:28px;top:20px}h1{font:600 24px/1.15 var(--fd);letter-spacing:-.04em}.h p{color:var(--mut);margin-top:4px}
@@ -12,7 +12,7 @@ web({
 .c .c{padding-bottom:0;margin-top:11px}.c .c::before{bottom:0}
 .n{display:flex;gap:9px;font-size:12.5px;color:var(--mut)}.n b{color:var(--ink);font-weight:600}.n span:last-child{margin-left:auto}
 .c>p{font-size:14px;line-height:1.45}
-.r{position:absolute;left:0;right:0;bottom:0;height:52px;background:var(--sf);display:flex;align-items:center;padding:0 28px;gap:12px;color:var(--mut)}.r button{margin-left:auto;background:var(--ink);color:var(--sf);font-weight:600;padding:7px 15px;border-radius:var(--rb)}.r button:hover{background:var(--ac);color:var(--on)}`,
+.r{position:absolute;left:0;right:0;bottom:0;height:52px;background:var(--sf);display:flex;align-items:center;padding:0 28px;gap:12px;color:var(--mut)}.r button{margin-left:auto;border:2px solid var(--ac);border-right:0;border-radius:10px 0 0 10px;color:var(--ink);font-weight:600;padding:6px 4px 6px 14px}.r button:hover{color:var(--at);padding-left:20px}`,
   html: `
 <header class="h"><h1>Is a standing desk worth it?</h1><p>Asked by Priya in Home office, 31 replies</p></header>
 <section class="t"><div class="c b"><p class="n"><b>Oskar</b>2 h<span>48 agree</span></p><p>Worth it if you change position often. Mine moves four times a day and my back stopped complaining.</p>
@@ -25,12 +25,12 @@ web({
 
 web({
   id: 'roomsgrid', n: 'Rooms by hour', fam: 'Community', is: 'An event programme where talks span rooms and hours',
-  p: ['Gold: 1b1a18 292724 eeeae1 d6a659 80939c', 'Blue: 191c20 252a30 e8ecf0 74a7dc a99a7c', 'Coral: 1d1a1a 2a2626 f0eae9 de8270 8899a0', 'Light: f0eee9 ffffff 1b1a18 895a0a 3d5661'],
+  p: ['Gold: 070605 1d1c1a eeeae1 dda33f 80939c', 'Blue: 3c3f43 4c4f53 e8ecf0 69a9eb a99a7c', 'Coral: 383434 191616 f0eae9 fdc0b4 8899a0', 'Light: ffffff ebecec 1b1a18 895a0a 3d5661'],
   fd: 'Encode Sans Semi Condensed|500;600;700', fb: 'Encode Sans|400;500;600', v: { r: '0px', rb: '0px', bw: '2px', sh: 'none', sp: '2px' },
   css: `
 .g{position:absolute;inset:0;display:grid;grid-template-columns:104px repeat(3,1fr);grid-template-rows:88px 28px repeat(4,1fr);gap:2px}
 .g>*{padding:10px 13px}
-.h{grid-column:1/-1;display:flex;align-items:flex-end;gap:16px;padding:0 20px 12px 16px!important}h1{font:700 48px/.85 var(--fd);letter-spacing:-.04em}.h p{color:var(--mb);line-height:1.35}.h button{margin-left:auto;background:var(--ac);color:var(--on);font-weight:600;padding:9px 16px}.h button:hover{filter:brightness(1.1)}
+.h{grid-column:1/-1;display:flex;align-items:flex-end;gap:16px;padding:0 20px 12px 16px!important}h1{font:700 48px/.85 var(--fd);letter-spacing:-.04em}.h p{color:var(--mb);line-height:1.35;white-space:nowrap}.h button{margin-left:auto;background:var(--ac);color:var(--on);font-weight:600;padding:10px 19px;white-space:nowrap;-webkit-mask:radial-gradient(circle at 0 50%,transparent 7px,#000 7.5px) 0 0/51% 100% no-repeat,radial-gradient(circle at 100% 50%,transparent 7px,#000 7.5px) 100% 0/51% 100% no-repeat;mask:radial-gradient(circle at 0 50%,transparent 7px,#000 7.5px) 0 0/51% 100% no-repeat,radial-gradient(circle at 100% 50%,transparent 7px,#000 7.5px) 100% 0/51% 100% no-repeat}.h button:hover{background:var(--ib);color:var(--bg)}
 .r{font-weight:600;font-size:12.5px;padding:5px 13px!important;color:var(--mb)}
 .t{font:600 19px/1 var(--fd);padding-left:16px!important}
 .k{background:var(--sf);color:var(--ink);font-weight:600;font-size:14px;line-height:1.25;transition:background .2s;cursor:pointer}.k span{display:block;font-weight:400;font-size:12.5px;color:var(--mut);margin-top:2px}.k:hover{background:var(--ln)}
@@ -57,7 +57,7 @@ web({
   };
   web({
     id: 'shapefaces', n: 'Shape faces', fam: 'Community', is: 'A people directory with portraits built from circles and squares',
-    p: ['Terracotta and teal: 1c1b1b 292828 ebe7e1 d1845f 74a09f', 'Mustard and blue: 1b1c1e 282a2d e9eaec d0a653 7d9fc6', 'Rose and moss: 1c1b1c 2a282a ede9ea cb8593 91a877', 'Light: f1f0ec ffffff 1c1b1b b34f26 2c6a68'],
+    p: ['Terracotta and teal: 352839 46394a ebe7e1 d1845f 74a09f', 'Mustard and blue: 060608 1b1c1e e9eaec ebcd94 7d9fc6', 'Rose and moss: 0c0b0c 3a393a ede9ea cb8593 91a877', 'Light: f4f4f2 dcdedc 1c1b1b b34f26 2c6a68'],
     fd: 'Parkinsans|400;500;600;700', v: { r: '16px', rb: '99px', bw: '0px', sh: 'none', sp: '8px' },
     css: `
 .g{position:absolute;left:26px;right:26px;top:94px;bottom:22px;display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(2,1fr);gap:8px}
@@ -75,7 +75,7 @@ web({
 
 web({
   id: 'payrange', n: 'Pay ranges', fam: 'Community', is: 'Job rows with salary drawn on one shared scale',
-  p: ['Jade: 1a1d1c 262a28 e8ebe9 73b394', 'Amber: 1d1c19 2a2825 edeae2 d3a34f', 'Blue: 1b1d20 27292e e9eaee 85a8dd', 'Light: ffffff f1f2f1 1a1c1b 1f6b4a'],
+  p: ['Jade: 010905 0d2017 e8ebe9 73b394', 'Amber: 363532 181714 edeae2 d3a34f', 'Blue: 3c3f42 4c4f52 e9eaee 7ca8ea', 'Light: d8ece0 ffffff 1a1c1b 1f6b4a'],
   fd: 'SUSE|400;500;600;700', v: { r: '99px', rb: '8px', bw: '6px', sh: 'none', sp: '12px' },
   css: `
 .t{position:absolute;left:28px;right:28px;top:22px;display:flex;align-items:flex-end;justify-content:space-between}h1{font:600 34px/.95 var(--fd);letter-spacing:-.045em}.t p{color:var(--mut);font-size:14px}
@@ -96,7 +96,7 @@ web({
 
 web({
   id: 'pollfill', n: 'Poll fill', fam: 'Community', is: 'Answers as full-width bands you can read from across a room',
-  p: ['Mint: 1a1d1c 252b28 e8eeeb 80c2a3', 'Apricot: 1d1b1a 2b2826 f0ebe4 e0966b', 'Cornflower: 1b1c20 282a31 eaebf0 8ba5e0', 'Light: efede9 ffffff 1d1b1a a8481c'],
+  p: ['Mint: 333635 151817 e8eeeb 6ec69f', 'Apricot: 0c0b0a 3b3938 f0ebe4 ea915b', 'Cornflower: 060609 1b1c20 eaebf0 bdd1fd', 'Light: dfe1e0 ffffff 1d1b1a a8481c'],
   fd: 'Mona Sans|500;600;700', v: { r: '0px', rb: '0px', bw: '0px', sh: 'none', sp: '4px' },
   css: `
 .q{position:absolute;left:28px;right:28px;top:22px;display:flex;justify-content:space-between;align-items:flex-start}h1{font:700 33px/1.02 var(--fd);letter-spacing:-.05em;width:400px}.q p{text-align:right;color:var(--mut);line-height:1.4}
@@ -113,7 +113,7 @@ web({
 
 web({
   id: 'floorseats', n: 'Floor plan', fam: 'Community', is: 'Pick a desk from a top-down office drawing',
-  p: ['Moss and clay: 1b1d1b 272a27 e8ebe5 8fb37c d58a66', 'Slate and gold: 1b1d20 272b2f e8ebee 84a8cc d2a457', 'Mauve and mint: 1d1b1e 2a272b ece8ed b594c4 7fb39d', 'Light: e9ebe7 ffffff 1b1d1b 3f7029 a84a1e'],
+  p: ['Moss and clay: 3d3f3d 4d4f4d e8ebe5 8fb37c d58a66', 'Slate and gold: 090b0e 37393d e8ebee b6d5f4 d2a457', 'Mauve and mint: 2f2d30 403d41 ece8ed b594c4 7fb39d', 'Light: c9cdce f3f5f5 1b1d1b 3f7029 a84a1e'],
   fd: 'Signika|400;500;600', v: { r: '5px', rb: '99px', bw: '2px', sh: 'none', sp: '10px' },
   css: `
 svg.m{position:absolute;left:206px;top:18px}.m .d{cursor:pointer;transition:fill .15s}.m .d:hover{fill:var(--mut)}.m text{font:500 12px/1 var(--fd);fill:var(--mut)}
@@ -132,7 +132,7 @@ ${T.map((s, i) => D(26 + (i % 4) * 50, 40 + Math.floor(i / 4) * 86 + 0, s, 0)).j
 
 web({
   id: 'dayarc', n: 'Day arc', fam: 'Community', is: 'Booking times placed along the arc of the day',
-  p: ['Honey: 1c1b18 2a2824 eeeadf dba94f', 'Coral: 1e1b1b 2b2727 f0e9e8 e0836f', 'Ice: 1a1c1f 262a2e e8ecef 84b9d8', 'Light: f6f5f1 ffffff 1c1b18 875708'],
+  p: ['Honey: 242e3f 353f51 eeeadf dba94f', 'Coral: 080606 1e1b1b f0e9e8 e0836f', 'Ice: 090b0e 37393d e8ecef 73bbe4', 'Light: ffffff ebecec 1c1b18 875708'],
   fd: 'Maven Pro|400;500;600', v: { r: '50%', rb: '99px', bw: '2px', sh: 'none', sp: '12px' },
   css: `
 svg{position:absolute;left:0;top:0}
@@ -150,7 +150,7 @@ ${each([['9:00', -74], ['10:00', -53, 'no'], ['11:30', -28], ['1:00', 2, 'on'], 
 
 web({
   id: 'guestlist', n: 'Guest paragraph', fam: 'Community', is: 'An invitation where the guest list is the typography',
-  p: ['Rose: 1d1b1c 2a2728 efe9e9 d98a92', 'Brass: 1b1a17 282622 ece8dc cda456', 'Fir: 191c1a 252a27 e6ebe7 85b397', 'Light: f4f1ee ffffff 1d1b1c a83e4c'],
+  p: ['Rose: 3d2727 4f3738 efe9e9 fbbfc4', 'Brass: 363532 181714 ece8dc d4a23c', 'Fir: 3c3f3d 4c4f4d e6ebe7 b4dcc3', 'Light: f4f4f2 dcdedc 1d1b1c a83e4c'],
   fd: 'Petrona|400;500;600|serif', fb: 'Petrona|400;500;600|serif', v: { r: '0px', rb: '99px', bw: '1px', sh: 'none', sp: '10px' },
   css: `
 .n{position:absolute;left:30px;right:26px;top:22px;font:400 33px/40px var(--fd);letter-spacing:-.03em;color:var(--mut)}.n b{font-weight:500;color:var(--ink)}.n i{font-style:normal;color:var(--on);background:var(--ac);border-radius:20px;padding:0 14px 3px;margin:0 2px}.n s{text-decoration-thickness:2px;text-decoration-color:var(--ac)}.n span:hover,.n b:hover{color:var(--at)}
