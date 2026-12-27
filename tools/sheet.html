@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>Contact sheet</title>
+<link rel="stylesheet" href="../css/sample.css">
+<style>body{margin:0;background:#8b8d8d;font:12px system-ui}#g{display:grid;grid-template-columns:repeat(var(--c,3),600px);gap:8px;padding:8px}figure{margin:0}figcaption{height:16px;color:#fff}.s,.s *{transition:none!important;animation-play-state:paused}</style>
+<div id="g"></div>
+<script src="../js/core.js"></script>
+<script>
+const q=new URLSearchParams(location.search),files=q.get('f').split(',');
+(async()=>{for(const f of files)await new Promise(r=>{const s=document.createElement('script');s.src='../samples/'+f+'.js';s.onload=r;s.onerror=()=>{document.title='FAIL '+f;r()};document.head.append(s)});
+let l=SB.list;const ids=q.get('ids');if(ids)l=ids.split(',').map(i=>SB.byId[i]);
+const a=+(q.get('from')||0),n=+(q.get('n')||999);l=l.slice(a,a+n);
+document.body.style.setProperty('--c',q.get('c')||3);
+for(const s of l){const f=document.createElement('figure');f.innerHTML='<figcaption>'+s.id+'</figcaption><div></div>';g.append(f);const pi=q.get('p');SB.mount(s,f.lastChild,s.pals[pi==='r'?SB.list.indexOf(s)%4:(+pi||0)].inks)}
+const links=[...document.querySelectorAll('head link[href*=googleapis]')];await Promise.all(links.map(l=>l.sheet?1:new Promise(r=>{l.onload=l.onerror=r;setTimeout(r,8000)})));await new Promise(r=>setTimeout(r,250));await Promise.all([...document.fonts].filter(f=>f.status==='loading').map(f=>f.loaded.catch(()=>0)));await document.fonts.ready;await new Promise(r=>setTimeout(r,200));window.READY=1})();
+</script>

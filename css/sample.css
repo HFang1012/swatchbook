@@ -1,0 +1,30 @@
+/* Shared ground for every sample: a 600 by 390 stage, a small reset, and
+   colour roles registered as real colours so a palette change can animate. */
+@property --bg  { syntax: '<color>'; inherits: true; initial-value: #fff; }
+@property --sf  { syntax: '<color>'; inherits: true; initial-value: #fff; }
+@property --ink { syntax: '<color>'; inherits: true; initial-value: #000; }
+@property --mut { syntax: '<color>'; inherits: true; initial-value: #555; }
+@property --ib  { syntax: '<color>'; inherits: true; initial-value: #000; }
+@property --mb  { syntax: '<color>'; inherits: true; initial-value: #555; }
+@property --ln  { syntax: '<color>'; inherits: true; initial-value: #ccc; }
+@property --ac  { syntax: '<color>'; inherits: true; initial-value: #000; }
+@property --on  { syntax: '<color>'; inherits: true; initial-value: #fff; }
+@property --at  { syntax: '<color>'; inherits: true; initial-value: #000; }
+@property --ac2 { syntax: '<color>'; inherits: true; initial-value: #000; }
+@property --on2 { syntax: '<color>'; inherits: true; initial-value: #fff; }
+
+.s {
+  box-sizing: border-box; position: relative; width: 600px; height: 390px; overflow: hidden;
+  background: var(--bg); color: var(--ib);
+  font: 400 13px/1.45 var(--fb);
+  -webkit-font-smoothing: antialiased;
+  transition: --bg .45s, --sf .45s, --ink .45s, --mut .45s, --ib .45s, --mb .45s, --ln .45s, --ac .45s, --on .45s, --at .45s, --ac2 .45s, --on2 .45s;
+}
+:where(.s) :where(*, *::before, *::after) { box-sizing: border-box; margin: 0; }
+:where(.s) :where(button) { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; }
+:where(.s) :where(a) { color: inherit; text-decoration: none; cursor: pointer; }
+:where(.s) :where(ul, ol) { list-style: none; padding: 0; }
+:where(.s) :where(h1, h2, h3, h4) { font-weight: inherit; font-size: inherit; line-height: inherit; }
+:where(.s) :where(svg) { display: block; }
+:where(.s) :where(table) { border-collapse: collapse; }
+:where(.s) :where(td, th) { padding: 0; text-align: left; font-weight: inherit; }
