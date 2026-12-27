@@ -22,7 +22,7 @@ const sock = new WebSocket(page.webSocketDebuggerUrl); await new Promise(r => (s
 let id = 0; const wait = new Map(), errors = [];
 sock.onmessage = e => { const m = JSON.parse(e.data); if (m.id) { wait.get(m.id)(m.result); wait.delete(m.id); } else if (m.method === 'Runtime.exceptionThrown') errors.push(m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text); };
 const send = (method, params = {}) => new Promise(r => { wait.set(++id, r); sock.send(JSON.stringify({ id, method, params })); });
-const ev = async x => (await send('Runtime.evaluate', { expression: x, awaitPromise: true, returnByValue: true })).result?.value;
+const ev = async x => { const r = await send('Runtime.evaluate', { expression: x, awaitPromise: true, returnByValue: true }); if (r.exceptionDetails) errors.push(r.exceptionDetails.exception?.description || 'eval failed'); return r.result?.value; };
 await send('Runtime.enable'); await send('Page.enable');
 await send('Emulation.setDeviceMetricsOverride', { width: cols * 608 + 8, height: 900, deviceScaleFactor: 1, mobile: false });
 await send('Page.navigate', { url });
@@ -45,7 +45,8 @@ function lint() {
   for (const s of SB.list) {
     const src = s.css + s.html + s.fd + s.fb + (s.fm || '');
     for (const [re, why] of banned) if (re.test(src)) out.push(s.id + ': ' + why);
-    for (const m of s.css.matchAll(/\{[^{}]*\}/g)) if (/uppercase/.test(m[0]) && /letter-spacing/.test(m[0])) out.push(s.id + ': tracked caps label');
+    for (const m of s.css.matchAll(/\{[^{}]*\}/g)) if (/uppercase/.test(m[0]) && /letter-spacing:\s*\.?\d/.test(m[0])) out.push(s.id + ': tracked caps label');
+    if (/class="(?:[^"]* )?s[ "]/.test(s.html)) out.push(s.id + ': class s is reserved for the stage');
     if (s.pals.length < 4) out.push(s.id + ': only ' + s.pals.length + ' palettes');
     for (const p of s.pals) { const d = C.derive(p.inks); for (const [k, a, b] of [['surface', d.ink, d.sf], ['background', d.ib, d.bg], ['accent', d.on, d.ac]]) { const c = C.contrast(a, b); if (!(c >= 4.5)) out.push(`${s.id}/${p.name}: text on ${k} ${c.toFixed(1)}`); } }
     if (!s.do || s.do.length < 3) out.push(s.id + ': needs rules');

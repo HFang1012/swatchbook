@@ -21,7 +21,7 @@
   transition: --bg .45s, --sf .45s, --ink .45s, --mut .45s, --ib .45s, --mb .45s, --ln .45s, --ac .45s, --on .45s, --at .45s, --ac2 .45s, --on2 .45s;
 }
 :where(.s) :where(*, *::before, *::after) { box-sizing: border-box; margin: 0; }
-:where(.s) :where(button) { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; }
+:where(.s) :where(button) { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; white-space: nowrap; flex-shrink: 0; }
 :where(.s) :where(a) { color: inherit; text-decoration: none; cursor: pointer; }
 :where(.s) :where(ul, ol) { list-style: none; padding: 0; }
 :where(.s) :where(h1, h2, h3, h4) { font-weight: inherit; font-size: inherit; line-height: inherit; }

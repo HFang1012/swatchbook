@@ -77,6 +77,27 @@
   /* Repeatable pseudo-random numbers so textures never change between loads. */
   window.rnd = seed => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
 
+  /* Window controls: minimise, resize, close. Each app picks the set that suits it. */
+  const WC = {
+    line: [58, 'M2 7.5h10M24 3h9v9h-9zM45 3l9 9M54 3l-9 9'],
+    thin: [50, 'M1 11h8M20 11V3h8M39 3l8 8M47 3l-8 8'],
+    bars: [30, 'M3 12V8M11 12V5M19 12V2', 4],
+    chev: [56, 'M2 5l5 5 5-5M22 6l4-4 4 4M22 9l4 4 4-4M42 3l9 9M51 3l-9 9'],
+    plus: [56, 'M1 7.5h10M22 7.5h10M27 2.500v10M43 3l9 9M52 3l-9 9'],
+    corner: [54, 'M1 12h9M21 6V2.500h3.500M30 9v3.500h-3.500M41 3l9 9M50 3l-9 9'],
+    x: [16, 'M3 3l9 9M12 3l-9 9'],
+    sq: [48, '<path d="M1.500 9.500h9v3h-9z"/><path d="M18.500 3.500h9v9h-9z"/><path d="M35.500 3.500h9v9h-9z" fill="currentColor"/>'],
+    ring: [50, '<circle cx="6" cy="7.500" r="2.500"/><circle cx="23" cy="7.500" r="4"/><circle cx="41" cy="7.500" r="5.500" fill="currentColor"/>'],
+    pills: [62, '<g fill="currentColor" stroke="none"><rect y="4" width="22" height="7" rx="3.500" opacity=".4"/><rect x="26" y="4" width="14" height="7" rx="3.500" opacity=".65"/><rect x="44" y="4" width="14" height="7" rx="3.500"/></g>'],
+    tri: [50, '<g fill="currentColor" stroke="none"><path d="M1 5h10l-5 6zM19 11h10l-5-6zM37 3h9v9h-9z"/></g>'],
+    dia: [50, '<path d="M6 3l4.500 4.500L6 12 1.500 7.500zM23 3l4.500 4.500L23 12l-4.500-4.500z"/><path d="M40 3l4.500 4.500L40 12l-4.500-4.500z" fill="currentColor"/>'],
+    half: [50, '<path d="M1 7.500h10"/><circle cx="23" cy="7.500" r="4.500"/><path d="M23 3a4.500 4.500 0 0 1 0 9z" fill="currentColor"/><path d="M36 3l9 9M45 3l-9 9"/>'],
+  };
+  window.wc = (kind = 'line', w = 1.5) => {
+    const [W, d, own] = WC[kind];
+    return `<svg class="wc" width="${W}" height="15" viewBox="0 0 ${W} 15" fill="none" stroke="currentColor" stroke-width="${own || w}" role="img" aria-label="Window controls">${d[0] === '<' ? d : `<path d="${d}"/>`}</svg>`;
+  };
+
   /* ---------- registry ---------- */
   const font = s => {
     const [name, axis = '400', kind = 'sans-serif'] = s.split('|');
