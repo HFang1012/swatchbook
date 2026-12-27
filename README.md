@@ -2,6 +2,8 @@
 
 200 interface looks on one page: 100 websites and 100 desktop apps. Each one is live HTML, so you can recolour it where it sits and copy it, without opening anything.
 
+Live at [hfang1012.github.io/swatchbook](https://hfang1012.github.io/swatchbook/).
+
 ## Use it
 
 - Pick a palette from the strips under a sample, or press the drop to choose your own colours.
