@@ -1,7 +1,7 @@
 /* Desktop apps: for developers */
 {
 app({
-  id: 'foldslats', n: 'Fold slats', fam: 'Code', is: 'Code editor that curls away everything but one function',
+  id: 'foldslats', n: 'Fold slats', fam: 'Developer', is: 'Code editor that curls away everything but one function',
   p: ['Wheat: 3b3b39 282826 efeee8 e0c07e 9db8a4', 'Ocean: 070a0c 1b2328 e6eef1 7fc0d2 d6a579', 'Heather: 27242c 38343f efebf3 b9a3dc 9dbd9f', 'Light: c9cdce f6f7f7 1b1d1e 76500a 2a6272'],
   fd: 'Red Hat Mono|400;500;600', v: { r: '6px', rb: '4px', bw: '1px', sh: '0 10px 30px rgb(0 0 0/.24)', sp: '2px' },
   css: `
@@ -203,7 +203,7 @@ ${svg(480, 216, '<g fill="none" stroke-width="1.5"><rect x="45" y="1" width="206
 });
 
 app({
-  id: 'nesttables', n: 'Nested tables', fam: 'Code', is: 'Data file shown as tables inside tables',
+  id: 'nesttables', n: 'Nested tables', fam: 'Developer', is: 'Data file shown as tables inside tables',
   p: ['Straw: 1d1e1c 2c2d2a eeeee7 dcc07c 8fb6c9', 'Coral: 3a3d3f 4a4e51 f0f2f3 f0a58d a9cbb0', 'Lilac: 0b0b0e 1f1f25 ecebf1 b6a8ea d8b27a', 'Light: ffffff eceeed 1b1d1b 7a5106 28607a'],
   fd: 'DM Mono|400;500', v: { r: '0px', rb: '0px', bw: '1px', sh: 'none', sp: '0px' },
   css: `
